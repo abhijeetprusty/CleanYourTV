@@ -591,3 +591,21 @@ The people whose work is in this repo:
 
 MIT, see [`LICENSE`](LICENSE). The Outfit typeface is under the SIL Open Font License, see
 `launcher/FONT-LICENSE-OFL.txt`.
+
+## Custom Setup Notes (Realme Techlife `SW_22AE_NF` & Similar Google TVs)
+
+For quick repeatable setups where you only provide the TV model name and `<tv ip>`:
+
+- **Top-bar pills**: Icon-only pills (`icon_only_buttons=true`, `icon_only_inputs=true`) in order: `RAM {occupied}/{total} MB` (clears background processes on click), `Inputs`, `Wi-Fi`, `Settings`.
+- **Dock**: 5 slots (`columns=5`) in `launcher/app/src/main/res/values/config.xml`.
+- **Remote Input & Settings keys**:
+  - Enable `handle_view_inputs=true` so the launcher answers `com.android.tv.action.VIEW_INPUTS` for the Input key.
+  - Add `83` (`KEYCODE_NOTIFICATION`) and `176` (`KEYCODE_SETTINGS`) to `settings_key_keycodes`, with `settings_key_panel=true`.
+  - Enable both `InputKeyService` and `HomeKeyService` in `enabled_accessibility_services`.
+- **Restore / Rebuild**:
+  - Re-enable any disabled package with `tools/restore.sh`.
+  - Rebuild and install changes with `launcher/build-and-install.sh`.
+- **Auto-input switching**:
+  - On boot or when a single passthrough input (e.g. HDMI) becomes connected, the launcher automatically switches to that input.
+  - If multiple inputs are connected, it stays on the launcher so you can choose.
+  - If all connected inputs disconnect, it automatically returns to the launcher.
