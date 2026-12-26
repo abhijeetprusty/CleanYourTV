@@ -1,6 +1,6 @@
 # FFalcon 75R69B Ultra (T966D5, Android 14): the boot ad goes, the launcher does not install
 
-One owner report, 2026-11-17 ([#4122](https://github.com/Gathin23/cleanyourtv/issues/4122)), from a
+One owner report, 2026-11-17 ([#4122](https://github.com/abhijeetprusty/CleanYourTV/issues/4122)), from a
 single retail unit in China. Its build string is the one the
 [TCL / FFalcon MT9655 China record](tcl-mt9655-cn-android14.md) carries on a different product, so read
 that note for what the install lock is and this one for what a reader of *this* model gets: a working
@@ -17,7 +17,7 @@ network ADB and a launcher that the firmware refuses.
 | Fingerprint | `bu30a6_aosp-user 14 UTT2.250416.001 AU01 release-keys` |
 | Stock Home | `com.tcl.cyberui/.MainActivity` |
 
-`T966D5` was already the name in [#402](https://github.com/Gathin23/cleanyourtv/pull/402); no example
+`T966D5` was already the name in [#402](https://github.com/abhijeetprusty/CleanYourTV/pull/402); no example
 folder covers this product, and this report is the first one from a retail 75R69B Ultra.
 
 ## What worked
@@ -38,7 +38,7 @@ a plain `adb install`, and the firmware refused it before any Home handover:
 
 ```
 INSTALL_FAILED_VERIFICATION_FAILURE: Install not allowed
-verifier: signature not match for tcl com.gathin.tvhome, will not be installed !
+verifier: signature not match for tcl com.abhijeet.tvhome, will not be installed !
 ```
 
 The unit reports its install configuration as `launcherStrategy` enabled with an empty package allowlist.

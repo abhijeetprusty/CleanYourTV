@@ -53,7 +53,7 @@
 | ステップ | やること |
 |---|---|
 | 1. テレビで | **設定 → システム（またはデバイス設定）→ 端末情報** を開き、**ビルド** の項目で OK を 7 回押します。戻って **開発者向けオプション** を開き、**USB デバッグ** をオンにします。ネットワークデバッグ / ADB デバッグのスイッチがあればそれもオンにします。メニューの名前は機種によって異なります。 |
-| 2. パソコンで | リポジトリを複製してそのフォルダをアシスタントで開き（`git clone https://github.com/Gathin23/cleanyourtv`）、[`PROMPT.md`](PROMPT.md) の内容をアシスタントに貼り付けてテレビの機種名を記入します。 |
+| 2. パソコンで | リポジトリを複製してそのフォルダをアシスタントで開き（`git clone https://github.com/abhijeetprusty/CleanYourTV`）、[`PROMPT.md`](PROMPT.md) の内容をアシスタントに貼り付けてテレビの機種名を記入します。 |
 | 3. アシスタントに答える | テレビにデバッグの許可を求められたら **許可** を押し、よく使うアプリ、ドックに置きたいアプリ、音声アシスタント・Chromecast・システムアップデートを残すかどうかをアシスタントに伝えます。 |
 | 4. 確認する | 指示に従ってバックアップ、無効化、インストールを行い、アプリの起動、リモコンのボタン、HDMI 入力の切り替え、復元方法を試します。 |
 
@@ -169,7 +169,7 @@ tools/disable.sh examples/xiaomi-mi-tv-4a/debloat.txt
 
 ### 3. ランチャーをビルドしてインストールする
 
-ランチャーは Java と AndroidX RecyclerView で書かれており、パッケージ名は `com.gathin.tvhome` です。JDK 17、
+ランチャーは Java と AndroidX RecyclerView で書かれており、パッケージ名は `com.abhijeet.tvhome` です。JDK 17、
 Android SDK Platform 34、Build Tools 34.0.0 が必要です。macOS では：
 
 ```bash
@@ -256,9 +256,9 @@ TV_HOST=192.168.1.50 tools/theme.sh --reset
 
 - **言語** はテレビのシステム言語に従います。現在、ランチャーには日本語の翻訳がないため、日本語環境では英語で表示されます。
   Android 13 以降では、ランチャーだけの言語を指定できます：
-  `tools/venv/bin/python -I tools/tv.py 'cmd locale set-app-locales com.gathin.tvhome --locales ja'`。
+  `tools/venv/bin/python -I tools/tv.py 'cmd locale set-app-locales com.abhijeet.tvhome --locales ja'`。
 - **時計スクリーンセーバー**：テレビのスクリーンセーバー設定で Clock を選ぶか、次を実行します：
-  `tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.ClockDream; settings put secure screensaver_enabled 1'`。
+  `tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream; settings put secure screensaver_enabled 1'`。
 - **リモコンの入力切替ボタン**：macOS/Linux でインストールする際に `INPUT_KEY_SERVICE=1` を付けるとユーザー補助サービスが
   有効になり、Google TV のリモコンの入力切替ボタンが使えます。Windows では `-InputKeyService` を使います。
 - **ホーム / 設定ボタン**：macOS/Linux でインストールする際に `HOME_KEY_SERVICE=1` を付け、一部のテレビでは `config.xml` の
@@ -365,9 +365,9 @@ TV_HOST=192.168.1.50 tools/restore.sh "examples/your-model/debloat.txt" com.goog
 
 ## 連絡先とセキュリティの報告
 
-テレビの使い方に関する質問は [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) でどうぞ。
+テレビの使い方に関する質問は [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) でどうぞ。
 取材や提携については[英語版の連絡先](README.md#contact)を参照してください。セキュリティの脆弱性は、リポジトリの
-[Security ページ](https://github.com/Gathin23/cleanyourtv/security)から非公開で報告してください。[`SECURITY.md`](SECURITY.md) を参照してください。
+[Security ページ](https://github.com/abhijeetprusty/CleanYourTV/security)から非公開で報告してください。[`SECURITY.md`](SECURITY.md) を参照してください。
 
 ## ライセンス
 

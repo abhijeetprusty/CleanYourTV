@@ -22,7 +22,7 @@ My TV model is: <MODEL NAME HERE>. Work on the real device, step by step, and ve
 do with screenshots pulled from the TV. Ask me before anything that depends on my preferences.
 Where these steps name a file under `tools/`, `docs/` or `examples/` that is not in your working
 folder, you are running without this repo: clone it first with
-`git clone https://github.com/Gathin23/cleanyourtv` and work from there, so `tools/disable.sh` and the
+`git clone https://github.com/abhijeetprusty/CleanYourTV` and work from there, so `tools/disable.sh` and the
 rest keep their safety checks, rather than stopping or writing your own.
 
 Connect
@@ -97,8 +97,8 @@ Debloat
   `com.android.phone`, `com.android.settings`, `com.android.tv.settings` and `android`, nor the TV
   middleware (`com.cltv.mal`, `com.mediatek.tis`, `com.mediatek.tv.service`, `com.mediatek.tv.agent`:
   a Haier set restarted in a loop with `com.cltv.mal` off,
-  [#1578](https://github.com/Gathin23/cleanyourtv/issues/1578)). An original Mi TV Stick never booted again after a list took the first six
-  ([#884](https://github.com/Gathin23/cleanyourtv/issues/884)); `tools/disable.sh` refuses such a list.
+  [#1578](https://github.com/abhijeetprusty/CleanYourTV/issues/1578)). An original Mi TV Stick never booted again after a list took the first six
+  ([#884](https://github.com/abhijeetprusty/CleanYourTV/issues/884)); `tools/disable.sh` refuses such a list.
 - Before touching streaming apps, voice assistant, Chromecast, Miracast or the update service, ask me
   which ones I use with a checklist question and disable only what I don't tick.
 - Run `pm` commands one per shell call, chained commands may silently stop after the first.
@@ -240,3 +240,21 @@ Verify
 
 Expect to answer three or four checklist questions (which apps you use, the dock size and app order,
 whether to keep the voice assistant, Chromecast and firmware updates). Everything is reversible.
+
+## Custom Setup Notes
+
+For quick repeatable setups where you only provide the TV `<MODEL NAME>` and `<tv ip>`:
+
+- **Top-bar pills**: Icon-only pills (`icon_only_buttons=true`, `icon_only_inputs=true`) in order: `RAM {occupied}/{total} MB` (clears background processes on click), `Inputs`, `Wi-Fi`, `Settings`.
+- **Dock**: 5 slots (`columns=5`) in `launcher/app/src/main/res/values/config.xml`.
+- **Remote Input & Settings keys**:
+  - Enable `handle_view_inputs=true` so the launcher answers `com.android.tv.action.VIEW_INPUTS` for the Input key.
+  - Add `83` (`KEYCODE_NOTIFICATION`) and `176` (`KEYCODE_SETTINGS`) to `settings_key_keycodes`, with `settings_key_panel=true`.
+  - Enable both `InputKeyService` and `HomeKeyService` in `enabled_accessibility_services`.
+- **Restore / Rebuild**:
+  - Re-enable any disabled package with `tools/restore.sh`.
+  - Rebuild and install changes with `launcher/build-and-install.sh`.
+- **Auto-input switching**:
+  - On boot or when a single passthrough input (e.g. HDMI) becomes connected, the launcher automatically switches to that input.
+  - If multiple inputs are connected, it stays on the launcher so you can choose.
+  - If all connected inputs disconnect, it automatically returns to the launcher.

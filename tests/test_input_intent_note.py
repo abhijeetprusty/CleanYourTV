@@ -14,7 +14,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 TROUBLE = ROOT / "docs" / "TROUBLESHOOTING.md"
 THEMES = ROOT / "themes" / "README.md"
-ISSUE = "https://github.com/Gathin23/cleanyourtv/issues/805"
+ISSUE = "https://github.com/abhijeetprusty/CleanYourTV/issues/805"
 START = "- **Picking HDMI 1 in the Inputs menu opened an unrelated app**"
 CHANNEL = "vnd.android.cursor.item/channel"
 

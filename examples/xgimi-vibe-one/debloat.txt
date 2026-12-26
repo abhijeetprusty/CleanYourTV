@@ -19,7 +19,7 @@
 # than system_server; it registers a boot receiver (com.netradar.appanalyzer.OnUpgradeOrBootBroadcastReceiver).
 #
 # Stock launcher: com.google.android.apps.tv.launcherx (HOME priority 2), setup wizard RecoveryActivity
-# at priority 1. Both KEPT in this list. The new launcher (com.gathin.tvhome, HOME_KEY_SERVICE=1 and
+# at priority 1. Both KEPT in this list. The new launcher (com.abhijeet.tvhome, HOME_KEY_SERVICE=1 and
 # stock_home_redirect in config.json) holds Home on this unit with launcherx still enabled, across
 # reboots and on a real Home press. See README.md in this folder.
 # setupwraith owns the saved Wi-Fi network in use (cname=com.google.android.tungsten.setupwraith

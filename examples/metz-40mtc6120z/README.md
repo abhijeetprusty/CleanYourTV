@@ -20,7 +20,7 @@
   (`cmd package query-activities -a android.intent.action.MAIN -c android.intent.category.HOME`).
   `setupwraith` doesn't claim it on this build, but it owned the Wi-Fi network saved at first setup, so leave
   it enabled. The takeover works with it on: `dumpsys activity activities | grep mFocusedApp` showed
-  `com.gathin.tvhome` after Home presses and after a reboot.
+  `com.abhijeet.tvhome` after Home presses and after a reboot.
 - **Power-on:** the firmware always opens Live TV (`com.mediatek.wwtv.tvcenter`) after a cold boot.
   `TvSettingsPlus` has a "Power on behavior" entry, but its slice URI (`power_boot_resume_slice_uri`) is
   empty on this build, so there is no firmware setting to change. A short press on the remote's power button

@@ -59,12 +59,12 @@ def run(command):
     if "pm revoke" in command and "WRITE_SECURE_SETTINGS" in command:
         return "secure-settings-revoked\n"
     if "am start" in command:
-        return "Status: ok\nActivity: com.gathin.tvhome/.MainActivity\n"
+        return "Status: ok\nActivity: com.abhijeet.tvhome/.MainActivity\n"
     if "pm disable-user" in command:
         state["stock_disabled"] = True
         return ""
     if "set-home-activity" in command:
-        state["home"] = "com.gathin.tvhome/.MainActivity"
+        state["home"] = "com.abhijeet.tvhome/.MainActivity"
         return ""
     if "resolve-activity" in command:
         return state["home"] + "\n"

@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gathin23/cleanyourtv/stargazers"><img src="https://img.shields.io/github/stars/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Sterne"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3AGathin23%2Fcleanyourtv%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=zusammengef%C3%BChrte%20PRs&color=cfffcf&labelColor=15181e" alt="Zusammengeführte PRs"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/network/members"><img src="https://img.shields.io/github/forks/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://img.shields.io/github/contributors/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Mitwirkende"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/stargazers"><img src="https://img.shields.io/github/stars/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Sterne"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Aabhijeetprusty%2FCleanYourTV%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=zusammengef%C3%BChrte%20PRs&color=cfffcf&labelColor=15181e" alt="Zusammengeführte PRs"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/network/members"><img src="https://img.shields.io/github/forks/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://img.shields.io/github/contributors/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Mitwirkende"></a>
   <a href="https://buymeacoffee.com/gathint"><img src="https://img.shields.io/badge/support-%E2%9D%A4-ff5e8a?style=flat&labelColor=15181e" alt="Unterstützen, einen Kaffee spendieren"></a>
   <a href="https://www.producthunt.com/products/cleanyourtv"><img src="https://img.shields.io/badge/Product%20Hunt-upvote%20%E2%96%B2-da552f?style=flat&logo=producthunt&logoColor=white&labelColor=15181e" alt="CleanYourTV auf Product Hunt"></a>
 </p>
@@ -29,7 +29,7 @@
 | **Willst es erst sehen** | [Was du bekommst](#was-du-bekommst): Bilder des neuen Startbildschirms. |
 
 **Offizielle Links:** [cleanyour.tv](https://cleanyour.tv) und dieses Repo. Andere Domains mit dem Namen, etwa
-cleanyourtv.com, gehören nicht zu diesem Projekt ([#1004](https://github.com/Gathin23/cleanyourtv/issues/1004)).
+cleanyourtv.com, gehören nicht zu diesem Projekt ([#1004](https://github.com/abhijeetprusty/CleanYourTV/issues/1004)).
 CleanYourTV veröffentlicht keine App in einem App Store, und auch clean-your-tv.net gehört nicht zu uns.
 
 [So funktioniert es](#so-funktioniert-es) · [Schnellstart](#schnellstart) · [Was du bekommst](#was-du-bekommst) ·
@@ -70,7 +70,7 @@ Jedes davon geht: Claude Code (auf [0G Private Computer](https://pc.0g.ai/?utm_s
 | Wo | Was zu tun ist |
 |---|---|
 | **1. Am Fernseher** | Einstellungen → Gerätepräferenzen → Info → siebenmal OK auf **Build** → zurück → Entwickleroptionen → **USB-Debugging** ein. Wenn ein Schalter für Netzwerk- oder ADB-Debugging da ist, den auch einschalten. Den Fernseher eingeschaltet lassen. |
-| **2. Am Computer** | Klone das Repo und öffne den Ordner im Assistenten (`git clone https://github.com/Gathin23/cleanyourtv`), danach [`PROMPT.md`](PROMPT.md) einfügen und das TV-Modell eintragen. |
+| **2. Am Computer** | Klone das Repo und öffne den Ordner im Assistenten (`git clone https://github.com/abhijeetprusty/CleanYourTV`), danach [`PROMPT.md`](PROMPT.md) einfügen und das TV-Modell eintragen. |
 | **3. Mitgehen** | „USB-Debugging zulassen?“ am Fernseher bestätigen, dann die Checkliste beantworten: welche Apps du nutzt, die Dock-Größe und die App-Reihenfolge, ob Sprachassistent, Chromecast und Updates bleiben sollen. |
 
 Klonen zählt: der Assistent verwendet `tools/disable.sh` und `launcher/build-and-install.sh` aus diesem Repo,
@@ -425,7 +425,7 @@ Mehr, mit den Pfaden für Google TV, Android TV und Fire OS:
 
 Nicht aus diesem Repo. Chromecast built-in bleibt für Android-Telefone. Für iPhones
 funktioniert [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server); ein Installations-
-Skript dafür liegt in [PR #84](https://github.com/Gathin23/cleanyourtv/pull/84).
+Skript dafür liegt in [PR #84](https://github.com/abhijeetprusty/CleanYourTV/pull/84).
 
 </details>
 
@@ -462,12 +462,12 @@ Du arbeitest über einen Coding-Agenten mit? [AGENTS.md](AGENTS.md) gibt ihm die
 
 Die Menschen, deren Arbeit in diesem Repo steckt:
 
-<a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://contrib.rocks/image?repo=Gathin23/cleanyourtv&columns=16&max=400" alt="Mitwirkende"></a>
+<a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://contrib.rocks/image?repo=abhijeetprusty/CleanYourTV&columns=16&max=400" alt="Mitwirkende"></a>
 
 <details>
 <summary><strong>Stern-Verlauf</strong></summary>
 
-<a href="https://star-history.com/#Gathin23/cleanyourtv&Date"><img src="https://api.star-history.com/svg?repos=Gathin23/cleanyourtv&type=Date" alt="Diagramm des Stern-Verlaufs" width="640"></a>
+<a href="https://star-history.com/#abhijeetprusty/CleanYourTV&Date"><img src="https://api.star-history.com/svg?repos=abhijeetprusty/CleanYourTV&type=Date" alt="Diagramm des Stern-Verlaufs" width="640"></a>
 
 </details>
 
@@ -475,9 +475,9 @@ Die Menschen, deren Arbeit in diesem Repo steckt:
 
 | Wofür | Wohin |
 |---|---|
-| **Fragen zu deinem Fernseher** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
+| **Fragen zu deinem Fernseher** | [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) |
 | **Presse und Anfragen** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Sicherheitslücken** | Privat über den [Security-Tab](https://github.com/Gathin23/cleanyourtv/security) melden, siehe [`SECURITY.md`](SECURITY.md) |
+| **Sicherheitslücken** | Privat über den [Security-Tab](https://github.com/abhijeetprusty/CleanYourTV/security) melden, siehe [`SECURITY.md`](SECURITY.md) |
 
 ## Rechtliches
 

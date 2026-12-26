@@ -57,7 +57,7 @@ reboot, despite HomeKeyService being bound. The working resource settings in
 HomeKeyService was enabled with `HOME_KEY_SERVICE=1` when running
 `launcher/build-and-install.sh`; InputKeyService was not enabled. On the next
 reboot the activity event log showed Live TV first, followed automatically by
-`com.gathin.tvhome/.MainActivity` without an injected Home key. The owner also
+`com.abhijeet.tvhome/.MainActivity` without an injected Home key. The owner also
 confirmed persistence after a later restart with debugging off. Cold power
 removal was not tested.
 

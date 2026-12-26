@@ -60,14 +60,14 @@ def block(path, first, last):
     return "\n".join(lines[start:end + 1])
 
 
-def sh_step(restore, app_id="com.gathin.tvhome"):
+def sh_step(restore, app_id="com.abhijeet.tvhome"):
     script = ("APP_ID=" + app_id + "\n" + block(SH, "SECURE=", "fi") + '\nprintf %s "$STEP"')
     env = dict(os.environ, RESTORE_KEY_SERVICES="1" if restore else "0")
     return subprocess.run(["bash", "-c", script], capture_output=True, text=True, timeout=30,
                           env=env, check=True).stdout
 
 
-def ps_step(restore, app_id="com.gathin.tvhome"):
+def ps_step(restore, app_id="com.abhijeet.tvhome"):
     # Both installers address whatever identity they resolved, so the harness supplies it the way the script
     # does before this block runs.
     script = (f"$RestoreKeyServices = ${'true' if restore else 'false'}\n"
@@ -84,7 +84,7 @@ class SecureAckTest(unittest.TestCase):
         if not PWSH or not shutil.which("bash"):
             raise unittest.SkipTest("needs bash and pwsh")
         for restore in (False, True):
-            for app_id in ("com.gathin.tvhome", "com.ts.launcher"):
+            for app_id in ("com.abhijeet.tvhome", "com.ts.launcher"):
                 with self.subTest(restore=restore, app_id=app_id):
                     step = sh_step(restore, app_id)
                     self.assertIn("dumpsys package " + app_id, step)

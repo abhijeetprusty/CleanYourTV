@@ -9,7 +9,7 @@
 # Undo:    TV_HOST=<projector ip> tools/restore.sh examples/chihi-hx-p30/debloat.txt com.chihihx.launcher
 # Everything is DISABLED, not uninstalled. Comment out anything you use.
 #
-# Status: applied 2026-11-05, reboot-checked twice; Home stayed on com.gathin.tvhome. YouTube and
+# Status: applied 2026-11-05, reboot-checked twice; Home stayed on com.abhijeet.tvhome. YouTube and
 # Uzbek streaming apps kept. OTA left enabled. Never start the factory packages below.
 #
 # Kept on purpose:

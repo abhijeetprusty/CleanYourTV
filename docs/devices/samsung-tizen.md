@@ -9,7 +9,7 @@
 > [cleanyour.tv/not-android](https://cleanyour.tv/not-android).
 
 One owner's reconnaissance from a Mac on the same network, not a port and not a tested list. It was
-reported in [#441](https://github.com/Gathin23/cleanyourtv/issues/441) on 2026-10-20 by
+reported in [#441](https://github.com/abhijeetprusty/CleanYourTV/issues/441) on 2026-10-20 by
 [@csmith1133](https://github.com/csmith1133), with nothing changed on the TV. Nothing in `tools/`
 speaks Tizen: `tools/tv.py` drives `adb`, and this set has no `adb` to connect to.
 
@@ -250,7 +250,7 @@ the name given to the TV; leave those out of anything you publish.
 
 A fourth owner's read-only check on a fourth set, a year on from the AU8000 and in a different
 region, with nothing changed on the TV and Developer Mode off, reported in
-[#441](https://github.com/Gathin23/cleanyourtv/issues/441) on 2026-10-24 by
+[#441](https://github.com/abhijeetprusty/CleanYourTV/issues/441) on 2026-10-24 by
 [@niepiekm](https://github.com/niepiekm). Only `GET /api/v2/` on 8001 and 8002, TCP connections on
 the eight ports already documented, and one SSDP probe were used. Nothing here checks a second
 Q67BA or a post-reboot state, and the set was one unit, one session, one read pass.
@@ -363,7 +363,7 @@ generation does not offer. Launching an app by id through
 ## UA65KS9000 (2016): the ad ID reset is the last row of Terms & Privacy
 
 One owner's reading of the menus on a Samsung UA65KS9000 (2016, Tizen), reported in
-[#3941](https://github.com/Gathin23/cleanyourtv/issues/3941) by
+[#3941](https://github.com/abhijeetprusty/CleanYourTV/issues/3941) by
 [@Arkom-Natwor](https://github.com/Arkom-Natwor). No session from this repo touched that set: this
 is what the screen showed, and it is here because the menu path moves between model years.
 
@@ -381,7 +381,7 @@ item in the top-level list.
 ## CU7700 (2023, India): token reused, no app list, manual DNS not kept, checked on 2026-11-05
 
 An owner's check of a 2023 set in India (the year from the model string's `23_` prefix), reported in
-[#3326](https://github.com/Gathin23/cleanyourtv/issues/3326) by
+[#3326](https://github.com/abhijeetprusty/CleanYourTV/issues/3326) by
 [@vishal-s22](https://github.com/vishal-s22), from a Mac on the same network. Developer Mode was off.
 The network side was read-only: `GET` requests, TCP connections, and two remote-control websocket
 connections in which no key was sent. The owner then changed privacy and network settings with the

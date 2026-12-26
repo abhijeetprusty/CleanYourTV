@@ -54,7 +54,7 @@ com.android.settings.intelligence            # suggestions in Settings
 
 # --- After the new launcher is Home ---
 # dreamx: set the screensaver to the launcher's clock first:
-#   settings put secure screensaver_components com.gathin.tvhome/.ClockDream
+#   settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream
 # Back to Google's: settings put secure screensaver_components com.google.android.apps.tv.dreamx/.service.Backdrop
 com.google.android.apps.tv.dreamx            # ambient-mode screensaver
 com.google.android.tungsten.setupwraith      # its RecoveryActivity takes Home otherwise; check its Wi-Fi first (above)

@@ -26,7 +26,7 @@
 #   Recover with: pm enable com.google.android.apps.tv.launcherx; pm enable com.google.android.tungsten.setupwraith
 # - AR71 (US, a TCL 55Q750G, 21 October 2026): the first run of build-and-install.sh on G05 firmware.
 #   setupwraith stayed disabled across a reboot and Home stayed with the new launcher (mFocusedApp =
-#   com.gathin.tvhome). Order: setupwraith first, while launcherx still owns Home, then build-and-install.sh,
+#   com.abhijeet.tvhome). Order: setupwraith first, while launcherx still owns Home, then build-and-install.sh,
 #   which starts the new launcher and only then disables launcherx. On Wi-Fi, run
 #   `tools/tv.py "dumpsys wifi | grep -o 'cname=[^ ]*'"` first: the network saved during first setup belonged
 #   to setupwraith, so disable.sh skips it. Forget the network and join it again in Settings, typing the
@@ -38,7 +38,7 @@
 #   com.tcl.usercenter and com.tcl.smartalexa stayed disabled there. On Ethernet with Wi-Fi off, the saved
 #   network still belonged to setupwraith; FORCE_SETUPWRAITH=1 disabled it with the TV staying online.
 # - AR65 (US, Smart TV Pro on Wi-Fi, 22 November 2026; TCL's updater offered nothing newer): the same order
-#   worked. After one reboot setupwraith and launcherx stayed disabled, Home came back to com.gathin.tvhome
+#   worked. After one reboot setupwraith and launcherx stayed disabled, Home came back to com.abhijeet.tvhome
 #   and logcat showed no RecoveryActivity. Forget network in Settings did not take, even repeated (re-joining
 #   never asked for the password); `tools/tv.py "cmd wifi forget-network <id>"` did, which takes the TV
 #   offline until it is re-joined in Settings with the password. The network then belonged to

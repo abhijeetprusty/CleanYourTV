@@ -119,7 +119,7 @@
 # launcher/app/src/main/res/values/config.xml before building. With INPUT_KEY_SERVICE=1 and
 # HOME_KEY_SERVICE=1 the mapped buttons worked from the real remote, and held volume stepped once
 # per press (see the 55Q6CS note); the owner accepted the trade. TclAppBoot needs APP_AUTO_START
-# for the key services (appops set com.gathin.tvhome APP_AUTO_START allow, then
+# for the key services (appops set com.abhijeet.tvhome APP_AUTO_START allow, then
 # appops write-settings); it held across the reboot. Power-on lands on the new Home by itself
 # (no power_on_home needed).
 #
@@ -214,7 +214,7 @@
 # (no InputKeyService) brought all of them back: settings_key_keycodes 83 and app_keys 4099, 4065 and 4062 to
 # apps, and 4057 to HDMI 1 as input:com.tcl.tvinput/.TvPassThroughService/HW15 (hdmi_port=1 is hardware id 15
 # here). Held volume then stepped once per press, as on the 55Q6CS; the owner kept the buttons. APP_AUTO_START
-# for com.gathin.tvhome held across the reboot. TclAppBoot also refuses a third-party key remapper's
+# for com.abhijeet.tvhome held across the reboot. TclAppBoot also refuses a third-party key remapper's
 # accessibility service at boot (TV Quick Actions: APP_AUTO_START ignore, enabled but never bound).
 #
 # Also used on a TCL C655, Italy (ro.boot.product C655, product G10_4K_GB, client type TCL-EU-RTD75P-S1,
@@ -276,7 +276,7 @@
 #   Google TV lists state the same cost (examples/google-chromecast-gtv-hd, examples/asus-m1g).
 # - TclAppBoot blocks the launcher's key services (and WireGuard's VPN) at every boot until the
 #   package has APP_AUTO_START (docs/TROUBLESHOOTING.md). Run `appops write-settings` after
-#   `appops set com.gathin.tvhome APP_AUTO_START allow`: app-ops are saved lazily, and a plain
+#   `appops set com.abhijeet.tvhome APP_AUTO_START allow`: app-ops are saved lazily, and a plain
 #   `reboot` drops the change. Confirmed on the C69B over three reboots.
 # - The remote's mic button needs com.google.android.tv.remote.service, which is commented out below: a
 #   press starts AtvSearchAssistantService inside that package, so with the package disabled the button

@@ -7,7 +7,7 @@
 #
 # Status: applied 2026-12-08 on one set in three batches with a Home screenshot after each, then the launcher handover,
 # then rebooted once. After the reboot every line below stayed disabled except ru.haier.evo, com.haier.apps.evoSmart and
-# com.haier.oemtabprovider, which the firmware re-enables at every boot; Home stayed on com.gathin.tvhome and Wi-Fi came
+# com.haier.oemtabprovider, which the firmware re-enables at every boot; Home stayed on com.abhijeet.tvhome and Wi-Fi came
 # back on its own. Same-day test with a 4K playback check, not a multi-day soak.
 #
 # ADB: Wireless debugging is the way in (pair with the code from Developer options >

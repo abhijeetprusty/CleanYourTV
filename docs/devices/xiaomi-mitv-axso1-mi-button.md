@@ -136,7 +136,7 @@ On the physical remote, with the overlay on:
 
 Over adb:
 
-- `sendevent` of scancode 400 on the remote's input device produced `KEYCODE_HOME` and started `com.gathin.tvhome`.
+- `sendevent` of scancode 400 on the remote's input device produced `KEYCODE_HOME` and started `com.abhijeet.tvhome`.
 - `dumpsys input` reported `HaveKeyboardLayoutOverlay: true` for `Xiaomi RC`.
 - After the restart on 2026-11-04, the getter still named the layout and the accessibility service list was empty.
   Once the remote had connected, `dumpsys input` reported `HaveKeyboardLayoutOverlay: true` again.

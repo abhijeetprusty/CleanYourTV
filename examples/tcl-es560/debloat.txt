@@ -77,7 +77,7 @@ com.android.gallery3d                   # old AOSP gallery
 com.android.wallpaper.livepicker
 
 # Screensaver and speech. The launcher's Clock screensaver replaces Ambient Mode:
-#   tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.ClockDream'
+#   tools/tv.py 'settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream'
 com.google.android.backdrop             # Ambient Mode screensaver
 com.android.dreams.basic
 com.google.android.tts                  # Google text-to-speech; re-enable if someone needs it

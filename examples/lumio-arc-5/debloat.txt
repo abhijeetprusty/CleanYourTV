@@ -17,7 +17,7 @@
 # flash drives function for video playback.
 #
 # Stock launcher handover: com.google.android.apps.tv.launcherx and setup wizard
-# com.google.android.tungsten.setupwraith remain enabled; com.gathin.tvhome handles Home.
+# com.google.android.tungsten.setupwraith remain enabled; com.abhijeet.tvhome handles Home.
 
 # Google feedback and telemetry
 com.google.android.feedback

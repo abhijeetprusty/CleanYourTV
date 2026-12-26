@@ -65,7 +65,7 @@ Before the handover, HOME was claimed only by `com.google.android.tvlauncher/.Ma
 The network ran over Wi-Fi, with no USB device attached.
 
 `launcher/build-and-install.sh` (`SKIP_BUILD=1`, no key services) succeeded in one run.
-`set-home-activity` took effect, and `mFocusedApp` named `com.gathin.tvhome/.MainActivity`. After a cold reboot
+`set-home-activity` took effect, and `mFocusedApp` named `com.abhijeet.tvhome/.MainActivity`. After a cold reboot
 the boot sequence was `FallbackHome`, then the new launcher, then a moment of the factory manager, then the
 launcher again.
 

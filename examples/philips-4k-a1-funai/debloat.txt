@@ -48,7 +48,7 @@ fusion.android.tv.overlay.demo                  # retail demo overlay
 
 # Launcher swap (needs the Wi-Fi step above first)
 com.google.android.apps.tv.dreamx               # ambient screensaver, about 190 MB; point screensaver_components at
-                                                # com.gathin.tvhome/.ClockDream (or com.android.dreams.basic) first
+                                                # com.abhijeet.tvhome/.ClockDream (or com.android.dreams.basic) first
 com.google.android.tungsten.setupwraith         # setup wizard; owns the setup Wi-Fi, claims Home, holds the Cast keys
 
 # This set has these off; uncomment the ones you don't use.

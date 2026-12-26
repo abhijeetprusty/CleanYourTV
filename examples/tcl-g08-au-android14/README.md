@@ -32,7 +32,7 @@ TV_HOST=<tv ip> launcher/build-and-install.sh
   commented out in the list.
 - **Live TV.** With no aerial, TCL Live and TCL Channel are the only live channels, so both were kept.
 - **Deep standby.** `com.mediatek.backgrounddetection` is commented out in the list since
-  [#4499](https://github.com/Gathin23/cleanyourtv/issues/4499): its `QhbReceiver` is part of TCL's standby
+  [#4499](https://github.com/abhijeetprusty/CleanYourTV/issues/4499): its `QhbReceiver` is part of TCL's standby
   path on this firmware, and with the package disabled every suspend aborts (`dumpsys batterystats`:
   *One or more tasks refusing to freeze*, `Device alarmtimer.0.auto failed to suspend: error -16`), so the
   set stays half awake and Bluetooth headphones never disconnect. With it enabled, and after a reboot with

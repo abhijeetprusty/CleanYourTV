@@ -19,7 +19,7 @@
 #
 # Tested on: one session on 2026-11-15, wired Ethernet (built-in port), a USB stick plugged in. Applied from
 # Windows with the PowerShell twin of tools/disable.sh, in six batches with a screenshot after each. After one reboot `pm list packages -d`
-# was identical, Home resolved to com.gathin.tvhome and the real remote's Home key opened it. Live TV,
+# was identical, Home resolved to com.abhijeet.tvhome and the real remote's Home key opened it. Live TV,
 # Jellyfin and the ARD web app opened, the JointSpace API on 1926 still answered and the USB stick stayed
 # mounted with USB debugging on. Not yet lived with for days; no HDMI, standby/wake or Ambilight+Hue check.
 #

@@ -2,7 +2,7 @@
 
 Tested on one MiTV-MOOR2, Google TV / Android 11, firmware
 `RTM5.220609.003.1300`, on 24 October 2026. Launcher v2.7 was built from
-[`c965ef4b`](https://github.com/Gathin23/cleanyourtv/commit/c965ef4b11acc0ab34d6964f1dda745904111a46).
+[`c965ef4b`](https://github.com/abhijeetprusty/CleanYourTV/commit/c965ef4b11acc0ab34d6964f1dda745904111a46).
 This is a one-session Home-routing report; the `.2674` package list in
 [`debloat.txt`](debloat.txt) was not tested on this firmware.
 
@@ -17,7 +17,7 @@ Both `com.google.android.apps.tv.launcherx` and
 <bool name="key_filter">false</bool>
 ```
 
-Only `com.gathin.tvhome/.HomeKeyService` was enabled, through Settings → System →
+Only `com.abhijeet.tvhome/.HomeKeyService` was enabled, through Settings → System →
 Accessibility → Home button. `InputKeyService` stayed off, `app_keys` stayed empty,
 and `restore_key_services` stayed false. No key mappings or automatic service-repair
 permission were added.
@@ -46,7 +46,7 @@ forward when stock Home appears, so check the visible screen as well as resoluti
 The same owner came back on 2026-11-21 with the list applied instead of the redirect: both
 `com.google.android.apps.tv.launcherx` and `com.google.android.tungsten.setupwraith` turned off,
 CleanYourTV owning Home directly, launcher 3.6 (versionCode 15) built from
-[`f63a1ebc`](https://github.com/Gathin23/cleanyourtv/commit/f63a1ebc), firmware
+[`f63a1ebc`](https://github.com/abhijeetprusty/CleanYourTV/commit/f63a1ebc), firmware
 `RTM5.220609.003.2674`, and both key services bound (`HOME_KEY_SERVICE=1 INPUT_KEY_SERVICE=1`).
 The theme's `config.json`:
 

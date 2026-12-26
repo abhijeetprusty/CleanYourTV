@@ -16,7 +16,7 @@
 # (HOME_KEY_SERVICE=1 at install) and, in config.json:
 #   "stock_home_redirect": "com.google.android.apps.tv.launcherx"
 #   "key_filter": false
-# The owner reported a reboot comes back to com.gathin.tvhome, and ADB answered afterwards.
+# The owner reported a reboot comes back to com.abhijeet.tvhome, and ADB answered afterwards.
 # A held volume key was not rechecked. On other XGIMI boards key_filter false is what keeps
 # that hold repeating.
 #

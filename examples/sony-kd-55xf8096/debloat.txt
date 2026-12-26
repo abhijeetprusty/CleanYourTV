@@ -95,8 +95,8 @@ com.android.printspooler
 # without katniss. With backdrop off, screensaver_components still names it and this TV simply turned its
 # screen off after the 15 minutes of screen_off_timeout; pointing both settings at the launcher's clock
 # fixes that (restore.sh does not undo them):
-#   settings put secure screensaver_components com.gathin.tvhome/.ClockDream
-#   settings put secure screensaver_default_component com.gathin.tvhome/.ClockDream
+#   settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream
+#   settings put secure screensaver_default_component com.abhijeet.tvhome/.ClockDream
 # com.google.android.katniss
 # com.google.android.backdrop
 #

@@ -55,7 +55,7 @@ $env:ORG_GRADLE_PROJECT_directBootHome = 'true'
 ```
 
 Check the Home resolver with the Direct Boot aware flag (`524288`), then check the ordinary
-resolver. Both returned `com.gathin.tvhome/.MainActivity` on the tested build.
+resolver. Both returned `com.abhijeet.tvhome/.MainActivity` on the tested build.
 
 ```powershell
 & $env:TV_ADB_BINARY -s $env:TV_HOST shell cmd package resolve-activity --brief --query-flags 524288 -a android.intent.action.MAIN -c android.intent.category.HOME

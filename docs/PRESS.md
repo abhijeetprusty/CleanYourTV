@@ -106,7 +106,7 @@ Wrote about it and not here? Open an issue or a pull request with the link.
 | --- | --- | --- |
 | GIGAZINE | [Developers are trying to use AI to remove ads and tracking from smart TVs](https://gigazine.net/gsc_news/en/20261020-smart-tv-no-ads-tool/) | 20&nbsp;Oct |
 | 生成AIキュレーター (note) | [4年前のテレビをClaudeに任せた開発者、プロンプトの大半は「禁止事項」だった——8つのルールから読むエージェントの任せ方](https://note.com/ai_curator/n/ne9a7dff77e27) | 20&nbsp;Oct |
-| note (Yuki) | [Google TVとAndroid TVのUIをクリーンに！Gathin23/cleanyourtvの解説](https://note.com/arti_sanal/n/n9fcaa04939eb) | 20&nbsp;Oct |
+| note (Yuki) | [Google TVとAndroid TVのUIをクリーンに！abhijeetprusty/CleanYourTVの解説](https://note.com/arti_sanal/n/n9fcaa04939eb) | 20&nbsp;Oct |
 | テクノエッジ TechnoEdge | [Android/Google TVの“広告やおすすめ枠”を消してApple TV風シンプルUIにするOSS無料ツール「CleanYourTV」](https://www.techno-edge.net/article/2026/10/27/5632.html) | 27&nbsp;Oct |
 | ギズモード・ジャパン Gizmodo Japan | [AIを駆使してスマートテレビを「古き良き時代のテレビ」に戻す人たち。](https://www.gizmodo.jp/article/2610-ai-smart-tv-retro/) | 30&nbsp;Oct |
 | GIGAZINE | [開発者たちはAIを使ってスマートテレビから広告とトラッキングを削除しようとしている](https://gigazine.net/news/20261020-smart-tv-no-ads-tool/) | 20&nbsp;Oct |

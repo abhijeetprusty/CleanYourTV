@@ -4,7 +4,7 @@ This is an owner report from 2026-10-26, with a read-back on 2026-10-27. It is
 not a debloat list and not an upstream launcher option. It records a
 keyboard-layout overlay that gives the remote's Settings key a job again on a
 set where `HomeKeyService` breaks held-volume repeat
-([#1680](https://github.com/Gathin23/cleanyourtv/issues/1680)).
+([#1680](https://github.com/abhijeetprusty/CleanYourTV/issues/1680)).
 
 ## Observed firmware
 
@@ -23,7 +23,7 @@ with no accessibility service enabled.
 ## The problem it works around
 
 With `HomeKeyService` bound, holding Volume on this set moves one step instead
-of ramping, as in [#1680](https://github.com/Gathin23/cleanyourtv/issues/1680)
+of ramping, as in [#1680](https://github.com/abhijeetprusty/CleanYourTV/issues/1680)
 and the [key-repeat section](../TROUBLESHOOTING.md#a-key-helper-is-bound-and-a-held-remote-button-stopped-repeating)
 of the troubleshooting guide; the issue also reports that `consume_volume_keys`
 does not help. With the helper off, volume ramps again, but the Settings key
@@ -93,7 +93,7 @@ On the physical remote:
 - Held Volume ramps.
 - The mapping survived a reboot.
 
-A second VH22 owner in [#1680](https://github.com/Gathin23/cleanyourtv/issues/1680)
+A second VH22 owner in [#1680](https://github.com/abhijeetprusty/CleanYourTV/issues/1680)
 used the same idea for the TV key as well, and reports it held across a
 standby/wake and a remote reconnect.
 

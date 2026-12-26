@@ -20,7 +20,7 @@
 #
 # Second unit (same firmware): Developer options showed only "USB debug" and "ADB debug", and toggling them gave
 # neither USB ADB nor usable network ADB; see the
-# [CleanYourTV discussion](https://github.com/Gathin23/cleanyourtv/discussions/2074#discussioncomment-19471670).
+# [CleanYourTV discussion](https://github.com/abhijeetprusty/CleanYourTV/discussions/2074#discussioncomment-19471670).
 # TLS ADB may need the stock `adb` via `TV_ADB_BINARY`; see [native ADB notes](../../tools/native-adb.md).
 #
 # On Projector.20260820.173302 the Wireless debugging switch this paragraph pairs through also comes back off

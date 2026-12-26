@@ -41,7 +41,7 @@
 #   button not repeating is the TV's doing, with or without a key helper.
 # - Remote shortcut keys (Vendor_2717_Product_32b9.kl): YouTube sends BUTTON_3 (scancode 425), Prime Video sends
 #   BUTTON_7 (scancode 207), and Apps button sends ALL_APPS (scancode 216). Enable HomeKeyService
-#   (settings put secure enabled_accessibility_services com.gathin.tvhome/.HomeKeyService) and push
+#   (settings put secure enabled_accessibility_services com.abhijeet.tvhome/.HomeKeyService) and push
 #   examples/xiaomi-mitv-afmu0/theme/config.json with tools/theme.sh: its app_keys give BUTTON_3 and scan:425
 #   YouTube, and BUTTON_7 and scan:207 TrueID TV (com.truedmp.idtv), the app that unit's owner put on the button,
 #   while HomeKeyService answers ALL_APPS so the Apps button opens Home. The config.json at the folder's root,

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/docs/banner.png" alt="CleanYourTV. Votre téléviseur, sans les publicités. Retirez les applications superflues de n'importe quel Android TV ou Google TV par Wi-Fi et remplacez l'écran d'accueil rempli de publicités par un launcher épuré, au style Apple TV. Sans root, sans câble, rien de désinstallé, et une restauration en une ligne." width="800"></a>
+  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/abhijeetprusty/CleanYourTV/main/docs/banner.png" alt="CleanYourTV. Votre téléviseur, sans les publicités. Retirez les applications superflues de n'importe quel Android TV ou Google TV par Wi-Fi et remplacez l'écran d'accueil rempli de publicités par un launcher épuré, au style Apple TV. Sans root, sans câble, rien de désinstallé, et une restauration en une ligne." width="800"></a>
 </p>
 
 <p align="center">
@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gathin23/cleanyourtv/stargazers"><img src="https://img.shields.io/github/stars/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Étoiles"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3AGathin23%2Fcleanyourtv%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="PR fusionnées"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/network/members"><img src="https://img.shields.io/github/forks/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://img.shields.io/github/contributors/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Contributeurs"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/stargazers"><img src="https://img.shields.io/github/stars/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Étoiles"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Aabhijeetprusty%2FCleanYourTV%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="PR fusionnées"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/network/members"><img src="https://img.shields.io/github/forks/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://img.shields.io/github/contributors/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Contributeurs"></a>
   <a href="https://buymeacoffee.com/gathint"><img src="https://img.shields.io/badge/support-%E2%9D%A4-ff5e8a?style=flat&labelColor=15181e" alt="Soutenir le projet, offrir un café"></a>
   <a href="https://www.producthunt.com/products/cleanyourtv"><img src="https://img.shields.io/badge/Product%20Hunt-upvote%20%E2%96%B2-da552f?style=flat&logo=producthunt&logoColor=white&labelColor=15181e" alt="CleanYourTV sur Product Hunt"></a>
 </p>
@@ -51,7 +51,7 @@ trouvent dans la [liste des téléviseurs pris en charge](examples/README.md).
 | **Envie de voir le résultat d'abord** | [Ce que vous obtenez](#ce-que-vous-obtenez) : des captures d'écran du nouvel écran d'accueil. |
 
 **Liens officiels :** [cleanyour.tv](https://cleanyour.tv) et ce dépôt. Les autres domaines qui utilisent ce nom,
-comme cleanyourtv.com, ne sont pas gérés par ce projet ([#1004](https://github.com/Gathin23/cleanyourtv/issues/1004)).
+comme cleanyourtv.com, ne sont pas gérés par ce projet ([#1004](https://github.com/abhijeetprusty/CleanYourTV/issues/1004)).
 CleanYourTV ne publie aucune application dans aucune boutique, et clean-your-tv.net ne nous appartient pas non plus.
 
 [Comment ça marche](#comment-ça-marche) · [Démarrage rapide](#démarrage-rapide) · [Ce que vous obtenez](#ce-que-vous-obtenez) ·
@@ -96,7 +96,7 @@ N'importe lequel de ceux-ci convient : Claude Code (sur [0G Private Computer](ht
 | Où | Que faire |
 |---|---|
 | **1. Sur le téléviseur** | Paramètres → Préférences de l'appareil → À propos → appuyez sept fois sur OK sur **Build** → retour → Options pour les développeurs → activez le **Débogage USB**. Si vous voyez une option Débogage réseau ou Débogage ADB, activez-la aussi. Laissez le téléviseur allumé. |
-| **2. Sur votre ordinateur** | Clonez le dépôt et ouvrez ce dossier dans votre assistant (`git clone https://github.com/Gathin23/cleanyourtv`), puis collez [`PROMPT.md`](PROMPT.md) en indiquant le modèle de votre téléviseur. |
+| **2. Sur votre ordinateur** | Clonez le dépôt et ouvrez ce dossier dans votre assistant (`git clone https://github.com/abhijeetprusty/CleanYourTV`), puis collez [`PROMPT.md`](PROMPT.md) en indiquant le modèle de votre téléviseur. |
 | **3. Suivez le déroulement** | Acceptez « Autoriser le débogage USB ? » sur le téléviseur, puis répondez à la liste de questions : quelles applications vous utilisez, la taille du dock et l'ordre des applications, et s'il faut garder l'assistant vocal, Chromecast et les mises à jour. |
 
 Le clonage compte : l'assistant réutilise les scripts `tools/disable.sh` et `launcher/build-and-install.sh` de ce
@@ -523,7 +523,7 @@ Plus de détails, avec les chemins pour Google TV, Android TV et Fire OS :
 
 Pas depuis ce dépôt. Chromecast intégré reste disponible pour les téléphones Android. Pour les iPhone,
 [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server) fonctionne ; un script
-d'installation pour celui-ci se trouve dans la [PR #84](https://github.com/Gathin23/cleanyourtv/pull/84).
+d'installation pour celui-ci se trouve dans la [PR #84](https://github.com/abhijeetprusty/CleanYourTV/pull/84).
 
 </details>
 
@@ -564,12 +564,12 @@ demandons. Vous contribuez par l'intermédiaire d'un agent de code ? [AGENTS.md]
 
 Les personnes dont le travail figure dans ce dépôt :
 
-<a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://contrib.rocks/image?repo=Gathin23/cleanyourtv&columns=16&max=400" alt="Contributeurs"></a>
+<a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://contrib.rocks/image?repo=abhijeetprusty/CleanYourTV&columns=16&max=400" alt="Contributeurs"></a>
 
 <details>
 <summary><strong>Historique des étoiles</strong></summary>
 
-<a href="https://star-history.com/#Gathin23/cleanyourtv&Date"><img src="https://api.star-history.com/svg?repos=Gathin23/cleanyourtv&type=Date" alt="Graphique de l'historique des étoiles" width="640"></a>
+<a href="https://star-history.com/#abhijeetprusty/CleanYourTV&Date"><img src="https://api.star-history.com/svg?repos=abhijeetprusty/CleanYourTV&type=Date" alt="Graphique de l'historique des étoiles" width="640"></a>
 
 </details>
 
@@ -577,9 +577,9 @@ Les personnes dont le travail figure dans ce dépôt :
 
 | Pour | Où |
 |---|---|
-| **Questions sur votre téléviseur** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
+| **Questions sur votre téléviseur** | [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) |
 | **Presse et demandes** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Problèmes de sécurité** | Signalez-les en privé via l'[onglet Security](https://github.com/Gathin23/cleanyourtv/security), voir [`SECURITY.md`](SECURITY.md) |
+| **Problèmes de sécurité** | Signalez-les en privé via l'[onglet Security](https://github.com/abhijeetprusty/CleanYourTV/security), voir [`SECURITY.md`](SECURITY.md) |
 
 ## Mentions légales
 

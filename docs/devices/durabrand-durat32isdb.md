@@ -6,7 +6,7 @@ list header has no room for: the first owner's report, the packages the firmware
 the factory-menu trap.
 
 The first report came from
-[#470](https://github.com/Gathin23/cleanyourtv/issues/470): one session and one day of use, no
+[#470](https://github.com/abhijeetprusty/CleanYourTV/issues/470): one session and one day of use, no
 launcher installed. On its own it was **not** a tested list in the `examples/` sense - CONTRIBUTING
 asks for several days of living with a list before it goes there - so its packages and the two traps
 that came with them were recorded here first.
@@ -57,7 +57,7 @@ end of that session.
 - `com.google.android.tvrecommendations` and `com.haier.launcher.haiermatrix` come back on every
   boot: `com.at.factory.factorymanager` calls `enableApp` for both, and the second is a system app
   re-enabled during the boot package scan. Disabling them looks like it worked until the next
-  restart. `tools/check.py` ([#434](https://github.com/Gathin23/cleanyourtv/pull/434)) reports that
+  restart. `tools/check.py` ([#434](https://github.com/abhijeetprusty/CleanYourTV/pull/434)) reports that
   drift for a list - exit 1 naming what a firmware update turned back on, `--fix` to disable it
   again - so after an update run
   `TV_HOST=<tv ip> tools/venv/bin/python -I tools/check.py examples/durabrand-durat32isdb/debloat.txt`.

@@ -41,7 +41,7 @@ GUIDE = ROOT / "docs" / "firmware-updates.md"
 JOB = "## Exit codes, and a weekly job"
 CHECK = ROOT / "tools" / "check.py"
 STOCK = "com.google.android.tvlauncher"
-CUSTOM = "com.gathin.tvhome"
+CUSTOM = "com.abhijeet.tvhome"
 HEADING = "## After a firmware update"
 
 

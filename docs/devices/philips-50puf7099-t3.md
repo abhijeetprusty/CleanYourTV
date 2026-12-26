@@ -63,8 +63,8 @@ pm query-services -a android.service.dreams.DreamService
 answers `No services found`. After the launcher install, point it at the launcher's own clock:
 
 ```sh
-settings put secure screensaver_components com.gathin.tvhome/.ClockDream
-settings put secure screensaver_default_component com.gathin.tvhome/.ClockDream
+settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream
+settings put secure screensaver_default_component com.abhijeet.tvhome/.ClockDream
 ```
 
 ## `org.droidtv.usagelogger` and the TV_INPUT_HARDWARE guard
@@ -112,7 +112,7 @@ Applied with `tools/disable.sh`, then the launcher handover, then a reboot:
   plus the two firmware upgraders uncommented for this session — nothing was re-enabled by the
   firmware, and no other package was disabled by accident.
 - `cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME`
-  answers `com.gathin.tvhome/.MainActivity`.
+  answers `com.abhijeet.tvhome/.MainActivity`.
 - `pm query-services --components -a android.media.tv.TvInputService` still answers with
   `com.tpv.tvinput`'s six services, and the input menu still opens and lists HDMI 1, HDMI 2,
   HDMI 3 and composite.
@@ -133,7 +133,7 @@ Applied with `tools/disable.sh`, then the launcher handover, then a reboot:
   answers, but no cable was plugged in and no picture was seen.
 - **Standby and wake were not tested.** Whether the set comes back to the launcher after a long
   standby is unknown.
-- The launcher installed is the repo's own build, `com.gathin.tvhome` version 3.0 (versionCode 9).
+- The launcher installed is the repo's own build, `com.abhijeet.tvhome` version 3.0 (versionCode 9).
   It was built from a clone of this repo, where `minSdk` is the literal 26 in
   `launcher/app/build.gradle` and `launcherApplicationId` is the only project property the build reads,
   so `-PlauncherMinSdk` is not a flag this repo answers. A set below Android 8 needs a fork that builds

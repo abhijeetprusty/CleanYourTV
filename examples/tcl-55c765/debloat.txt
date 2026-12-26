@@ -5,7 +5,7 @@
 # Tested on one set, 29 November 2026. Applied with tools/disable.sh in six batches, a screenshot after each,
 # Home checked after each. Rebooted after the debloat (every package below stayed disabled, Home came back)
 # and again after the Clean Your TV launcher was installed: everything stayed disabled, Home came back on
-# com.gathin.tvhome, both key helpers were bound again and Ethernet and ADB came back on their own. HDMI 1,
+# com.abhijeet.tvhome, both key helpers were bound again and Ethernet and ADB came back on their own. HDMI 1,
 # Live TV, the Source key QuickPanel, the Inputs menu, AirPlay, YouTube, Netflix, volume and a game controller
 # were checked with the real remote after the debloat.
 #

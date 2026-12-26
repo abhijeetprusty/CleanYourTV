@@ -17,7 +17,7 @@ The launcher stays small on purpose, so pick the smallest home that fits:
 | A TV model, a fix, a translation, a small switch that is off by default | A pull request here (sections 1 to 3 below); a new switch with a screenshot in [`docs/switches.md`](docs/switches.md) |
 | A new look: colours, wallpaper, dock, columns | [`themes/`](themes/README.md), with a screenshot from a real TV |
 | A widget or tile that can be its own small app | [`addons/`](addons/README.md), as a module card with a screenshot from a real TV; it never touches `launcher/` |
-| A new tool most owners will not run, such as a screen recorder or a heap-dump parser | A gist or your own repository, not [`tools/`](tools/), linked from [`SHOWCASE.md`](SHOWCASE.md) or the PR it helps ([#4531](https://github.com/Gathin23/cleanyourtv/pull/4531), [#4533](https://github.com/Gathin23/cleanyourtv/pull/4533)) |
+| A new tool most owners will not run, such as a screen recorder or a heap-dump parser | A gist or your own repository, not [`tools/`](tools/), linked from [`SHOWCASE.md`](SHOWCASE.md) or the PR it helps ([#4531](https://github.com/abhijeetprusty/CleanYourTV/pull/4531), [#4533](https://github.com/abhijeetprusty/CleanYourTV/pull/4533)) |
 | A whole new launcher, a heavy restyle, a port to another platform | Your own repo, plus one row in [`SHOWCASE.md`](SHOWCASE.md) (section 4) |
 
 Everything merged into `themes/` and `addons/` shows up on [cleanyour.tv/addons](https://cleanyour.tv/addons).
@@ -67,7 +67,7 @@ Android's own packages are not bloat either. Never list the permission controlle
 installer, ext services or ext shared, module metadata, a `com.google.android.overlay.modules*`
 overlay, systemui, shell, phone, settings, tv.settings, `android`, or a `com.android.providers.*`
 package other than calendar, contacts, user dictionary and blocked numbers. A TV that loses one of
-them may never boot again ([#884](https://github.com/Gathin23/cleanyourtv/issues/884), and
+them may never boot again ([#884](https://github.com/abhijeetprusty/CleanYourTV/issues/884), and
 [what to do if it already happened](docs/TROUBLESHOOTING.md#working-on-the-tv)), so
 `tools/disable.sh`, `disable.ps1` and `check.py --fix` refuse such a list outright, with no switch to
 override it, and a pull request that names them comes back for a rework.

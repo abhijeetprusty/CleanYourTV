@@ -35,7 +35,7 @@
 # volume key step once on this firmware.
 #
 # Tested on the day of the debloat (2026-11-04), one reboot, not yet lived with for days.
-# After the reboot Home was com.gathin.tvhome and every package named below was still disabled.
+# After the reboot Home was com.abhijeet.tvhome and every package named below was still disabled.
 # No separate firmware-updater package; updates live in Settings.
 #
 # Kept on purpose: com.mediatek.tvinput, com.mediatek.tv.agent, com.mediatek.hotkey.dispatcher,

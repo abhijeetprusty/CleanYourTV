@@ -65,7 +65,7 @@ address. With setupwraith off, the HOME query listed only `launcherx` and `Fallb
 
 ## Power-on and Home
 
-After both reboots `logcat -b events` showed `FallbackHome` and then `com.gathin.tvhome/.MainActivity`;
+After both reboots `logcat -b events` showed `FallbackHome` and then `com.abhijeet.tvhome/.MainActivity`;
 the firmware did not put `com.mediatek.wwtv.tvcenter` on screen by itself, so neither `power_on_home`
 nor `boot_to_live_tv` was set. Down from the dock moved one row into the grid, Up twice reached the
 top bar, and the Inputs menu listed HDMI 1 to 4, AV (composite) and Live TV. Pressed on the real remote

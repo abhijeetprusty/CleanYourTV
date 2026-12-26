@@ -50,7 +50,7 @@ Android 電視和 Android 手機使用相同的偵錯橋接工具。在電視的
 | 步驟 | 操作 |
 |---|---|
 | 1. 電視端 | 開啟「設定 → 裝置偏好設定 → 關於」，在「版本號碼／Build」上連按七次確定，返回後進入開發人員選項。傳統 5555 連線需開啟 USB 偵錯；如果另有網路偵錯或 ADB 偵錯開關，也要開啟。支援加密無線偵錯的電視可依[配對指南](tools/native-adb.md)連線。選單名稱會因機型而異。 |
-| 2. 電腦端 | 複製儲存庫（`git clone https://github.com/Gathin23/cleanyourtv`），在助理中開啟該資料夾，再貼上 [`PROMPT.md`](PROMPT.md) 的內容並填入電視型號。 |
+| 2. 電腦端 | 複製儲存庫（`git clone https://github.com/abhijeetprusty/CleanYourTV`），在助理中開啟該資料夾，再貼上 [`PROMPT.md`](PROMPT.md) 的內容並填入電視型號。 |
 | 3. 確認需求 | 依連線方式在電視上接受「允許 USB 偵錯？」授權或完成無線偵錯配對；告訴助理常用的應用程式、快捷列的大小與排列順序，以及是否保留語音助理、Chromecast、Miracast 和系統更新。 |
 | 4. 檢查結果 | 按提示完成備份、清理和安裝，檢查應用程式啟動、遙控器、輸入來源與還原方式；最後[關閉偵錯並確認連接埠已關閉](#完成後關閉-adb)。 |
 
@@ -189,7 +189,7 @@ tools/disable.sh examples/xiaomi-mi-tv-4a/debloat.txt
 
 ### 3. 編譯並安裝啟動器
 
-啟動器的套件名稱是 `com.gathin.tvhome`。本機編譯需要完整的 JDK 17 至 22（僅有 JRE 不足）、Android SDK Platform 34 與 Build Tools 34.0.0 或更新的 34.x 版本。JDK 23 以上無法配合目前的 Gradle 8.9；較新的 Android SDK Platform 不能取代 Platform 34。macOS 可使用：
+啟動器的套件名稱是 `com.abhijeet.tvhome`。本機編譯需要完整的 JDK 17 至 22（僅有 JRE 不足）、Android SDK Platform 34 與 Build Tools 34.0.0 或更新的 34.x 版本。JDK 23 以上無法配合目前的 Gradle 8.9；較新的 Android SDK Platform 不能取代 Platform 34。macOS 可使用：
 
 ```bash
 brew install openjdk@17 android-commandlinetools
@@ -303,21 +303,21 @@ TV_HOST=192.168.1.50 tools/theme.sh --reset
 - **語言：**啟動器預設跟隨電視的系統語言，已包含正體中文（臺灣）。可在 `config.xml` 或主題的 `locale` 指定語言標籤，例如 `zh-TW`；留空則使用系統語言。Android 13 以上也可透過系統為啟動器單獨設定語言；如要使用系統設定，請先清空內建設定與目前主題的 `locale`，並重新建置或推送所需的設定：
 
   ```bash
-  tools/venv/bin/python -I tools/tv.py 'cmd locale set-app-locales com.gathin.tvhome --locales zh-TW'
+  tools/venv/bin/python -I tools/tv.py 'cmd locale set-app-locales com.abhijeet.tvhome --locales zh-TW'
   ```
 
-  查詢系統的應用程式語言設定可用 `cmd locale get-app-locales com.gathin.tvhome`；改為英文時將 `zh-TW` 換成 `en`。Android 12 以下沒有此系統指令，可使用上述 `locale` 設定或變更電視系統語言。
+  查詢系統的應用程式語言設定可用 `cmd locale get-app-locales com.abhijeet.tvhome`；改為英文時將 `zh-TW` 換成 `en`。Android 12 以下沒有此系統指令，可使用上述 `locale` 設定或變更電視系統語言。
 
 - **時鐘螢幕保護程式：**在電視的螢幕保護程式設定中選擇「時鐘（Clock）」，或執行：
 
   ```bash
-  tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.ClockDream; settings put secure screensaver_enabled 1'
+  tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream; settings put secure screensaver_enabled 1'
   ```
 
 - **輸入來源鍵：**macOS／Linux 安裝時可使用 `INPUT_KEY_SERVICE=1` 啟用無障礙服務，支援 Google TV 遙控器的輸入來源按鈕；Windows 使用 `-InputKeyService`。
 - **Home／設定鍵與應用程式按鍵：**macOS／Linux 安裝時可使用 `HOME_KEY_SERVICE=1`，搭配 `config.xml` 或主題中的 `app_keys` 等設定；Windows 使用 `-HomeKeyService`。`settings_key_panel` 可讓設定鍵開啟快捷設定面板。`app_keys` 也可將按鈕指定為 `library`，開啟啟動器的應用程式庫；需啟用 `app_library` 和對應的按鍵服務。詳細按鍵設定見[英文啟動器說明](docs/launcher.md#remote-keys)及[設定鍵格式](themes/README.md#keys)。
 
-無障礙按鍵服務必須用**實體遙控器**驗證，注入按鍵不算驗證。`am force-stop com.gathin.tvhome` 預設會關閉這些輔助服務；若啟用 `restore_key_services` 並在安裝時使用 `RESTORE_KEY_SERVICES=1` 授權，回到 Home 後會嘗試恢復。詳見[疑難排解](docs/TROUBLESHOOTING.md)與[功能設定](themes/README.md#keys)。
+無障礙按鍵服務必須用**實體遙控器**驗證，注入按鍵不算驗證。`am force-stop com.abhijeet.tvhome` 預設會關閉這些輔助服務；若啟用 `restore_key_services` 並在安裝時使用 `RESTORE_KEY_SERVICES=1` 授權，回到 Home 後會嘗試恢復。詳見[疑難排解](docs/TROUBLESHOOTING.md)與[功能設定](themes/README.md#keys)。
 
 ### 模組卡片
 
@@ -420,7 +420,7 @@ Google TV 可檢查廣告個人化、位置、使用情況與診斷、持續掃�
 
 ## 聯絡與安全通報
 
-電視使用問題請到 [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) 討論。媒體與其他聯絡方式見[英文聯絡資訊](README.md#contact)。安全漏洞請透過儲存庫的 [Security 頁面](https://github.com/Gathin23/cleanyourtv/security)私下回報，詳見 [`SECURITY.md`](SECURITY.md)。
+電視使用問題請到 [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) 討論。媒體與其他聯絡方式見[英文聯絡資訊](README.md#contact)。安全漏洞請透過儲存庫的 [Security 頁面](https://github.com/abhijeetprusty/CleanYourTV/security)私下回報，詳見 [`SECURITY.md`](SECURITY.md)。
 
 ## 法律聲明
 

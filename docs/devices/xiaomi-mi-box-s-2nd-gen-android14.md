@@ -18,7 +18,7 @@ Then set `stock_home_redirect` in your launcher config to `"com.google.android.a
 
 ## 2. Re-check `enabled_accessibility_services` order after reinstalling
 
-Reinstalling `com.gathin.tvhome` over running accessibility services can flip the order of entries in `settings get secure enabled_accessibility_services` (observed flipping from `HomeKeyService:InputKeyService` to `InputKeyService:HomeKeyService`).
+Reinstalling `com.abhijeet.tvhome` over running accessibility services can flip the order of entries in `settings get secure enabled_accessibility_services` (observed flipping from `HomeKeyService:InputKeyService` to `InputKeyService:HomeKeyService`).
 
 After any reinstall or upgrade, verify both services are enabled, bound with `capabilities=8`, and in the expected order:
 
@@ -30,7 +30,7 @@ dumpsys accessibility
 
 Expected:
 
-- `enabled_accessibility_services` = `com.gathin.tvhome/.HomeKeyService:com.gathin.tvhome/.InputKeyService`
+- `enabled_accessibility_services` = `com.abhijeet.tvhome/.HomeKeyService:com.abhijeet.tvhome/.InputKeyService`
 - `accessibility_enabled` = `1`
 - Both services listed under `Bound services:` with `Crashed services:{}`
 

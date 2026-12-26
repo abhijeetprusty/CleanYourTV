@@ -52,7 +52,7 @@ com.mediatek.wwtv.setupwizard
 # IPTV app, this set has it off; keep it if you use it
 # com.onnet.systems.iptv.skypro
 
-# Stock Launcher (disabled once com.gathin.tvhome owns Home)
+# Stock Launcher (disabled once com.abhijeet.tvhome owns Home)
 # user-installed launcher (Projectivy) on this set, not stock
 # com.spocky.projengmenu
 com.google.android.tvlauncher

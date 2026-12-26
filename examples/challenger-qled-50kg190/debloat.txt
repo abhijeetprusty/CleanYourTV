@@ -19,7 +19,7 @@
 # <tv ip> <port> straight after, then tools/adb-closed.py <tv ip> once the TV has been restarted.
 #
 # Rebooted after applying, with the launcher from this repo installed: every package below stayed disabled,
-# Home stayed on com.gathin.tvhome, and the TV came back on its Wi-Fi network on its own.
+# Home stayed on com.abhijeet.tvhome, and the TV came back on its Wi-Fi network on its own.
 #
 # Kept: Chromecast (com.google.android.apps.mediashell), the voice assistant (com.google.android.katniss),
 # Miracast, the Live TV app, the firmware updater, and com.mediatek.tv.agent, which routes

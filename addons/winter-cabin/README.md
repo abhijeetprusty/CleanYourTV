@@ -36,4 +36,4 @@ Back closed them. The TV was not rebooted or left to reach its idle timeout duri
 MIT, under the repository [license](../../LICENSE). Original procedural scene by
 [TylerBuza](https://github.com/TylerBuza) with AI coding assistance. Its Activity and
 DreamService follow CleanYourTV add-on patterns; the Gradle wrapper keeps its upstream
-Apache 2.0 license. Background: [Winter Cabin proposal](https://github.com/Gathin23/cleanyourtv/discussions/4010).
+Apache 2.0 license. Background: [Winter Cabin proposal](https://github.com/abhijeetprusty/CleanYourTV/discussions/4010).

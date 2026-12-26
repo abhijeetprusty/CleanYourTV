@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/docs/banner.png" alt="CleanYourTV. Your TV, minus the ads. Strip the bloatware from any Android TV or Google TV over Wi-Fi and replace the ad-filled home screen with a clean launcher that looks like an Apple TV. No root, no cable, nothing uninstalled, and a one-line restore." width="800"></a>
+  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/abhijeetprusty/CleanYourTV/main/docs/banner.png" alt="CleanYourTV. Your TV, minus the ads. Strip the bloatware from any Android TV or Google TV over Wi-Fi and replace the ad-filled home screen with a clean launcher that looks like an Apple TV. No root, no cable, nothing uninstalled, and a one-line restore." width="800"></a>
 </p>
 
 <p align="center">
@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gathin23/cleanyourtv/stargazers"><img src="https://img.shields.io/github/stars/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Stars"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3AGathin23%2Fcleanyourtv%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="Merged PRs"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/network/members"><img src="https://img.shields.io/github/forks/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://img.shields.io/github/contributors/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Contributors"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/stargazers"><img src="https://img.shields.io/github/stars/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Stars"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Aabhijeetprusty%2FCleanYourTV%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="Merged PRs"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/network/members"><img src="https://img.shields.io/github/forks/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://img.shields.io/github/contributors/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Contributors"></a>
   <a href="https://buymeacoffee.com/gathint"><img src="https://img.shields.io/badge/support-%E2%9D%A4-ff5e8a?style=flat&labelColor=15181e" alt="Support, buy me a coffee"></a>
   <a href="https://www.producthunt.com/products/cleanyourtv"><img src="https://img.shields.io/badge/Product%20Hunt-upvote%20%E2%96%B2-da552f?style=flat&logo=producthunt&logoColor=white&labelColor=15181e" alt="CleanYourTV on Product Hunt"></a>
 </p>
@@ -33,7 +33,7 @@
 | **Want to see it first** | [What you get](#what-you-get): screenshots of the new home screen. |
 
 **Official links:** [cleanyour.tv](https://cleanyour.tv) and this repo. Other domains using the name, such as
-cleanyourtv.com, are not run by this project ([#1004](https://github.com/Gathin23/cleanyourtv/issues/1004)).
+cleanyourtv.com, are not run by this project ([#1004](https://github.com/abhijeetprusty/CleanYourTV/issues/1004)).
 CleanYourTV publishes no app in any app store, and clean-your-tv.net is not ours either.
 
 [How it works](#how-it-works) · [Quick start](#quick-start) · [What you get](#what-you-get) ·
@@ -76,7 +76,7 @@ Any of these work: Claude Code (on [0G Private Computer](https://pc.0g.ai/?utm_s
 | Where | What to do |
 |---|---|
 | **1. On the TV** | Settings → Device Preferences → About → press OK on **Build** seven times → back → Developer options → **USB debugging** on. If you see a Network or ADB debugging toggle, turn that on too. On some Sony sets it's Settings → System → About → **Android TV OS build**, and Developer options shows only **ADB debugging**: turn that on. Keep the TV on. |
-| **2. On your computer** | Clone the repo and open that folder in your assistant (`git clone https://github.com/Gathin23/cleanyourtv`), then paste [`PROMPT.md`](PROMPT.md) and fill in your TV model. |
+| **2. On your computer** | Clone the repo and open that folder in your assistant (`git clone https://github.com/abhijeetprusty/CleanYourTV`), then paste [`PROMPT.md`](PROMPT.md) and fill in your TV model. |
 | **3. Follow along** | Accept "Allow USB debugging?" on the TV, then answer the checklist: which apps you use, the dock size and app order, whether to keep the voice assistant, Chromecast and updates. |
 
 Cloning matters: the assistant reuses this repo's `tools/disable.sh` and `launcher/build-and-install.sh`
@@ -519,7 +519,7 @@ More, with the paths for Google TV, Android TV and Fire OS:
 
 Not from this repo. Chromecast built-in stays for Android phones. For iPhones,
 [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server) works; an install
-script for it is in [PR #84](https://github.com/Gathin23/cleanyourtv/pull/84).
+script for it is in [PR #84](https://github.com/abhijeetprusty/CleanYourTV/pull/84).
 
 </details>
 
@@ -557,12 +557,12 @@ Contributing through a coding agent? [AGENTS.md](AGENTS.md) gives it the same ru
 
 The people whose work is in this repo:
 
-<a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://contrib.rocks/image?repo=Gathin23/cleanyourtv&columns=16&max=400" alt="Contributors"></a>
+<a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://contrib.rocks/image?repo=abhijeetprusty/CleanYourTV&columns=16&max=400" alt="Contributors"></a>
 
 <details>
 <summary><strong>Star history</strong></summary>
 
-<a href="https://star-history.com/#Gathin23/cleanyourtv&Date"><img src="https://api.star-history.com/svg?repos=Gathin23/cleanyourtv&type=Date" alt="Star history chart" width="640"></a>
+<a href="https://star-history.com/#abhijeetprusty/CleanYourTV&Date"><img src="https://api.star-history.com/svg?repos=abhijeetprusty/CleanYourTV&type=Date" alt="Star history chart" width="640"></a>
 
 </details>
 
@@ -570,9 +570,9 @@ The people whose work is in this repo:
 
 | For | Where |
 |---|---|
-| **Questions about your TV** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
+| **Questions about your TV** | [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) |
 | **Press and queries** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Security issues** | Report them privately through the [Security tab](https://github.com/Gathin23/cleanyourtv/security), see [`SECURITY.md`](SECURITY.md) |
+| **Security issues** | Report them privately through the [Security tab](https://github.com/abhijeetprusty/CleanYourTV/security), see [`SECURITY.md`](SECURITY.md) |
 
 ## Legal
 

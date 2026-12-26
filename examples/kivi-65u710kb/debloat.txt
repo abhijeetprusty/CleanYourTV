@@ -90,7 +90,7 @@ com.google.android.boot.appsplashscreen
 com.google.android.tv.frameworkpackagestubs
 com.google.android.syncadapters.calendar
 
-# --- replaced by com.gathin.tvhome ------------------------------------------
+# --- replaced by com.abhijeet.tvhome ------------------------------------------
 # The install script disables the stock launcher itself once the replacement owns Home;
 # disable.sh's Home guard leaves this line on until then.
 com.google.android.tvlauncher

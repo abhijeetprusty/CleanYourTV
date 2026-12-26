@@ -1,7 +1,7 @@
 # XGIMI Z9X 4K (旗舰版) China, `horse_popular`: the stock Home has to stay enabled
 
 One unit, mainland China, read on the projector by its owner and posted as
-[#4478](https://github.com/Gathin23/cleanyourtv/issues/4478) on 2026-11-25. This records what that unit did;
+[#4478](https://github.com/abhijeetprusty/CleanYourTV/issues/4478) on 2026-11-25. This records what that unit did;
 nothing here was measured by this repository, and it is not a debloat list.
 
 It is **not** the set in [`examples/xgimi-z9x-china`](../../examples/xgimi-z9x-china/README.md). That unit is

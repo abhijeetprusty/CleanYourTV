@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 NOTE = ROOT / "docs" / "devices" / "wanbo-x2-pro.md"
 EXAMPLES_README = ROOT / "examples" / "README.md"
 INDEX_HEADING = "Notes for models that have no tested list yet"
-ISSUE = "https://github.com/Gathin23/cleanyourtv/issues/2809"
+ISSUE = "https://github.com/abhijeetprusty/CleanYourTV/issues/2809"
 
 LINK = re.compile(r"\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 EXTERNAL = ("http://", "https://", "mailto:", "#")
@@ -148,7 +148,7 @@ class WanboX2ProNoteTest(unittest.TestCase):
                          image_links("[firmware](https://drive.google.com/file/d/abc/view)\n"))
 
     def test_a_page_link_is_not_an_image(self):
-        self.assertEqual([], image_links("[the issue](https://github.com/Gathin23/cleanyourtv/issues/2809)\n"))
+        self.assertEqual([], image_links("[the issue](https://github.com/abhijeetprusty/CleanYourTV/issues/2809)\n"))
 
 
 def broken_links_path(text, name="page.md"):

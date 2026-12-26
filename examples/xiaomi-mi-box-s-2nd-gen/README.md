@@ -53,7 +53,7 @@ Wi‑Fi, Chromecast, Google Assistant, SmartTube, scancode shortcuts with partne
 
 Tested on Xiaomi TV Box S (2nd Gen), **MiTV-AFKR0 / jaws**, **Android 11 (SDK 30)**,
 build **`RTT0.211222.001.767 release-keys`**, from Windows 11. Initial setup was tested on
-2026-10-24, with physical remote shortcut checks on 2026-11-11. See [compatibility report #1459](https://github.com/Gathin23/cleanyourtv/discussions/1459).
+2026-10-24, with physical remote shortcut checks on 2026-11-11. See [compatibility report #1459](https://github.com/abhijeetprusty/CleanYourTV/discussions/1459).
 This report does not validate every optional package in the shared debloat list.
 
 ### Home and saved Wi-Fi

@@ -24,11 +24,11 @@ new launcher and only then disables launcherx.
 TV_HOST=<tv ip> tools/disable.sh examples/tcl-55c7k-uk/debloat.txt
 HOME_KEY_SERVICE=1 TV_HOST=<tv ip> launcher/build-and-install.sh
 TV_HOST=<tv ip> tools/theme.sh examples/tcl-55c7k-uk
-tools/tv.py "cmd appops set com.gathin.tvhome AUTO_START allow; cmd appops write-settings; settings put secure accessibility_enabled 1"
+tools/tv.py "cmd appops set com.abhijeet.tvhome AUTO_START allow; cmd appops write-settings; settings put secure accessibility_enabled 1"
 ```
 
 `disable.sh` skips launcherx on the first run (its Home guard), and dreamx should go only after the screensaver
-is switched to `com.gathin.tvhome/.ClockDream` (`settings put secure screensaver_components ...`). The last line is
+is switched to `com.abhijeet.tvhome/.ClockDream` (`settings put secure screensaver_components ...`). The last line is
 needed for the remote buttons to keep working after a restart; see below. On the 50C7K the keys in `config.json`
 were set in `launcher/app/src/main/res/values/config.xml` instead and the theme push was not run; the keys are the
 same.
@@ -274,11 +274,11 @@ TCL 75C81K QD-Mini LED (2025), model "Smart TV Pro", device `G08`, product `G08_
 Google TV 14 (SDK 34), firmware `UTT2.250416.001 AU02`, on its built-in Ethernet port with no saved Wi-Fi. Set up
 on 2 and 3 November 2026 from this list, 25 of its 32 entries in three batches with screenshots between them,
 then setupwraith, the launcher (built locally with JDK 17 and SDK 34, `HOME_KEY_SERVICE=1`) and dreamx after the
-screensaver was switched to `com.gathin.tvhome/.ClockDream`. Kept by choice: Assistant (`katniss`), Netflix (both
+screensaver was switched to `com.abhijeet.tvhome/.ClockDream`. Kept by choice: Assistant (`katniss`), Netflix (both
 packages), Miracast, MagiConnect/T-Cast, the game bar and T-Solo. `ttvs` was disabled for the Samba TV ACR it
 carries; the owner accepts that firmware updates need it re-enabled first. Three reboots over the two days: every
 package stayed disabled (26 in user 0, the 25 from the list plus launcherx), Home came back as
-`com.gathin.tvhome/.MainActivity` after `FallbackHome`, and Ethernet and port 5555 were back within about 20 s.
+`com.abhijeet.tvhome/.MainActivity` after `FallbackHome`, and Ethernet and port 5555 were back within about 20 s.
 
 - **setupwraith and Ethernet**: as on the 50C71K, `disable.sh` skipped setupwraith because `dumpsys wifi`
   printed no `cname=`. `cmd wifi list-networks` said "No networks" and the TV was on `eth0`, so
@@ -308,8 +308,8 @@ on 7 November 2026 in one session from this list as the 75C81K report above appl
 `com.android.ondevicepersonalization.services` as on the 50C71K, in three batches with screenshots and the Input
 button's source panel checked between them. Then setupwraith, the launcher (built in Docker with
 `tools/docker-build.sh`, installed with `SKIP_BUILD=1 HOME_KEY_SERVICE=1`) and dreamx once the screensaver was
-switched to `com.gathin.tvhome/.ClockDream`. Rebooted once with ADB: every package stayed disabled (26 in user 0,
-the 25 the owner applied plus launcherx), Home came back as `com.gathin.tvhome/.MainActivity`, and Wi-Fi and port
+switched to `com.abhijeet.tvhome/.ClockDream`. Rebooted once with ADB: every package stayed disabled (26 in user 0,
+the 25 the owner applied plus launcherx), Home came back as `com.abhijeet.tvhome/.MainActivity`, and Wi-Fi and port
 5555 were back within about 35 s. A final restart followed with Developer options off.
 
 **Different choices from the UK unit:** `com.tcl.ttvs` kept, for firmware updates, as on the C6K, 55P8K and
@@ -329,8 +329,8 @@ Miracast, MagiConnect/T-Cast, the game bar, the USB media player and gallery, T-
   Home, Back and volume on the real remote, and the four shortcut buttons again after the final restart with
   debugging off. Held volume moves one step per press with the helper bound; the owner kept the buttons.
 - **A force-stop clears the helper's setting here, not only its binding**: after `am force-stop
-  com.gathin.tvhome`, `settings get secure enabled_accessibility_services` answered `null`, so the helper would
-  not have come back at the next boot either. Writing `com.gathin.tvhome/.HomeKeyService` back into
+  com.abhijeet.tvhome`, `settings get secure enabled_accessibility_services` answered `null`, so the helper would
+  not have come back at the next boot either. Writing `com.abhijeet.tvhome/.HomeKeyService` back into
   `enabled_accessibility_services`, with `accessibility_enabled` 1, bound it again at once.
 - **Input panel**: TCL's source panel (`com.tcl.suspension`) kept opening after every batch. Its TCL Channel and
   User Guide shortcuts still show in the panel with `com.tcl.channelplus` and `com.tcl.ocean.instructions`
@@ -408,7 +408,7 @@ between them, plus `com.android.adservices.api`, `com.android.federatedcompute.s
 `com.android.ondevicepersonalization.services` as on the 50C71K, and the preinstalled iQIYI (`com.iqiyi.i18n.tv`)
 and Google TV / Play Movies (`com.google.android.videos`) apps the owner does not use. Then setupwraith, the
 launcher (built locally with JDK 21, installed with `-HomeKeyService -RestoreKeyServices`) and dreamx once the
-screensaver was switched to `com.gathin.tvhome/.ClockDream`.
+screensaver was switched to `com.abhijeet.tvhome/.ClockDream`.
 
 **Different choices from the UK unit:** `com.tcl.ttvs` kept, for firmware updates. Also kept: Assistant
 (`katniss`), YouTube, YouTube Music, Prime Video, Chromecast, AirPlay, Miracast, MagiConnect/T-Cast, the game bar,
@@ -416,7 +416,7 @@ the USB media player and gallery, T-Solo and the soundbar updater. Netflix (both
 
 - **Two reboots**: after the three batches every package stayed disabled; after the launcher handover all
   packages from the five batches plus launcherx were still disabled, Home came back as
-  `com.gathin.tvhome/.MainActivity`, `HomeKeyService` was bound again, the Clock screensaver was still set and the
+  `com.abhijeet.tvhome/.MainActivity`, `HomeKeyService` was bound again, the Clock screensaver was still set and the
   TV was back on Ethernet.
 - **setupwraith owned the saved Wi-Fi networks** (`cname=com.google.android.tungsten.setupwraith`). The set is
   wired and its Wi-Fi was off, so the owner agreed to lose them and it was disabled with `FORCE_SETUPWRAITH=1`;
@@ -436,7 +436,7 @@ the USB media player and gallery, T-Solo and the soundbar updater. Netflix (both
   Guide shortcuts still show with `com.tcl.channelplus` and `com.tcl.ocean.instructions` disabled, as on the
   85C81K.
 - **Google TV Remote protocol**: the phone-remote service was left alone, and a Home Assistant Android TV Remote
-  integration kept seeing the set and reported `com.gathin.tvhome` as the current app.
+  integration kept seeing the set and reported `com.abhijeet.tvhome` as the current app.
 - `wm size` shows the same factory override of 1920x1080, density 320.
 
 The held-volume behaviour with the helper bound was not measured on this unit. This is a single-session

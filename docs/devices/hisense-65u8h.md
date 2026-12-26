@@ -25,7 +25,7 @@ resolved to `launcherx`. After disabling `launcherx`, `setupwraith`'s `.Recovery
 `setupwraith` also owned the saved Wi-Fi network: `dumpsys wifi` showed only its `cname`. The network
 was forgotten and re-joined in Settings first, after which the owner was `com.android.tv.settings`.
 Disabling `setupwraith` then no longer deleted the network, and the TV stayed on Wi-Fi and ADB. With
-both packages disabled, Home resolved to `com.gathin.tvhome/.MainActivity` and survived two reboots;
+both packages disabled, Home resolved to `com.abhijeet.tvhome/.MainActivity` and survived two reboots;
 the boot log shows `FallbackHomeCustomizer`, then the launcher.
 
 Native AirPlay kept working after `setupwraith` was disabled, tested from an Apple device. This differs

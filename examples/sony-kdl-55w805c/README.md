@@ -16,7 +16,7 @@ the APK is about 715 KB, over the size gate, so it stays a local build (the
 - D-pad along the dock: median frame 5 ms and about 15 % janky frames, the same on Aurora, Minimal and the
   default look; the launcher takes about 33 MB.
 - A module card installed while Home was running asked "Show card" only after the launcher restarted
-  (`am force-stop com.gathin.tvhome`, then Home).
+  (`am force-stop com.abhijeet.tvhome`, then Home).
 
 ## Album and the Inputs row
 
@@ -113,5 +113,5 @@ The owner's report carries no package list, so this folder still ships one list 
 | Live TV | the tuner services are present | Listed only |
 
 - The physical Source button opens Sony's own selector, and no accessibility key helper was involved. Home from
-  HDMI came back to `com.gathin.tvhome/.MainActivity`, and `screencap` over the HDMI input returned zero bytes,
+  HDMI came back to `com.abhijeet.tvhome/.MainActivity`, and `screencap` over the HDMI input returned zero bytes,
   as it does on other sets.

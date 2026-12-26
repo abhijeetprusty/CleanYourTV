@@ -148,7 +148,7 @@ Anche lo screensaver non è nel record. Se hai scelto lo screensaver Clock
 ([la pagina del launcher](launcher.md)), o le note di una cartella ti hanno detto di impostarne un altro, il ripristino
 lascia quella scelta com'è: il record contiene i pacchetti, il componente della Home e le tre scale di animazione, e
 nessun'altra impostazione. Se dopo togli il nuovo launcher, lo screensaver nomina ancora
-`com.gathin.tvhome/.ClockDream`, un'app che la TV non ha più: imposta quello che vuoi nelle impostazioni dello
+`com.abhijeet.tvhome/.ClockDream`, un'app che la TV non ha più: imposta quello che vuoi nelle impostazioni dello
 screensaver della TV, oppure via ADB con `settings put secure screensaver_components <component>` e
 `screensaver_default_component`. Lo stesso vale per qualunque altra cosa che hai cambiato a mano seguendo le note di
 una cartella, un formato surround o le etichette personalizzate degli ingressi per esempio: resta come l'hai

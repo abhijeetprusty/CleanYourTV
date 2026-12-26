@@ -15,7 +15,7 @@
 # has to report the port closed.
 #
 # Status: applied 2026-10-28 and lived with since; rebooted at least once (power cycle 2026-12-08).
-# Every package below stayed disabled, Home still resolved to com.gathin.tvhome (CleanYourTV, 3.1 and
+# Every package below stayed disabled, Home still resolved to com.abhijeet.tvhome (CleanYourTV, 3.1 and
 # then 3.6), and Ethernet came back on its own. Wi-Fi stayed off by choice.
 #
 # Kept: Play Store and Play Services, the on-screen keyboard, Bluetooth and the remote, the input and

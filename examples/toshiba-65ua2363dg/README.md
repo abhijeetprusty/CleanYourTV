@@ -77,7 +77,7 @@ folder's list, reboot-checked twice. **Hours of use, not days**: treat what foll
   `tools/adb-closed.py` then reported 5555 refused.
 - Screenshots work.
 - After a reboot with the list applied (and again with `tvrecommendations` and `backdrop` off and the new
-  launcher as Home): every package stayed disabled, Home came up on `com.gathin.tvhome` (FallbackHome first for a
+  launcher as Home): every package stayed disabled, Home came up on `com.abhijeet.tvhome` (FallbackHome first for a
   moment), the firmware did not open Live TV by itself, and Wi-Fi came back on its own.
 - On the real remote: Home, Input, the Netflix, Prime Video and YouTube buttons, the microphone and held volume
   (still ramping, with no key helper enabled) all work.

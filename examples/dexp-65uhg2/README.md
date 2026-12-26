@@ -25,7 +25,7 @@ network that was not in use, so this order worked and left the connection, and r
 3. Check before going on: `adb shell cmd wifi list-networks` names the network in use, and
    `adb shell dumpsys wifi | grep -o 'cname=[^ ]*'` must not name setupwraith for it.
 4. Apply the list, which disables setupwraith and then launcherx, and set Home again:
-   `adb shell cmd package set-home-activity --user 0 com.gathin.tvhome/.MainActivity`
+   `adb shell cmd package set-home-activity --user 0 com.abhijeet.tvhome/.MainActivity`
 5. Reboot once and confirm Home and ADB both come back.
 
 `tools/disable.sh` skips the stock launcher while no other launcher answers HOME, and skips setupwraith
@@ -64,14 +64,14 @@ The fix is the launcher's optional key helper, and it needs a rebuild, because
 `settings_key_scancodes` is read from `config.xml` only:
 
 - install with `HOME_KEY_SERVICE=1` (`-HomeKeyService` on Windows), which binds
-  `com.gathin.tvhome/.HomeKeyService`;
+  `com.abhijeet.tvhome/.HomeKeyService`;
 - `settings_key_keycodes` `[83]` and `settings_key_scancodes` `[249]` in
   `launcher/app/src/main/res/values/config.xml`;
 - `settings_key_panel` `true`, so the press opens the launcher's quick settings panel (TV settings,
   Display, Network, Apps, Launcher settings) rather than the TV's own Settings.
 
 Checked on the set: the real remote's gear opens that panel, `logcat` shows the IR code and then
-`START ... com.gathin.tvhome/.QuickSettingsActivity`, and a volume key still steps one step per press.
+`START ... com.abhijeet.tvhome/.QuickSettingsActivity`, and a volume key still steps one step per press.
 An injected `input keyevent 83` does **not** reproduce it: the press has to come from the remote, as
 `AGENTS.md` says for anything an accessibility helper answers.
 
@@ -84,7 +84,7 @@ with `key_filter` off (or the helper unregistered), the same hold ramps.
 `consume_volume_keys` does not buy it back here. That switch exists for firmware that applies a volume
 key twice and repeats a held one inside the service, but this set's audio path takes the volume keys
 before any accessibility service is asked: a 4-second hold with `consume_volume_keys` on left nothing
-from `com.gathin.tvhome` in `logcat` and still moved one step, while the switch's own repeat would have
+from `com.abhijeet.tvhome` in `logcat` and still moved one step, while the switch's own repeat would have
 fired every 60 ms after 500 ms.
 
 So it is either the gear button or the volume ramp on this board, not both. The owner kept the gear:
@@ -120,7 +120,7 @@ Tried here, all on the set, none of them a route to a shortcut:
   `com.google.android.intent.action.CONNECT_INPUT`, and shows the pairing scan. A launcher tile or
   top-bar button cannot use it: starting it needs `BLUETOOTH_CONNECT`, which an app without that
   permission does not get, and `logcat` says so — `Permission Denial: starting Intent { act=
-  com.google.android.intent.action.CONNECT_INPUT … } from … com.gathin.tvhome … requires
+  com.google.android.intent.action.CONNECT_INPUT … } from … com.abhijeet.tvhome … requires
   android.permission.BLUETOOTH_CONNECT`. The launcher has no Bluetooth permission on purpose, so the
   button was removed rather than left dead.
 

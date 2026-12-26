@@ -6,7 +6,7 @@
 #
 # Apply:   TV_HOST=<tv ip> tools/disable.sh examples/xiaomi-mitv-axso2-android11/debloat.txt
 # Undo:    TV_HOST=<tv ip> tools/restore.sh examples/xiaomi-mitv-axso2-android11/debloat.txt
-# After a firmware update: TV_HOST=<tv ip> tools/venv/bin/python -I tools/check.py --fix examples/xiaomi-mitv-axso2-android11/debloat.txt com.gathin.tvhome
+# After a firmware update: TV_HOST=<tv ip> tools/venv/bin/python -I tools/check.py --fix examples/xiaomi-mitv-axso2-android11/debloat.txt com.abhijeet.tvhome
 # Everything is DISABLED, not uninstalled. Comment out any line you want to keep.
 #
 # Tested on one unit, 15 November 2026: applied with tools/disable.sh in four batches, 32 packages in all, counting

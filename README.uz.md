@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/docs/banner.png" alt="CleanYourTV. Televizoringiz, reklamasiz. Har qanday Android TV yoki Google TV dagi ortiqcha dasturlarni Wi-Fi orqali tozalang va reklama toʻla bosh ekranni Apple TV ga oʻxshagan toza launcher bilan almashtiring. Root yoʻq, kabel yoʻq, hech narsa oʻchirilmaydi va bir qatorlik tiklash." width="800"></a>
+  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/abhijeetprusty/CleanYourTV/main/docs/banner.png" alt="CleanYourTV. Televizoringiz, reklamasiz. Har qanday Android TV yoki Google TV dagi ortiqcha dasturlarni Wi-Fi orqali tozalang va reklama toʻla bosh ekranni Apple TV ga oʻxshagan toza launcher bilan almashtiring. Root yoʻq, kabel yoʻq, hech narsa oʻchirilmaydi va bir qatorlik tiklash." width="800"></a>
 </p>
 
 <p align="center">
@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gathin23/cleanyourtv/stargazers"><img src="https://img.shields.io/github/stars/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Yulduzlar"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3AGathin23%2Fcleanyourtv%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="Birlashtirilgan PR lar"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/network/members"><img src="https://img.shields.io/github/forks/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Fork lar"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://img.shields.io/github/contributors/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Hissa qoʻshuvchilar"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/stargazers"><img src="https://img.shields.io/github/stars/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Yulduzlar"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Aabhijeetprusty%2FCleanYourTV%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="Birlashtirilgan PR lar"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/network/members"><img src="https://img.shields.io/github/forks/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Fork lar"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://img.shields.io/github/contributors/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Hissa qoʻshuvchilar"></a>
   <a href="https://buymeacoffee.com/gathint"><img src="https://img.shields.io/badge/support-%E2%9D%A4-ff5e8a?style=flat&labelColor=15181e" alt="Qoʻllab-quvvatlang, bir choy bering"></a>
   <a href="https://www.producthunt.com/products/cleanyourtv"><img src="https://img.shields.io/badge/Product%20Hunt-upvote%20%E2%96%B2-da552f?style=flat&logo=producthunt&logoColor=white&labelColor=15181e" alt="Product Hunt da CleanYourTV"></a>
 </p>
@@ -51,7 +51,7 @@ Farq boʻlsa, [inglizcha README](README.md) asosiy hisoblanadi. Har bir modelga 
 | **Avval koʻrmoqchiman** | [Nima olasiz](#nima-olasiz): yangi bosh ekranning skrinshotlari. |
 
 **Rasmiy havolalar:** [cleanyour.tv](https://cleanyour.tv) va bu ombor. Bu nomni ishlatadigan boshqa domenlar,
-masalan cleanyourtv.com, bu loyihaga tegishli emas ([#1004](https://github.com/Gathin23/cleanyourtv/issues/1004)).
+masalan cleanyourtv.com, bu loyihaga tegishli emas ([#1004](https://github.com/abhijeetprusty/CleanYourTV/issues/1004)).
 CleanYourTV hech qanday ilova doʻkonida ilova chiqarmaydi; clean-your-tv.net ham bizniki emas.
 
 [Qanday ishlaydi](#qanday-ishlaydi) · [Tezkor boshlash](#tezkor-boshlash) · [Nima olasiz](#nima-olasiz) ·
@@ -95,7 +95,7 @@ Bularning hammasi ishlaydi: Claude Code ([0G Private Computer](https://pc.0g.ai/
 | Qayerda | Nima qilish kerak |
 |---|---|
 | **1. Televizorda** | Sozlamalar → Qurilma afzalliklari → Haqida → **Build** ustida yetti marta OK bosing → orqaga → Dasturchi sozlamalari → **USB debugging** yoqilgan. Tarmoq yoki ADB debugging tugmasini koʻrsangiz, uni ham yoqing. Televizorni yoqib turing. |
-| **2. Kompyuteringizda** | Omborni klonlang va shu papkani yordamchingizda oching (`git clone https://github.com/Gathin23/cleanyourtv`), soʻng [`PROMPT.md`](PROMPT.md) ni joylashtirib TV modelingizni yozing. |
+| **2. Kompyuteringizda** | Omborni klonlang va shu papkani yordamchingizda oching (`git clone https://github.com/abhijeetprusty/CleanYourTV`), soʻng [`PROMPT.md`](PROMPT.md) ni joylashtirib TV modelingizni yozing. |
 | **3. Kuzatib boring** | Televizorda "USB debugging ga ruxsat berilsinmi?" soʻrovini qabul qiling, soʻng tekshiruv roʻyxatiga javob bering: qaysi ilovalarni ishlatasiz, dock oʻlchami va ilovalar tartibi, ovozli yordamchi, Chromecast va yangilanishlar qoladimi. |
 
 Klonlash muhim: yordamchi oʻz skriptlarini yozish oʻrniga bu omborning `tools/disable.sh` va
@@ -457,7 +457,7 @@ Google TV, Android TV va Fire OS uchun yoʻllar bilan birga koʻproq:
 
 Bu ombordan emas. Android telefonlar uchun ichki Chromecast qoladi. iPhone lar uchun
 [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server) ishlaydi; uning uchun
-oʻrnatish skripti [PR #84](https://github.com/Gathin23/cleanyourtv/pull/84) da.
+oʻrnatish skripti [PR #84](https://github.com/abhijeetprusty/CleanYourTV/pull/84) da.
 
 </details>
 
@@ -497,12 +497,12 @@ Kodlash agenti orqali hissa qoʻshyapsizmi? [AGENTS.md](AGENTS.md) unga xuddi sh
 
 Ishlari bu omborda joylashgan odamlar:
 
-<a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://contrib.rocks/image?repo=Gathin23/cleanyourtv&columns=16&max=400" alt="Hissa qoʻshuvchilar"></a>
+<a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://contrib.rocks/image?repo=abhijeetprusty/CleanYourTV&columns=16&max=400" alt="Hissa qoʻshuvchilar"></a>
 
 <details>
 <summary><strong>Yulduzlar tarixi</strong></summary>
 
-<a href="https://star-history.com/#Gathin23/cleanyourtv&Date"><img src="https://api.star-history.com/svg?repos=Gathin23/cleanyourtv&type=Date" alt="Yulduzlar tarixi diagrammasi" width="640"></a>
+<a href="https://star-history.com/#abhijeetprusty/CleanYourTV&Date"><img src="https://api.star-history.com/svg?repos=abhijeetprusty/CleanYourTV&type=Date" alt="Yulduzlar tarixi diagrammasi" width="640"></a>
 
 </details>
 
@@ -510,9 +510,9 @@ Ishlari bu omborda joylashgan odamlar:
 
 | Nima uchun | Qayerda |
 |---|---|
-| **Televizoringiz haqidagi savollar** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
+| **Televizoringiz haqidagi savollar** | [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) |
 | **Matbuot va soʻrovlar** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Xavfsizlik muammolari** | [Security yorligʻi](https://github.com/Gathin23/cleanyourtv/security) orqali maxfiy xabar qiling, qarang [`SECURITY.md`](SECURITY.md) |
+| **Xavfsizlik muammolari** | [Security yorligʻi](https://github.com/abhijeetprusty/CleanYourTV/security) orqali maxfiy xabar qiling, qarang [`SECURITY.md`](SECURITY.md) |
 
 ## Huquqiy maʼlumot
 

@@ -86,8 +86,8 @@ Re-checked 2026-11-17: the boot that day came up on the replacement launcher wit
 and `com.tcl.overseasappshow` had no running process in `ps -A`.
 
 Trap when checking who won: `cmd package resolve-activity` prints the *activity* namespace, not the
-applicationId, and several launcher builds share the `com.gathin.tvhome` activity. The applicationId
-is the part before the slash — `ar.TCL.cleanLauncher/com.gathin.tvhome.MainActivity` on this unit — so
+applicationId, and several launcher builds share the `com.abhijeet.tvhome` activity. The applicationId
+is the part before the slash — `ar.TCL.cleanLauncher/com.abhijeet.tvhome.MainActivity` on this unit — so
 with two builds installed confirm with `dumpsys activity activities | grep mResumedActivity`.
 
 ## Measurement traps on this board

@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/docs/banner.png" alt="CleanYourTV ทีวีของคุณ แต่ไม่มีโฆษณา ล้างแอปขยะออกจาก Android TV หรือ Google TV ผ่าน Wi-Fi แล้วเปลี่ยนหน้าโฮมที่เต็มไปด้วยโฆษณาเป็นลอนเชอร์สะอาดตาที่หน้าตาคล้าย Apple TV ไม่ต้องรูท ไม่ต้องต่อสาย ไม่ลบอะไรทิ้ง และกู้คืนได้ด้วยคำสั่งบรรทัดเดียว" width="800"></a>
+  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/abhijeetprusty/CleanYourTV/main/docs/banner.png" alt="CleanYourTV ทีวีของคุณ แต่ไม่มีโฆษณา ล้างแอปขยะออกจาก Android TV หรือ Google TV ผ่าน Wi-Fi แล้วเปลี่ยนหน้าโฮมที่เต็มไปด้วยโฆษณาเป็นลอนเชอร์สะอาดตาที่หน้าตาคล้าย Apple TV ไม่ต้องรูท ไม่ต้องต่อสาย ไม่ลบอะไรทิ้ง และกู้คืนได้ด้วยคำสั่งบรรทัดเดียว" width="800"></a>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 | **ทีวี Samsung, LG, Roku, Vizio หรือ Hisense VIDAA** | [cleanyour.tv/not-android](https://cleanyour.tv/not-android) ใช้ CleanYourTV ไม่ได้ แต่ปิดการติดตามด้วยรีโมตได้ |
 | **อยากดูหน้าตาก่อน** | หัวข้อ "สิ่งที่คุณจะได้" มีภาพหน้าโฮมใหม่ |
 
-**ช่องทางทางการ:** [cleanyour.tv](https://cleanyour.tv) และ repo นี้เท่านั้น โดเมนอื่นที่ใช้ชื่อนี้ เช่น cleanyourtv.com ไม่ได้เป็นของโปรเจกต์นี้ ([#1004](https://github.com/Gathin23/cleanyourtv/issues/1004)) CleanYourTV ไม่ได้เผยแพร่แอปบนแอปสโตร์ใดเลย และ clean-your-tv.net ก็ไม่ใช่ของเราเช่นกัน
+**ช่องทางทางการ:** [cleanyour.tv](https://cleanyour.tv) และ repo นี้เท่านั้น โดเมนอื่นที่ใช้ชื่อนี้ เช่น cleanyourtv.com ไม่ได้เป็นของโปรเจกต์นี้ ([#1004](https://github.com/abhijeetprusty/CleanYourTV/issues/1004)) CleanYourTV ไม่ได้เผยแพร่แอปบนแอปสโตร์ใดเลย และ clean-your-tv.net ก็ไม่ใช่ของเราเช่นกัน
 
 ## หลักการทำงาน
 
@@ -60,7 +60,7 @@ Android TV มีช่องทางดีบักเหมือนมือ
 | ที่ไหน | ทำอะไร |
 |---|---|
 | **1. บนทีวี** | Settings → Device Preferences → About → กด OK ที่ **Build** เจ็ดครั้ง → ย้อนกลับ → Developer options → เปิด **USB debugging** ถ้าเห็นสวิตช์ Network debugging หรือ ADB debugging ให้เปิดด้วย แล้วเปิดทีวีทิ้งไว้ ชื่อเมนูต่างกันไปตามรุ่น |
-| **2. บนคอมพิวเตอร์** | โคลน repo แล้วเปิดโฟลเดอร์นั้นในผู้ช่วยของคุณ (`git clone https://github.com/Gathin23/cleanyourtv`) จากนั้นวาง [`PROMPT.md`](PROMPT.md) แล้วกรอกรุ่นทีวีของคุณ |
+| **2. บนคอมพิวเตอร์** | โคลน repo แล้วเปิดโฟลเดอร์นั้นในผู้ช่วยของคุณ (`git clone https://github.com/abhijeetprusty/CleanYourTV`) จากนั้นวาง [`PROMPT.md`](PROMPT.md) แล้วกรอกรุ่นทีวีของคุณ |
 | **3. ทำตามไปด้วย** | กดยอมรับ "Allow USB debugging?" บนทีวี แล้วตอบเช็กลิสต์: ใช้แอปอะไรบ้าง ขนาดและลำดับแอปในด็อก จะเก็บผู้ช่วยเสียง Chromecast และการอัปเดตไว้หรือไม่ |
 
 การโคลนสำคัญ: ผู้ช่วยจะใช้ `tools/disable.sh` และ `launcher/build-and-install.sh` ของ repo นี้ แทนที่จะเขียนเอง เพราะการสำรองข้อมูล ตัวป้องกันหน้าโฮม และบันทึกสำหรับกู้คืนอยู่ในสองสคริปต์นี้
@@ -387,7 +387,7 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 <details>
 <summary><b>AirPlay?</b></summary>
 
-ไม่มีใน repo นี้ Chromecast built-in ยังอยู่สำหรับมือถือ Android สำหรับ iPhone [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server) ใช้ได้ และมีสคริปต์ติดตั้งอยู่ใน [PR #84](https://github.com/Gathin23/cleanyourtv/pull/84)
+ไม่มีใน repo นี้ Chromecast built-in ยังอยู่สำหรับมือถือ Android สำหรับ iPhone [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server) ใช้ได้ และมีสคริปต์ติดตั้งอยู่ใน [PR #84](https://github.com/abhijeetprusty/CleanYourTV/pull/84)
 
 </details>
 
@@ -416,12 +416,12 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 
 ผู้ที่ผลงานอยู่ใน repo นี้:
 
-<a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://contrib.rocks/image?repo=Gathin23/cleanyourtv&columns=16&max=400" alt="ผู้ร่วมพัฒนา"></a>
+<a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://contrib.rocks/image?repo=abhijeetprusty/CleanYourTV&columns=16&max=400" alt="ผู้ร่วมพัฒนา"></a>
 
 <details>
 <summary><strong>ประวัติจำนวนดาว</strong></summary>
 
-<a href="https://star-history.com/#Gathin23/cleanyourtv&Date"><img src="https://api.star-history.com/svg?repos=Gathin23/cleanyourtv&type=Date" alt="กราฟประวัติจำนวนดาว" width="640"></a>
+<a href="https://star-history.com/#abhijeetprusty/CleanYourTV&Date"><img src="https://api.star-history.com/svg?repos=abhijeetprusty/CleanYourTV&type=Date" alt="กราฟประวัติจำนวนดาว" width="640"></a>
 
 </details>
 
@@ -429,9 +429,9 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 
 | เรื่อง | ช่องทาง |
 |---|---|
-| **คำถามเกี่ยวกับทีวีของคุณ** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
+| **คำถามเกี่ยวกับทีวีของคุณ** | [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) |
 | **สื่อและสอบถามทั่วไป** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **ปัญหาด้านความปลอดภัย** | รายงานแบบส่วนตัวผ่าน[แท็บ Security](https://github.com/Gathin23/cleanyourtv/security) ดู [`SECURITY.md`](SECURITY.md) |
+| **ปัญหาด้านความปลอดภัย** | รายงานแบบส่วนตัวผ่าน[แท็บ Security](https://github.com/abhijeetprusty/CleanYourTV/security) ดู [`SECURITY.md`](SECURITY.md) |
 
 ## ข้อควรทราบทางกฎหมาย
 

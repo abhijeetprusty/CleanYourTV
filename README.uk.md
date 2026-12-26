@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gathin23/cleanyourtv/stargazers"><img src="https://img.shields.io/github/stars/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Зірочки"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3AGathin23%2Fcleanyourtv%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="Злиті PR"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/network/members"><img src="https://img.shields.io/github/forks/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Форки"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://img.shields.io/github/contributors/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Учасники"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/stargazers"><img src="https://img.shields.io/github/stars/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Зірочки"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Aabhijeetprusty%2FCleanYourTV%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="Злиті PR"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/network/members"><img src="https://img.shields.io/github/forks/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Форки"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://img.shields.io/github/contributors/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Учасники"></a>
   <a href="https://buymeacoffee.com/gathint"><img src="https://img.shields.io/badge/support-%E2%9D%A4-ff5e8a?style=flat&labelColor=15181e" alt="Підтримати, пригостити кавою"></a>
   <a href="https://www.producthunt.com/products/cleanyourtv"><img src="https://img.shields.io/badge/Product%20Hunt-upvote%20%E2%96%B2-da552f?style=flat&logo=producthunt&logoColor=white&labelColor=15181e" alt="CleanYourTV на Product Hunt"></a>
 </p>
@@ -29,7 +29,7 @@
 | **Хочете спершу подивитися** | [Що ви отримаєте](#що-ви-отримаєте): знімки нового головного екрана. |
 
 **Офіційні посилання:** [cleanyour.tv](https://cleanyour.tv) і цей репозиторій. Інші домени з цією назвою,
-як-от cleanyourtv.com, до цього проєкту не належать ([#1004](https://github.com/Gathin23/cleanyourtv/issues/1004)).
+як-от cleanyourtv.com, до цього проєкту не належать ([#1004](https://github.com/abhijeetprusty/CleanYourTV/issues/1004)).
 CleanYourTV не публікує застосунків у жодному магазині застосунків, і clean-your-tv.net теж не наш.
 
 [Як це працює](#як-це-працює) · [Швидкий старт](#швидкий-старт) · [Що ви отримаєте](#що-ви-отримаєте) ·
@@ -73,7 +73,7 @@ platform 34 із build-tools 34 (там асистент збирає лонче
 | Де | Що робити |
 |---|---|
 | **1. На телевізорі** | Налаштування → Налаштування пристрою → Про пристрій → натисніть OK на **Збірці (Build)** сім разів → назад → Опції для розробників → увімкніть **Налагодження USB**. Якщо бачите перемикач налагодження мережі чи ADB, увімкніть і його. Не вимикайте телевізор. |
-| **2. На комп'ютері** | Склонуйте репозиторій і відкрийте цю теку в асистенті (`git clone https://github.com/Gathin23/cleanyourtv`), потім вставте [`PROMPT.md`](PROMPT.md) і впишіть модель свого телевізора. |
+| **2. На комп'ютері** | Склонуйте репозиторій і відкрийте цю теку в асистенті (`git clone https://github.com/abhijeetprusty/CleanYourTV`), потім вставте [`PROMPT.md`](PROMPT.md) і впишіть модель свого телевізора. |
 | **3. Ідіть за кроками** | Прийміть «Дозволити налагодження USB?» на телевізорі, далі дайте відповіді в чеклісті: якими застосунками користуєтеся, розмір док-панелі та порядок застосунків, чи лишати голосового асистента, Chromecast і оновлення. |
 
 Клонування важливе: асистент використовує `tools/disable.sh` і `launcher/build-and-install.sh` із цього
@@ -454,7 +454,7 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 
 Не з цього репозиторію. Вбудований Chromecast лишається для телефонів на Android. Для iPhone
 працює [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server); скрипт
-встановлення для нього є в [PR #84](https://github.com/Gathin23/cleanyourtv/pull/84).
+встановлення для нього є в [PR #84](https://github.com/abhijeetprusty/CleanYourTV/pull/84).
 
 </details>
 
@@ -493,12 +493,12 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 
 Люди, чия робота є в цьому репозиторії:
 
-<a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://contrib.rocks/image?repo=Gathin23/cleanyourtv&columns=16&max=400" alt="Учасники"></a>
+<a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://contrib.rocks/image?repo=abhijeetprusty/CleanYourTV&columns=16&max=400" alt="Учасники"></a>
 
 <details>
 <summary><strong>Історія зірочок</strong></summary>
 
-<a href="https://star-history.com/#Gathin23/cleanyourtv&Date"><img src="https://api.star-history.com/svg?repos=Gathin23/cleanyourtv&type=Date" alt="Графік історії зірочок" width="640"></a>
+<a href="https://star-history.com/#abhijeetprusty/CleanYourTV&Date"><img src="https://api.star-history.com/svg?repos=abhijeetprusty/CleanYourTV&type=Date" alt="Графік історії зірочок" width="640"></a>
 
 </details>
 
@@ -506,9 +506,9 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 
 | Для чого | Де |
 |---|---|
-| **Запитання про ваш телевізор** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
+| **Запитання про ваш телевізор** | [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) |
 | **Преса та запити** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Проблеми безпеки** | Повідомляйте приватно через вкладку [Security](https://github.com/Gathin23/cleanyourtv/security), дивіться [`SECURITY.md`](SECURITY.md) |
+| **Проблеми безпеки** | Повідомляйте приватно через вкладку [Security](https://github.com/abhijeetprusty/CleanYourTV/security), дивіться [`SECURITY.md`](SECURITY.md) |
 
 ## Правова інформація
 

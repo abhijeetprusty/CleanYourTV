@@ -26,7 +26,7 @@ then `build-and-install.sh` starts the new launcher and only then disables launc
 TV_HOST=<tv-ip> tools/disable.sh examples/tcl-g09-google-tv/debloat.txt
 INPUT_KEY_SERVICE=1 TV_HOST=<tv-ip> launcher/build-and-install.sh
 TV_HOST=<tv-ip> tools/theme.sh examples/tcl-g09-google-tv
-TV_HOST=<tv-ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.ClockDream'
+TV_HOST=<tv-ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream'
 ```
 
 The last line swaps the Ambient screensaver (`dreamx`, disabled by the list) for the launcher's Clock.
@@ -113,7 +113,7 @@ in [the key-repeat note](../../docs/devices/tcl-55p71b-g09-key-repeat.md#choices
 
 ## TCL 55P7L (G09, AS23): stock-home redirect
 
-An additional unit reported in [#2268](https://github.com/Gathin23/cleanyourtv/issues/2268): owner-reported
+An additional unit reported in [#2268](https://github.com/abhijeetprusty/CleanYourTV/issues/2268): owner-reported
 TCL 55P7L, system model `Smart TV Pro`, device `G09`, Google TV / Android 12 (SDK 31), firmware
 `STT2.230203.001.AS23`. Tested on 27 October 2026 with launcher 3.1 built from
 `6ffa7fa5df7c38714cd89fd77fe636c53e759083`, including a reboot and physical remote checks.
@@ -124,7 +124,7 @@ This unit uses the redirect route rather than disabling the stock home:
 - Enable and bind CleanYourTV's `HomeKeyService`. No Projectivy accessibility service remained active.
 - Set `stock_home_redirect` to `com.google.android.apps.tv.launcherx` in `config.xml`.
 - Set `home_long_press_home=true` and `power_on_home_always=true` in the theme.
-- `APP_AUTO_START=allow` was also persisted for `com.gathin.tvhome` on this firmware.
+- `APP_AUTO_START=allow` was also persisted for `com.abhijeet.tvhome` on this firmware.
 
 With `stock_home_redirect` alone, the helper stayed bound but Google TV's home remained on screen
 after reboot until CleanYourTV was opened manually. With both theme options added, CleanYourTV's
@@ -175,7 +175,7 @@ disabled), through two reboots, with every remote button below pressed on the re
 TV_HOST=<tv ip> tools/disable.sh examples/tcl-g09-google-tv/debloat-50p7k.txt
 INPUT_KEY_SERVICE=1 TV_HOST=<tv ip> launcher/build-and-install.sh
 TV_HOST=<tv ip> tools/theme.sh examples/tcl-g09-google-tv
-TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.ClockDream'
+TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream'
 ```
 
 Undo: `TV_HOST=<tv ip> tools/restore.sh examples/tcl-g09-google-tv/debloat-50p7k.txt com.google.android.apps.tv.launcherx`.
@@ -275,7 +275,7 @@ Chile: `sys.showalexa` was already `false` before any change, the app reads coun
 available in the current country, and re-enabling `com.tcl.ttvs` did not change that.
 
 Home was the owner's own launcher, a port of this repo's launcher with `InputKeyService` and `VolumeKeys`
-carried over, not `com.gathin.tvhome` itself. What they found:
+carried over, not `com.abhijeet.tvhome` itself. What they found:
 
 - **Chromecast still works with setupwraith disabled** on the 50C6KS, as on [the G08 EU unit](../tcl-g08-eu-android12/README.md);
   [the TCL 65C6K](../tcl-65c6k-google-tv/README.md) lost casting with it.
@@ -285,7 +285,7 @@ carried over, not `com.gathin.tvhome` itself. What they found:
 - **Volume repeat on the 50C6KS:** with the key-filtering service bound, holding Volume Up sent one DOWN and,
   2.7 s later, one UP in `handleKeyBeforeQueueing`, with no repeats, and the volume keys never reached the
   accessibility service. So `consume_volume_keys` could not help on this unit, unlike the India AS24 unit
-  [above](#input_key_service1-and-volume-repeat). Measured with the port, not with `com.gathin.tvhome`.
+  [above](#input_key_service1-and-volume-repeat). Measured with the port, not with `com.abhijeet.tvhome`.
   `volume_pauses_filter`, which gave the [50P7K above](#tcl-50p7k-g09-as23) a ramp on AS23, was not tried on
   these units. The owner kept the app buttons (both units) and stepwise volume.
 - **Live TV with an HDMI-CEC device:** `com.tcl.tv` opened on its own resumes the last source, so with a

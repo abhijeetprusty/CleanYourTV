@@ -8,14 +8,14 @@ import static org.junit.Assert.*;
 public class ProcessMemoryTest {
     @Test public void runningAppsIncludeUnsampledAndDeduplicateWorkerProcesses() throws Exception {
         String dump = "*APP* UID 1 ProcessRecord{a 10:com.google.android.youtube.tv/u0a1}\n packageList={com.google.android.youtube.tv}\n lastPss=0.00\n"
-                + "*APP* UID 2 ProcessRecord{b 11:com.gathin.tvhome/u0a2}\n packageList={com.gathin.tvhome}\n lastPss=bad\n"
+                + "*APP* UID 2 ProcessRecord{b 11:com.abhijeet.tvhome/u0a2}\n packageList={com.abhijeet.tvhome}\n lastPss=bad\n"
                 + "*APP* UID 1 ProcessRecord{c 12:com.google.android.youtube.tv:worker/u0a1}\n packageList={com.google.android.youtube.tv}\n lastPss=1MB\n";
         assertEquals(3, ProcessMemory.readAll(new StringReader(dump)).size());
         assertEquals(-1, ProcessMemory.readAll(new StringReader(dump)).get(2).pssBytes);
         java.util.Set<String> running = ProcessMemory.runningPackages(new StringReader(dump));
         assertEquals(2, running.size());
         assertTrue(running.contains("com.google.android.youtube.tv"));
-        assertTrue(running.contains("com.gathin.tvhome"));
+        assertTrue(running.contains("com.abhijeet.tvhome"));
         assertFalse(running.contains("not.running"));
     }
     @Test public void sortsPssWithoutConfusingItWithRssOrSwap() throws Exception {

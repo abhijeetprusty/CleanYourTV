@@ -57,8 +57,8 @@ tools\venv\Scripts\python.exe tools\tv.py "pm enable com.dangbei.lerad.videopost
 
 ```powershell
 $env:TV_HOST = '<projector ip>'
-tools\venv\Scripts\python.exe tools\check.py examples\dangbei-atom\debloat.txt com.gathin.tvhome
-tools\venv\Scripts\python.exe tools\check.py --fix examples\dangbei-atom\debloat.txt com.gathin.tvhome
+tools\venv\Scripts\python.exe tools\check.py examples\dangbei-atom\debloat.txt com.abhijeet.tvhome
+tools\venv\Scripts\python.exe tools\check.py --fix examples\dangbei-atom\debloat.txt com.abhijeet.tvhome
 ```
 
 The first reports what the update re-enabled and whether Home is still the launcher (exit 1 on drift); `--fix`

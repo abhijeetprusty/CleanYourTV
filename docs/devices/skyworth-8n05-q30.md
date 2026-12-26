@@ -1,6 +1,6 @@
 # Skyworth 8N05 Q30 / 65Q30 (Coocaa CCOS, Android 8.0): Home cannot be replaced, and a debloat does not survive a reboot
 
-From @linzhijie30618's session in [#2337](https://github.com/Gathin23/cleanyourtv/issues/2337) on 2026-11-04. The owner
+From @linzhijie30618's session in [#2337](https://github.com/abhijeetprusty/CleanYourTV/issues/2337) on 2026-11-04. The owner
 asked for the set to be put back the way it was, and the report named no packages at the time, so this page is a record
 of what the firmware does. The 18 packages came in on 2026-11-26 and ship as
 [`examples/skyworth-8n05-q30/`](../../examples/skyworth-8n05-q30/), with the reboot caveat below written into that
@@ -33,10 +33,10 @@ nothing (or the chooser)`, `Claimants: none`.
 
 ## This CCOS build binds no third-party accessibility service
 
-The redirect route (the `stock_home_redirect` half of [#1455](https://github.com/Gathin23/cleanyourtv/pull/1455), with
+The redirect route (the `stock_home_redirect` half of [#1455](https://github.com/abhijeetprusty/CleanYourTV/pull/1455), with
 `HOME_KEY_SERVICE=1`) stops at the system rather than at the helper:
 
-- `settings put secure enabled_accessibility_services com.gathin.tvhome/.HomeKeyService` is written successfully.
+- `settings put secure enabled_accessibility_services com.abhijeet.tvhome/.HomeKeyService` is written successfully.
 - `dumpsys accessibility` reports `services:{}` both after the write and after a reboot.
 - The firmware has no accessibility settings screen at all: `resolve-activity -a android.settings.ACCESSIBILITY_SETTINGS`
   answers "No activity found".

@@ -38,7 +38,7 @@ com.android.tv.feedbackconsent
 com.google.android.youtube.tv                # official YouTube; SmartTube is used instead
 com.cltv.fast                                # iWedia free channels with ads; starts at boot
 com.google.android.backdrop                  # ambient screensaver; screensaver_components still names it, so
-                                             # point it at com.gathin.tvhome/.ClockDream (README, Clock screensaver)
+                                             # point it at com.abhijeet.tvhome/.ClockDream (README, Clock screensaver)
 # This set has these off on the Croma unit; uncomment the ones you don't use:
 # com.google.android.katniss                 # Google Assistant / voice search
 # com.google.android.apps.mediashell         # Chromecast built-in

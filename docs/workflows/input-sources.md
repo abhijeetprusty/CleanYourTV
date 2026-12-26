@@ -6,7 +6,7 @@ report that "HDMI does not work". Run the whole checklist even when the request 
 Running every item is mandatory; fixing every gap you find in the same pull request is not.
 
 Input switching is not one mechanism. A set may use the standard channel-URI `ACTION_VIEW` (check which app
-claims it, [#805](https://github.com/Gathin23/cleanyourtv/issues/805)), a vendor action or component in
+claims it, [#805](https://github.com/abhijeetprusty/CleanYourTV/issues/805)), a vendor action or component in
 `input_action`, vendor source numbers in `input_sources`, or only its own source panel. A fix for one
 mechanism says nothing about another.
 

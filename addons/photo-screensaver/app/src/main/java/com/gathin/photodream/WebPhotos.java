@@ -58,7 +58,7 @@ final class WebPhotos {
     private static final long INDEX_MAX = 32L * 1024 * 1024;
     private static final int TIMEOUT_MS = 15_000;
     private static final String AGENT =
-            "cleanyourtv-photo-screensaver (https://github.com/Gathin23/cleanyourtv; Android TV)";
+            "cleanyourtv-photo-screensaver (https://github.com/abhijeetprusty/CleanYourTV; Android TV)";
     /** Past photos of the day of Bing's US edition, from https://github.com/npanuhin/Bing-Wallpaper-Archive. */
     static final String ARCHIVE = "https://bing.npanuhin.me/US/en.json";
     /** The archive's list as this app keeps it, one picture a line: name, address and credit, tab-separated. */

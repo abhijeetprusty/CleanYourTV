@@ -14,7 +14,7 @@ work on this set: the debloat list and the Clean Your TV launcher as Home.
 **How much testing is behind it:** one set, 29 November 2026, one afternoon of use. Applied with
 `tools/disable.sh` in six batches with a screenshot and a Home check after each, then rebooted twice: once after
 the debloat and once after the launcher. Both times every package stayed disabled and Home came back (the
-second time on `com.gathin.tvhome`, with both key helpers bound). HDMI 1, Live TV, the Source key QuickPanel,
+second time on `com.abhijeet.tvhome`, with both key helpers bound). HDMI 1, Live TV, the Source key QuickPanel,
 the launcher's Inputs menu, AirPlay, YouTube, Netflix, volume, a game controller and every remote button below
 were checked with the real remote. This is not weeks of use.
 

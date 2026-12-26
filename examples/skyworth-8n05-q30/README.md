@@ -2,7 +2,7 @@
 
 A China-market Coocaa set whose Home cannot be replaced and whose debloat does not survive a boot. The
 list is worth having anyway: the owner of this unit went through the report in
-[#2337](https://github.com/Gathin23/cleanyourtv/issues/2337), and everything it disables is vendor
+[#2337](https://github.com/abhijeetprusty/CleanYourTV/issues/2337), and everything it disables is vendor
 preload that no CCOS screen needs.
 
 `debloat.txt` disables 17 packages. `com.tianci.appstore` is in the file commented out: the home

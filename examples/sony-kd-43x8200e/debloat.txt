@@ -11,7 +11,7 @@
 # STATUS: APPLIED on this unit on 2026-12-06 and rebooted twice. 26 packages are disabled on the TV: the
 # 23 below, the 2 the factory had already disabled, and com.google.android.tvlauncher, which
 # launcher/build-and-install.ps1 disables last. After both reboots the disabled set was unchanged, Home
-# came back on com.gathin.tvhome, Wi-Fi re-joined on its own, and the Inputs menu, Action Menu and
+# came back on com.abhijeet.tvhome, Wi-Fi re-joined on its own, and the Inputs menu, Action Menu and
 # Settings still worked. Not yet lived with for weeks: write anything re-enabled here.
 #
 # Everything is DISABLED, not uninstalled. Comment out any line you want to keep.

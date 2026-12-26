@@ -1,7 +1,7 @@
 # Haier Android TV PRO (CVTE `daan`, Android 14): the app leaves the Home switch blocked, and what the set carries
 
 Read from the owner's own Clean Your TV report on 2026-12-12 (app 0.4.8, full),
-[filed as #4953](https://github.com/Gathin23/cleanyourtv/issues/4953). The report is a read of the
+[filed as #4953](https://github.com/abhijeetprusty/CleanYourTV/issues/4953). The report is a read of the
 set, not a cleanup: it records no `pm disable-user` attempt, so it carries no refusal and no
 persistence evidence, and there is no `examples/` folder for this model.
 

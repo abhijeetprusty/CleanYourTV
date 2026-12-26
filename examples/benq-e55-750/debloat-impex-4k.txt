@@ -28,7 +28,7 @@
 #   forget and re-join the network first. Check the cname on your own set.
 # - The default screensaver is dreamx's Backdrop. Point it at the launcher's clock before disabling
 #   dreamx:
-#   settings put secure screensaver_components com.gathin.tvhome/.ClockDream
+#   settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream
 #   tools/restore.sh does not undo it. The BenQ list beside this one also sets
 #   screensaver_default_component; the Impex owner set screensaver_components only.
 

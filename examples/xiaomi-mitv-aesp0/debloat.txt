@@ -82,7 +82,7 @@
 # - HOME_KEY_SERVICE=1 was used and the physical Home button returned to the launcher, before and after a reboot.
 #   That remote's keycode was not captured, so this set says nothing about ALL_APPS versus HOME.
 # - After a sync, a 40 s wait (the fourth set's advice) and a reboot, tools/check.py found all 39 still disabled
-#   and Home resolving to com.gathin.tvhome/.MainActivity.
+#   and Home resolving to com.abhijeet.tvhome/.MainActivity.
 # - Closing ADB: revoking the USB-debugging authorisations, switching off USB debugging and the Developer options
 #   master switch, then rebooting, left 5555 refusing (tools/adb-closed.py), as on the third set.
 # The reporter calls this an initial variant report and plans a persistence check after several days of use, so
@@ -98,7 +98,7 @@
 #   com.dsi.ant.service.socket (ANT+ radio).
 # - Left enabled: setupwraith (it owns one of the saved Wi-Fi networks), Chromecast (mediashell) and partnercustomizer.
 # - Before the replacement launcher, the stick ran FLauncher (me.efesser.flauncher) as Home with tvlauncher
-#   disabled; launcher/build-and-install.sh then made com.gathin.tvhome Home, and FLauncher was removed later.
+#   disabled; launcher/build-and-install.sh then made com.abhijeet.tvhome Home, and FLauncher was removed later.
 
 # Xiaomi + Google telemetry
 com.miui.tv.analytics

@@ -17,7 +17,7 @@ import test_bench_framestats as frames  # noqa: E402
 import test_bench_home as home  # noqa: E402
 from tools import bench  # noqa: E402
 
-PACKAGE = 'com.gathin.tvhome'
+PACKAGE = 'com.abhijeet.tvhome'
 COMPONENT = PACKAGE + '/.MainActivity'
 OTHER = 'com.android.tv.settings/.MainSettings'
 SERVICE = PACKAGE + '/.KeyRemapService'

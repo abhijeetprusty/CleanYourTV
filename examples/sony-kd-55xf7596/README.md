@@ -28,7 +28,7 @@ is the owner's; getprop does not carry a KD-65 name. The panel is 3840x2160 and 
 [`sony-kd-55xf8096/`](../sony-kd-55xf8096/debloat.txt) has this same fingerprint, so the two lists cannot
 be told apart by a fingerprint prefix.
 
-`com.gathin.tvhome` was the focused Home app, and `com.google.android.tvlauncher` was disabled. Already
+`com.abhijeet.tvhome` was the focused Home app, and `com.google.android.tvlauncher` was disabled. Already
 disabled from this list: Samba TV, promos, Sony Select, bivlinfo, the recommendation rows, the Bravia
 auto-install, the three demo packages, the Sony and Qterics device agents, both bug reporters, feedback,
 and the three help apps. Still enabled, so not tested on this unit: Discover, both launcher-customizer
@@ -52,7 +52,7 @@ on its built-in Ethernet. Nothing was disabled before the run and `com.google.an
 - A user-installed Projectivy Launcher (`com.spocky.projengmenu`) also answers HOME. It was disabled before
   `launcher/build-and-install.sh` ran, so only the stock launcher and Sony's FallbackHome were left to hand over from.
 - Launcher built with `tools/docker-build.sh` (no local JDK) and installed with `SKIP_BUILD=1`. `mFocusedApp` was
-  `com.gathin.tvhome` before and after a reboot. At power-on the TV goes from FallbackHome straight to the
+  `com.abhijeet.tvhome` before and after a reboot. At power-on the TV goes from FallbackHome straight to the
   launcher (on Android 9 the events log tag is `am_set_resumed_activity`, not `wm_set_resumed_activity`), so
   neither `power_on_home` nor `boot_to_live_tv` is needed.
 - On the real remote, Netflix, YouTube, Input, Home, Action Menu and TV all work without the accessibility
@@ -70,7 +70,7 @@ Same identity, fingerprint and firmware build (`BRAVIA 4K GB ATV3`, device `BRAV
 chassis (`KD-43XF7596BAEP`). Board is MediaTek mt5891 (`armeabi-v7a`, 2 GB RAM).
 
 - **HOME Button Priority & Resolution:** On this Android TV 9 (API 28) firmware, running
-  `cmd package set-home-activity com.gathin.tvhome/.MainActivity` returns `Success`, but pressing the physical
+  `cmd package set-home-activity com.abhijeet.tvhome/.MainActivity` returns `Success`, but pressing the physical
   remote HOME button previously continued opening Google TV Launcher. AOSP's `PackageParser.java` hard-clamps
   non-system app priorities to `0`, while stock `com.google.android.tvlauncher` declares `priority 2`.
   Disabling the stock launcher via `tools/disable.sh` (or `pm disable-user --user 0 com.google.android.tvlauncher`)
@@ -78,7 +78,7 @@ chassis (`KD-43XF7596BAEP`). Board is MediaTek mt5891 (`armeabi-v7a`, 2 GB RAM).
   the physical HOME button opens CleanYourTV without the accessibility helper.
 - **Verification on Android 9:** Android 9 has no `cmd package get-home-activity` (added in Android 11+).
   Native verification is done with `cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.HOME`
-  (returns `isDefault=true com.gathin.tvhome/.MainActivity`), and window focus verified with
+  (returns `isDefault=true com.abhijeet.tvhome/.MainActivity`), and window focus verified with
   `dumpsys window | grep -E 'mCurrentFocus|mFocusedApp'`.
 - **Debloat & Reboot Check:** Verified safe disabling of `com.google.android.videos`, `com.google.android.youtube.tvmusic`,
   `com.google.android.tvrecommendations`, and `com.google.android.play.games` for user 0, freeing background RAM

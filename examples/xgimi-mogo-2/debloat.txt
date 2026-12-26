@@ -14,7 +14,7 @@
 # and "Idle background services" groups were added from it. Applied in four batches with
 # tools/disable.sh, then the Clean Your TV launcher installed with launcher/build-and-install.sh; one
 # session of a few hours with two reboots, so short-test too. After each reboot every listed package
-# stayed disabled, Home came up on the new launcher (FallbackHome, then com.gathin.tvhome; the firmware
+# stayed disabled, Home came up on the new launcher (FallbackHome, then com.abhijeet.tvhome; the firmware
 # opens no Live TV app at power-on) and Wi-Fi reconnected by itself. On that unit Chromecast, Smart
 # Connect and the firmware updater (the "Off by choice" group) were kept on.
 #

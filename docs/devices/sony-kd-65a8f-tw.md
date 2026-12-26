@@ -63,7 +63,7 @@ After the owner approved handover:
 - `set-home-activity` reported `Success` with stock Home enabled, but both the
   HOME resolver and the focused window still selected stock Home.
 - Disabling only `com.google.android.tvlauncher` and setting
-  `com.gathin.tvhome/.MainActivity` again made both checks select the replacement.
+  `com.abhijeet.tvhome/.MainActivity` again made both checks select the replacement.
   No setup wizard package was disabled.
 - A subsequent reboot changed the kernel boot ID and completed normally. ADB
   reconnected, the replacement was already focused before a Home key was
@@ -186,7 +186,7 @@ claim:
 ### Regression: the physical Apps button does nothing
 
 On the recorded version 2.7 build and Sony firmware above, press Home to show
-`com.gathin.tvhome/.MainActivity`, then press the physical Apps button. No app
+`com.abhijeet.tvhome/.MainActivity`, then press the physical Apps button. No app
 list opens. The same failure was reproduced from Sony's network settings.
 The physical key was observed as Android keycode 284 (`KEYCODE_ALL_APPS`),
 scan code 580, during a temporary diagnostic experiment.
@@ -236,7 +236,7 @@ validated repair for this firmware merely because an app shortcut opens.
 ### Accepted workaround: an IR-device KCM overlay, without key filtering
 
 After reviewing the [Sony X9000H Apps-layout companion source](https://github.com/Lzchyi/cleanyourtv/tree/ad1c9badcf745acbd86332c40004e53d54fc09a6/companions/sony-apps-layout)
-and the [VH22 layout reports](https://github.com/Gathin23/cleanyourtv/issues/1680),
+and the [VH22 layout reports](https://github.com/abhijeetprusty/CleanYourTV/issues/1680),
 the owner approved a bounded local trial of that approach on this Android 9 TV.
 The reference Bluetooth device identifiers and HID usage were **not** copied.
 A fresh physical capture attributed both Apps and volume down to this TV's

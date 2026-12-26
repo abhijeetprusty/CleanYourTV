@@ -27,9 +27,9 @@ Everything went through the repo's own scripts; nothing was done by hand except 
    JDK 17 + Android SDK platform 34 + Gradle 8.9. The script's own verification passed: pushed APK
    md5 matched, `pm install -r` returned `Success`, a separate `am start -W` returned `Status: ok`,
    `cmd package compile -m speed` succeeded, `com.bestv.ott` was disabled, and
-   `cmd package set-home-activity` left Home resolving to `com.gathin.tvhome/.MainActivity`.
+   `cmd package set-home-activity` left Home resolving to `com.abhijeet.tvhome/.MainActivity`.
 3. One reboot with the launcher as Home: it booted straight into the new launcher,
-   `mResumedActivity = com.gathin.tvhome/.MainActivity`, Wi-Fi reconnected on its own, and
+   `mResumedActivity = com.abhijeet.tvhome/.MainActivity`, Wi-Fi reconnected on its own, and
    `logcat -b crash` stayed empty.
 
 The owner then used the physical remote: Home, Settings, Back and Inputs all worked, so no key
@@ -41,7 +41,7 @@ helper (`InputKeyService` / `HomeKeyService`) is needed on this set.
    needs `-StockLauncher com.bestv.ott` (`STOCK_LAUNCHER=com.bestv.ott` on the shell twin), otherwise the
    stock launcher stays enabled and can come back.
 2. **A third home was already installed**: `com.glasstv.tvhome` v4.0.7, in `/data/app`, which is the
-   cleanyourtv launcher under an older application id (the repo's current one is `com.gathin.tvhome`
+   cleanyourtv launcher under an older application id (the repo's current one is `com.abhijeet.tvhome`
    v3.8). It was uninstalled with `pm uninstall --user 0 com.glasstv.tvhome` (returned `Success`) before
    the new launcher was installed, so the HOME chooser never appeared.
 3. **`com.dfm` claims HOME** (`/system/app/DFM`, v2.04, `ACCESS_SUPERUSER`, `CAMERA`, `RECORD_AUDIO`).
@@ -67,13 +67,13 @@ helper (`InputKeyService` / `HomeKeyService`) is needed on this set.
    app that declares `LEANBACK_LAUNCHER` and forwards to it; that is what this unit ended up with, so the
    native settings are a tile on Home. Nothing in the repo has to change for it.
 8. **当贝市场 (`com.dangbeimarket`) uninstalled the launcher from its own app manager.** At 20:54 it sent
-   `ACTION_DELETE` for `com.gathin.tvhome` (uid 10050), which left the set with no Home: `FallbackHome`,
+   `ACTION_DELETE` for `com.abhijeet.tvhome` (uid 10050), which left the set with no Home: `FallbackHome`,
    black screen, `User unlocked but no home`, and every `adb install` / `pm install` hung on the commit
    step (the install session never completed) until the TV was rebooted. Recovery that worked:
    `pm enable --user 0 com.bestv.ott` to get a usable picture back, `adb reboot`, `adb install -r` the
    launcher (it returns `Success` immediately after the reboot), `cmd package set-home-activity`, then
    `pm disable-user --user 0 com.bestv.ott` again. The theme files live under
-   `/sdcard/Android/data/com.gathin.tvhome/` and go with the uninstall, so a theme has to be pushed again.
+   `/sdcard/Android/data/com.abhijeet.tvhome/` and go with the uninstall, so a theme has to be pushed again.
    If a set of this model keeps 当贝市场 for installing APKs, stay out of its 应用管理 / 卸载 / 一键清理
    pages.
 

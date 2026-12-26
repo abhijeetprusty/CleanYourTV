@@ -40,7 +40,7 @@ tracciamento, passo per passo con il telecomando: [cleanyour.tv/not-android](htt
 | **Vuoi prima vedere com'è** | [Cosa offre il launcher](#cosa-offre-il-launcher): schermate della nuova Home. |
 
 **Link ufficiali:** [cleanyour.tv](https://cleanyour.tv) e questo repository. Altri domini che usano il nome, come
-cleanyourtv.com, non sono gestiti da questo progetto ([#1004](https://github.com/Gathin23/cleanyourtv/issues/1004)).
+cleanyourtv.com, non sono gestiti da questo progetto ([#1004](https://github.com/abhijeetprusty/CleanYourTV/issues/1004)).
 
 ## Come funziona
 
@@ -70,7 +70,7 @@ o [Gemini CLI](https://github.com/google-gemini/gemini-cli).
 | Passo | Cosa fare |
 |---|---|
 | 1. Sulla TV | Vai in **Impostazioni → Sistema (o Preferenze dispositivo) → Informazioni**, premi OK sette volte su **Build**, torna indietro, apri **Opzioni sviluppatore** e attiva il **debug USB**. Se c'è anche un interruttore per il debug di rete / ADB, attivalo. I nomi dei menu cambiano da TV a TV. |
-| 2. Sul computer | Clona il repository e apri quella cartella nell'assistente (`git clone https://github.com/Gathin23/cleanyourtv`), poi incolla il contenuto di [`PROMPT.md`](PROMPT.md) e indica il modello della tua TV. |
+| 2. Sul computer | Clona il repository e apri quella cartella nell'assistente (`git clone https://github.com/abhijeetprusty/CleanYourTV`), poi incolla il contenuto di [`PROMPT.md`](PROMPT.md) e indica il modello della tua TV. |
 | 3. Rispondi all'assistente | Premi **Consenti** quando la TV chiede di autorizzare il debug, poi di' all'assistente quali app usi, quali vuoi nel dock e se tenere assistente vocale, Chromecast e aggiornamenti di sistema. |
 | 4. Verifica | Segui la procedura di backup, pulizia e installazione, poi prova ad aprire le app, i tasti del telecomando, il cambio di ingresso HDMI e il ripristino. |
 
@@ -201,7 +201,7 @@ app e impostazioni, fallo tu prima di disattivare: `tools/disable.sh` non lo cre
 
 ### 3. Compilare e installare il launcher
 
-Il launcher è scritto in Java con AndroidX RecyclerView, nome del pacchetto `com.gathin.tvhome`. Servono un JDK
+Il launcher è scritto in Java con AndroidX RecyclerView, nome del pacchetto `com.abhijeet.tvhome`. Servono un JDK
 da 17 a 22 (completo, con `jlink`; dal JDK 23 in poi Gradle 8.9 si ferma), Android SDK Platform 34 e Build Tools 34.0.0 o una
 34.x più recente. Se preferisci non installare nulla a parte Docker, [`tools/docker-build.sh`](tools/docker-build.sh)
 compila il launcher in un contenitore: poi lo installi con `SKIP_BUILD=1` (guida in inglese:
@@ -307,9 +307,9 @@ I comandi ADB qui sotto usano il percorso del venv di macOS/Linux; su Windows so
 
 - **Lingua**: segue la lingua di sistema della TV, e l'italiano è incluso. Da Android 13 si può impostare una lingua
   solo per il launcher:
-  `tools/venv/bin/python -I tools/tv.py 'cmd locale set-app-locales com.gathin.tvhome --locales it-IT'`.
+  `tools/venv/bin/python -I tools/tv.py 'cmd locale set-app-locales com.abhijeet.tvhome --locales it-IT'`.
 - **Salvaschermo con l'orologio**: scegli Orologio nelle impostazioni del salvaschermo della TV, oppure lancia
-  `tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.ClockDream; settings put secure screensaver_enabled 1'`.
+  `tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream; settings put secure screensaver_enabled 1'`.
 - **Tasto Ingressi del telecomando**: installando su macOS/Linux aggiungi `INPUT_KEY_SERVICE=1` per attivare il
   servizio di accessibilità che fa funzionare il tasto degli ingressi sui telecomandi Google TV; su Windows usa
   `-InputKeyService`.
@@ -465,9 +465,9 @@ supportate e quello dei temi guarda direttamente le cartelle corrispondenti, cos
 ## Contatti e segnalazioni di sicurezza
 
 Le domande sull'uso delle TV si possono fare su
-[GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions). Per stampa e collaborazioni vedi la
+[GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions). Per stampa e collaborazioni vedi la
 [sezione contatti in inglese](README.md#contact). Le vulnerabilità vanno segnalate in privato dalla
-[pagina Security](https://github.com/Gathin23/cleanyourtv/security) del repository, vedi [`SECURITY.md`](SECURITY.md).
+[pagina Security](https://github.com/abhijeetprusty/CleanYourTV/security) del repository, vedi [`SECURITY.md`](SECURITY.md).
 
 ## Licenza
 

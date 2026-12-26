@@ -81,7 +81,7 @@
 #
 # Third unit: Philips 55OLED706/12 (55"), Germany, on Wi-Fi. Same board PH1M_EA_9970A, same build 21029, security
 # patch 2025-10-01. Applied in small batches with a screenshot and a 30 s idle-log check after each, plus the
-# replacement launcher (com.gathin.tvhome, HOME_KEY_SERVICE=1, RESTORE_KEY_SERVICES=1, power_on_home_always=true,
+# replacement launcher (com.abhijeet.tvhome, HOME_KEY_SERVICE=1, RESTORE_KEY_SERVICES=1, power_on_home_always=true,
 # reduced_motion=true).
 # - Already disabled at the factory, as on the other units: the UK Freeview apps and org.droidtv.aurora.
 # - As on the Polish unit, org.droidtv.usagelogger and org.droidtv.demome request TV_INPUT_HARDWARE (#321) and
@@ -91,7 +91,7 @@
 #   working), com.google.android.youtube.tvmusic, com.apple.atve.androidtv.appletv, and
 #   com.google.android.tungsten.setupwraith (dumpsys wifi confirmed the saved Wi-Fi network belonged to
 #   android.uid.system, not setupwraith); com.google.android.tvlauncher was disabled after Home moved to
-#   com.gathin.tvhome.
+#   com.abhijeet.tvhome.
 # - com.phorus.playfi.tv re-enabled itself on reboot on this firmware (as on the 55OLED707), while
 #   com.phorus.playfi.softap stayed disabled; left com.phorus.playfi.tv enabled rather than re-disabling it after
 #   each boot, and hid it in the launcher via hidden_apps and library_excluded_apps.

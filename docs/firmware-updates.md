@@ -42,7 +42,7 @@ time, the list path is not there, the list disables Android's core packages, or,
 recovery record for this TV and list cannot be read or updated (nothing is changed on the TV then).
 A set that cannot say which app owns Home exits 2 as well: `cmd package` does not exist before
 Android 7, and when `dumpsys activity` names no Home process either, the run has no report to make
-and changes nothing ([#795](https://github.com/Gathin23/cleanyourtv/issues/795)). Those sets are read
+and changes nothing ([#795](https://github.com/abhijeetprusty/CleanYourTV/issues/795)). Those sets are read
 from `dumpsys activity`, the same line `tools/disable.sh` already reads, so one that names its Home
 process there is checked as usual.
 Only 1 is drift, so
@@ -93,7 +93,7 @@ its home screen on to this launcher. On the Chromecast with Google TV 4K that se
 folder's `debloat-keep-cast.txt`, not its `debloat.txt`, which disables setupwraith and the
 screensaver pair the redirect setup keeps. On the Acer AR55AR2851UDPRO it is the folder's
 `debloat.txt`. Check those lists with the stock launcher as the second argument. Without it the
-check expects `com.gathin.tvhome` on Home, so every run reports Home as drift, and `--fix` tries to
+check expects `com.abhijeet.tvhome` on Home, so every run reports Home as drift, and `--fix` tries to
 move Home to it, which those TVs do not keep:
 
 ```bash
@@ -118,7 +118,7 @@ the TV, let it update, run `check.py --fix`, and disable the updater again.
 Everything above assumes the update installs. There is a case where it does not: the TV downloads
 it, reboots, and does not come up.
 
-One report of that, [#4619](https://github.com/Gathin23/cleanyourtv/issues/4619), on a Xiaomi TV S
+One report of that, [#4619](https://github.com/abhijeetprusty/CleanYourTV/issues/4619), on a Xiaomi TV S
 Pro 100 Mini LED 2025 (MiTV-MFFU0, `finch`, China firmware `OS3.0.115.0.UFFMATV`, HyperOS 3) cleaned
 with `examples/xiaomi-mitv-mffu0/debloat.txt`, a list that keeps the updater on: the OTA to HyperOS 4
 did not boot, and the set came back only after clearing the user data from the recovery menu. The
@@ -139,7 +139,7 @@ without the recovery menu, as [the restore page](restore.md) describes.
 
 Cleanup does not change the version: `tools/disable.sh` only disables packages and the launcher is an
 APK, so a TV stays on the Android release its firmware carries. An owner asking whether the set can be
-moved to Android 8 or 9 ([#4625](https://github.com/Gathin23/cleanyourtv/issues/4625), a Realtek ATV on
+moved to Android 8 or 9 ([#4625](https://github.com/abhijeetprusty/CleanYourTV/issues/4625), a Realtek ATV on
 7.1.1) is asking for firmware its manufacturer has to ship for that exact model, and what a vendor's
 support page or update tool takes is the model and the build string, which `tools/tv.py --probe` prints.
 Nothing in this repository flashes firmware, and a list leaves the updater alone unless its header says
@@ -157,7 +157,7 @@ runs, so two TVs can sit on different builds and both be told there is nothing t
 here records it: [`examples/xiaomi-mitv-moor2`](../examples/xiaomi-mitv-moor2/debloat.txt) holds the
 same MiTV-MOOR2 (venom, MediaTek) on `RTM5.220609.003.2674` and, as its fourth unit, on the older
 `RTM5.220609.003.1917`, where the list went on unchanged and three of its lines were skipped because
-that build does not ship those packages. [#4760](https://github.com/Gathin23/cleanyourtv/issues/4760)
+that build does not ship those packages. [#4760](https://github.com/abhijeetprusty/CleanYourTV/issues/4760)
 is an owner of that model left on `.1917` by an updater that reports the software is up to date.
 
 Nothing here changes which build a set is offered: a list only disables packages, so a unit its vendor

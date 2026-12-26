@@ -16,7 +16,7 @@ Android 11.
 - Length of use: about a month of daily use, as of 2026-11-21.
 - The first `launcher/build-and-install.sh` run failed its Home check: Home resolved to
   `com.google.android.tungsten.setupwraith/.RecoveryActivity`. After disabling `setupwraith` the install
-  succeeded and Home resolved to `com.gathin.tvhome`.
+  succeeded and Home resolved to `com.abhijeet.tvhome`.
 - The saved Wi-Fi network was owned by `android.uid.system`, so disabling `setupwraith` did not drop the
   connection.
 - Remote: app button, gear button and held volume all worked.

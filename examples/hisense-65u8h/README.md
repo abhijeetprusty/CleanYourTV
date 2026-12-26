@@ -54,7 +54,7 @@ TV_HOST=<tv ip> tools/restore.sh examples/hisense-65u8h/debloat.txt com.google.a
 ```
 
 That re-enables the 20 packages and the stock launcher. It does not uninstall the replacement
-launcher; set `launcherx` as Home again or uninstall `com.gathin.tvhome` yourself. The six streaming
+launcher; set `launcherx` as Home again or uninstall `com.abhijeet.tvhome` yourself. The six streaming
 apps are commented out, so restore leaves them as they are.
 
 ## Validation
@@ -65,7 +65,7 @@ commented out.
 
 | Feature | Result |
 |---|---|
-| Home after two reboots | Working, `com.gathin.tvhome/.MainActivity` |
+| Home after two reboots | Working, `com.abhijeet.tvhome/.MainActivity` |
 | Physical remote, held volume | Working; no key helper, which cost the volume ramp |
 | Input button | Opens the launcher's Inputs menu through `com.vt.tv.input` |
 | Wi-Fi and ADB | Working after the network was forgotten and re-joined |

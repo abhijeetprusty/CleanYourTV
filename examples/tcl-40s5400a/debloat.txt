@@ -92,7 +92,7 @@
 #   and smartalexa came back at every boot (idle), and esticker was re-disabled after a sideload
 #   test re-enabled it (final disabled count 28).
 # - AdGuard Private DNS (dns.adguard-dns.com, hostname mode) was enabled and resolved normally.
-# - launcher/ was installed as Home (com.gathin.tvhome, reduced motion) with the
+# - launcher/ was installed as Home (com.abhijeet.tvhome, reduced motion) with the
 #   stock launcher disabled afterwards; the TCL and the Alexa tile were hidden with hidden_apps
 #   rather than disabled. HDMI (tuner plus HDMI 1-3), Live TV and Cast (port 8009,
 #   mediashell) were kept and checked after every wave and after the reboot. Neither power_on_home

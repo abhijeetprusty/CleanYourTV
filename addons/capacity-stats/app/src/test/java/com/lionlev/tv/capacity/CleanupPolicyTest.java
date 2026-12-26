@@ -16,7 +16,7 @@ public class CleanupPolicyTest {
         assertFalse(CleanupPolicy.eligible("self", false, "self", Collections.emptySet()));
     }
     @Test public void protectsInfrastructureEvenIfNotMarkedSystem() {
-        for (String name : new String[]{"com.gathin.tvhome", "com.android.inputmethod", "com.google.android.gms", "com.tcl.tv", "custom.chromecast.receiver", "io.github.pbanddev.tatami"})
+        for (String name : new String[]{"com.abhijeet.tvhome", "com.android.inputmethod", "com.google.android.gms", "com.tcl.tv", "custom.chromecast.receiver", "io.github.pbanddev.tatami"})
             assertFalse(name, CleanupPolicy.eligible(name, false, "self", Collections.emptySet()));
     }
     @Test public void allowsOrdinaryUserAppsOnly() {

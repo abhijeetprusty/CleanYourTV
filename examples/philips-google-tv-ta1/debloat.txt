@@ -158,7 +158,7 @@ com.google.android.apps.tv.launcherx
 #   org.droidtv.hbbtvopapp (batch 2) and the whole broadcast group.
 # - org.droidtv.demome: skipped by tools/disable.sh's input-driver check, as on the third and fourth sets.
 #   ru.ivi.client was already disabled from the factory; com.google.android.onetimeinitializer is not on that set.
-# - dreamx off after the screensaver was set to com.gathin.tvhome/.ClockDream, as on the third set.
+# - dreamx off after the screensaver was set to com.abhijeet.tvhome/.ClockDream, as on the third set.
 # - Also off there, from the commented lines in this file: com.google.android.feedback,
 #   org.droidtv.tv.frameworklogger, com.google.android.katniss (the mic button then does nothing),
 #   com.google.android.apps.mediashell and com.mediatek.dialservice (Chromecast, by choice),

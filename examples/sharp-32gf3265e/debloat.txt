@@ -58,5 +58,5 @@ com.google.android.marvin.talkback
 # Google TV setup wizard - disable only after the new launcher is Home
 com.google.android.tungsten.setupwraith
 
-# Stock Google TV launcher, disabled by launcher/build-and-install.sh once com.gathin.tvhome owns Home
+# Stock Google TV launcher, disabled by launcher/build-and-install.sh once com.abhijeet.tvhome owns Home
 com.google.android.apps.tv.launcherx

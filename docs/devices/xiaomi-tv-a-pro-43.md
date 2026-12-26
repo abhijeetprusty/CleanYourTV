@@ -17,8 +17,8 @@ an initial compatibility report, not a multi-day debloat list.
 ## Original report (#1285 / #1401)
 
 The observations in this section and the package list below are from `doriel1243`'s
-[original report](https://github.com/Gathin23/cleanyourtv/issues/1285), merged in
-[PR #1401](https://github.com/Gathin23/cleanyourtv/pull/1401). That report did not establish the retail model year.
+[original report](https://github.com/abhijeetprusty/CleanYourTV/issues/1285), merged in
+[PR #1401](https://github.com/abhijeetprusty/CleanYourTV/pull/1401). That report did not establish the retail model year.
 
 ### Setup wizard and Home
 
@@ -27,7 +27,7 @@ Wi-Fi network. The owner had already forgotten Wi-Fi and connected Ethernet, but
 ADB inspection showed `com.google.android.tungsten.setupwraith` as the Wi-Fi config owner. After
 Ethernet was confirmed as the active default network, the setup wizard was disabled; the launcher
 build-and-install script installed and started CleanYourTV, made it Home, and only then disabled the
-stock launcher. After one reboot, Home still resolved to `com.gathin.tvhome/.MainActivity`.
+stock launcher. After one reboot, Home still resolved to `com.abhijeet.tvhome/.MainActivity`.
 
 Do not disable the setup wizard while the TV is still relying on its saved Wi-Fi network. Confirm
 that Ethernet (or another network not owned by the wizard) is active first. Disabling it can also stop phone casting after a reboot, since the Cast receiver reads its credentials from setupwraith.
@@ -80,10 +80,10 @@ The Android model alone does not establish its retail year or screen size.
 | Kernel | `5.15.192-android14-11-ga8e52546df5f-dirty`, build dated 2 July 2026 |
 | Memory reported by the kernel | `MemTotal: 1827500 kB` |
 | Display state, observed rather than changed for this report | Physical 3840x2160; existing override 1920x1080; density 320 |
-| Resolved Home | `com.gathin.tvhome/.MainActivity` |
+| Resolved Home | `com.abhijeet.tvhome/.MainActivity` |
 
-The [55-inch second-unit report](https://github.com/Gathin23/cleanyourtv/pull/1971) has the same full
-build string, while the 75-inch report in [issue #90](https://github.com/Gathin23/cleanyourtv/issues/90)
+The [55-inch second-unit report](https://github.com/abhijeetprusty/CleanYourTV/pull/1971) has the same full
+build string, while the 75-inch report in [issue #90](https://github.com/abhijeetprusty/CleanYourTV/issues/90)
 has `V816.0.25.3.10`. Shared identifiers or firmware do not prove that panels, tuners, remote behavior,
 Home handling or middleware are interchangeable. No 55- or 75-inch hardware was available for a direct
 comparison. Do not apply their full list blindly to this 43-inch unit.
@@ -163,7 +163,7 @@ buttons answer again when the pause ends. It needs `key_filter` on, and
 [`themes/README.md`](../../themes/README.md) documents it with the rest of the theme keys.
 
 An owner of another `MiTV-MZTU0` / `river` set reported the result on
-[#3360](https://github.com/Gathin23/cleanyourtv/issues/3360) on 17 November 2026: Google TV 14, build
+[#3360](https://github.com/abhijeetprusty/CleanYourTV/issues/3360) on 17 November 2026: Google TV 14, build
 `UKN1.240806.017.V816.0.25.1.14.2.URTMIXM`, launcher built from main of 15 November with local look changes
 only, both helpers bound (`INPUT_KEY_SERVICE=1 HOME_KEY_SERVICE=1`) and `key_filter` on. Before the switch a
 held Volume key moved one step per press. With `"volume_pauses_filter": true` a press followed by a hold
@@ -240,7 +240,7 @@ with the real remote in one session on 28 November 2026; this is not a several-d
 added here.
 
 - **With a key-filtering helper bound, a held volume key steps once per press and the Settings button
-  misbehaves**, as [#3360](https://github.com/Gathin23/cleanyourtv/issues/3360) describes. It was the same with
+  misbehaves**, as [#3360](https://github.com/abhijeetprusty/CleanYourTV/issues/3360) describes. It was the same with
   `InputKeyService`, with `HomeKeyService` and with a third-party button mapper, so this unit was set up with no
   key-filtering helper bound at all.
 - **YouTube button:** `KEYCODE_BUTTON_3` (190) goes to launcherx's `GlobalKeyListener_Receiver`, so with
@@ -274,16 +274,16 @@ added here.
 - **Not tried on this unit:** this repo's own redirect, `HomeKeyService` with `stock_home_redirect` set to
   launcherx and `key_filter` false, the route in
   [A key helper is bound and a held remote button stopped repeating](../TROUBLESHOOTING.md#a-key-helper-is-bound-and-a-held-remote-button-stopped-repeating).
-  Its Home-key fallback needs key filtering ([#2779](https://github.com/Gathin23/cleanyourtv/issues/2779)).
+  Its Home-key fallback needs key filtering ([#2779](https://github.com/abhijeetprusty/CleanYourTV/issues/2779)).
 - **Undo:** set the two app-ops back to `default`, run `cmd appops write-settings` again, and switch the helper
   off in Settings > Accessibility.
 
 ## A 43-inch unit that reports `MiTV-MZTU1` (29 November 2026)
 
-Another 43-inch owner report ([#4635](https://github.com/Gathin23/cleanyourtv/issues/4635)) does not carry the
+Another 43-inch owner report ([#4635](https://github.com/abhijeetprusty/CleanYourTV/issues/4635)) does not carry the
 identity the rest of this page describes: its Android model is `MiTV-MZTU1`, not `MiTV-MZTU0` / `river`, and
 its build is `UKN1.240806.017.V816.0.26.6.8.3.UZTMBTV` on Android TV 14. Model and build are the ones
-[issue #3368](https://github.com/Gathin23/cleanyourtv/issues/3368) diagnosed on a 55-inch A Pro 2026
+[issue #3368](https://github.com/abhijeetprusty/CleanYourTV/issues/3368) diagnosed on a 55-inch A Pro 2026
 (`stepup`, MediaTek MT5873, the same build string), so what these sets share is the retail name and the
 `V816.0.26.6.8.3` firmware line, not the panel, the board or the chip.
 

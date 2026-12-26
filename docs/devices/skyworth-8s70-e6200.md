@@ -1,7 +1,7 @@
 # Skyworth 55E6200 / 8S70_E6200 (China domestic, Android 5.0.1)
 
 A mainland-China Coocaa/Skyworth set (`com.tianci.*` / `com.coocaa.*`) on Android 5.0.1, reported in
-[#4758](https://github.com/Gathin23/cleanyourtv/issues/4758). It is a note rather than an example list
+[#4758](https://github.com/abhijeetprusty/CleanYourTV/issues/4758). It is a note rather than an example list
 for the reason the other Android 5 notes in this folder are: `pm disable-user` is refused for the shell,
 so `tools/disable.sh` applies nothing here, and the package set below is one an owner sends with
 `pm hide` by hand.
@@ -110,7 +110,7 @@ About-page packages (Trap 3), and the rest of `bootQueue.xml` - `com.tianci.tv`,
 
 ## Home
 
-`com.gathin.tvhome` declares `minSdk` 26 and `adb install` on this set answers
+`com.abhijeet.tvhome` declares `minSdk` 26 and `adb install` on this set answers
 `INSTALL_FAILED_OLDER_SDK` (API 21), so a 55E6200 is debloat only.
 
 The reporter changed Home by pointing `persist.service.homepage.pkg` and `.cls` at a third-party launcher

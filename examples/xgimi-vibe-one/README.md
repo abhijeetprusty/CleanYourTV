@@ -68,7 +68,7 @@ hold on this firmware, and exits before enabling the helper. That check is a fal
 enable the helper by hand and the redirect in `config.json` does the rest.
 
 ```bash
-tools/tv.py "settings put secure enabled_accessibility_services com.gathin.tvhome/.HomeKeyService; settings put secure accessibility_enabled 1"
+tools/tv.py "settings put secure enabled_accessibility_services com.abhijeet.tvhome/.HomeKeyService; settings put secure accessibility_enabled 1"
 ```
 
 What held on this unit, with `com.google.android.apps.tv.launcherx` left **enabled** and

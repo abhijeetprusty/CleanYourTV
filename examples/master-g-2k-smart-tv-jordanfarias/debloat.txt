@@ -12,7 +12,7 @@
 # Note on setupwraith & Wi-Fi: disabling com.google.android.tungsten.setupwraith gives Home back
 # but costs casting; it can also drop a Wi-Fi network originally added during initial setup, so
 # forget and re-join Wi-Fi in Settings if needed.
-# Note on screensaver: set screensaver_components to com.gathin.tvhome/.ClockDream and
+# Note on screensaver: set screensaver_components to com.abhijeet.tvhome/.ClockDream and
 # sleep_timeout=0 to prevent premature standby when idle.
 
 # ---- Stock launcher & setup handover ----

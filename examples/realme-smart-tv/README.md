@@ -57,7 +57,7 @@ launcher/build-and-install.sh
 
 (Windows: `launcher\build-and-install.ps1 -TvHost <tv ip>`.)
 
-The script sets `com.gathin.tvhome` as the default Home activity via `cmd package set-home-activity`,
+The script sets `com.abhijeet.tvhome` as the default Home activity via `cmd package set-home-activity`,
 confirms focus, and safely disables `com.google.android.tvlauncher`.
 
 ## Push theme and layout

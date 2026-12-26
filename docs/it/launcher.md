@@ -25,7 +25,7 @@ Servono JDK 17 e Android SDK platform 34. Su macOS: `brew install openjdk@17 and
 `~/Android/Sdk` e il `java` nel tuo PATH.
 
 La compilazione legge tre proprietà di progetto. La prima è `launcherApplicationId`
-([`launcher/app/build.gradle`](../../launcher/app/build.gradle)), e risponde `com.gathin.tvhome` quando non le
+([`launcher/app/build.gradle`](../../launcher/app/build.gradle)), e risponde `com.abhijeet.tvhome` quando non le
 viene passata. Esiste perché alcuni firmware accettano come Home solo un nome di pacchetto che hanno in
 elenco, quindi quegli apparecchi si compilano con un altro id: `com.ts.launcher` su uno Xiaomi del mercato
 cinese, `com.coocaa.tvhome` su un Coocaa. `launcher/build-and-install.sh` compila e installa l'id
@@ -35,7 +35,7 @@ predefinito, e accetta anche l'altro da sé:
 successivi - il controllo di avvio, il passaggio di Home, le concessioni di accessibilità - al posto del
 predefinito. È opt-in e senza rilevamento automatico: l'elenco è una proprietà del launcher installato, quindi
 nulla distingue in anticipo uno Xiaomi cinese da uno globale. Le classi non seguono l'id, quindi il componente
-si legge `com.ts.launcher/com.gathin.tvhome.MainActivity`, e gli script scrivono la classe per esteso quando i
+si legge `com.ts.launcher/com.abhijeet.tvhome.MainActivity`, e gli script scrivono la classe per esteso quando i
 due nomi differiscono. Compilare fuori dallo script funziona ancora:
 `./gradlew assembleRelease -PlauncherApplicationId=<id>` lascia l'APK in
 `launcher/app/build/outputs/apk/release/app-release.apk`. Le [note sui dispositivi](../devices/) e la
@@ -129,7 +129,7 @@ Inglese, tedesco, danese, spagnolo, spagnolo latinoamericano, catalano, francese
 italiano, portoghese, turco, arabo, ebraico, cinese semplificato, cinese tradizionale (Taiwan), thailandese, finlandese,
 vietnamita, bengalese, indonesiano, norvegese bokmål, svedese, olandese, uzbeco (latino), ucraino, giapponese, coreano, asturiano, ungherese, greco e slovacco.
 Il launcher segue la lingua della TV. Da Android 13 si può impostare una lingua solo per il launcher:
-`tools/tv.py 'cmd locale set-app-locales com.gathin.tvhome --locales ca'`.
+`tools/tv.py 'cmd locale set-app-locales com.abhijeet.tvhome --locales ca'`.
 
 L'ebraico specchia il layout:
 
@@ -159,7 +159,7 @@ interruttori e add-on.
 Scegli «Orologio» nelle impostazioni del salvaschermo della TV, oppure via ADB:
 
 ```bash
-tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.ClockDream; settings put secure screensaver_enabled 1'
+tools/tv.py 'settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream; settings put secure screensaver_enabled 1'
 ```
 
 ## Tasti del telecomando

@@ -86,7 +86,7 @@ com.tcl.browser                              # TCL-supplied browser (not used on
 # --- Ambient screensaver (safe once launcher owns Home) ---
 com.google.android.backdrop                  # ambient photo screensaver; replaced by ClockDream
                                              # (settings put secure screensaver_components
-                                             #  com.gathin.tvhome/.ClockDream)
+                                             #  com.abhijeet.tvhome/.ClockDream)
 
 # --- Preloaded streaming app (India / JioTV, not relevant on EU market) ---
 com.jio.media.stb.ondemand                  # JioTV / JioHotstar India streaming

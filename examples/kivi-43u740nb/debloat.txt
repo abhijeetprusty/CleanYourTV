@@ -55,7 +55,7 @@ com.android.printspooler
 
 # This set has these off by the owner's choice; uncomment the ones you don't use.
 # com.google.android.backdrop                 # Ambient screensaver; with launcher/ installed, point the screensaver at
-#                                             # its clock: settings put secure screensaver_components com.gathin.tvhome/.ClockDream
+#                                             # its clock: settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream
 # com.google.android.youtube.tvmusic          # YouTube Music
 # com.google.android.katniss                  # Google Assistant: the remote's mic button stops working
 # com.google.android.apps.mediashell          # Chromecast built-in

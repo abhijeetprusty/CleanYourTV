@@ -79,7 +79,7 @@ launcher/build-and-install.sh
 
 The installation completed successfully. The resolved Home activity was:
 
-`com.gathin.tvhome/.MainActivity`
+`com.abhijeet.tvhome/.MainActivity`
 
 `HomeKeyService` was enabled and appeared as a bound accessibility service.
 

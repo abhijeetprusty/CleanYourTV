@@ -77,7 +77,7 @@ above. It was installed with
   enabled by hand, and `WRITE_SECURE_SETTINGS` granted by hand for `restore_key_services`.
 - A later reinstall the same way left `enabled_accessibility_services` at `null`: the helper had to be listed again
   by hand.
-- From an app, Home landed on `com.gathin.tvhome/.MainActivity` after a brief frame of launcherx. After the
+- From an app, Home landed on `com.abhijeet.tvhome/.MainActivity` after a brief frame of launcherx. After the
   reboot, `wm_set_resumed_activity` went `FallbackHome`, launcherx, then the launcher. The Inputs menu listed HDMI 1–3,
   AV and Live TV.
 - With `app_library` on, a sideloaded phone browser (no `LEANBACK_LAUNCHER` activity) was added to Home and opened from its tile.

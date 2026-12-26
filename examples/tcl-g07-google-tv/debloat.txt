@@ -150,7 +150,7 @@
 #   Steam Link).
 # - Wi-Fi: an older saved network belonged to setupwraith, while the active network belonged to
 #   com.android.tv.settings (uid 1000). Disabling setupwraith kept the active Wi-Fi connection intact.
-# - Launcher (`com.gathin.tvhome`) installed with HOME_KEY_SERVICE=1, ClockDream screensaver, 6-column dock,
+# - Launcher (`com.abhijeet.tvhome`) installed with HOME_KEY_SERVICE=1, ClockDream screensaver, 6-column dock,
 #   `live_tv_package=com.tcl.tv`, `live_tv_input_id=com.tcl.tvinput/.TDTVInputService/HW1413742848`, and
 #   `hidden_apps` (`com.tcl.tv`, `com.tcl.notereminder`, `com.tcl.usercenter`). `gamepad_passthrough=true`
 #   was compiled in but not yet tested with a Bluetooth controller in Steam Link.

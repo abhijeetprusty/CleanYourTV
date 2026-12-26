@@ -184,7 +184,7 @@ What differed from the U7 and the 65U88QG:
   third-party processes for services and broadcasts while launcherx is in front:
 
   ```
-  HiPerf  : [VtInterceptApp] intercept 3rd app.processName: com.gathin.tvhome(service) before boot_completed, topPkgName: com.google.android.apps.tv.launcherx
+  HiPerf  : [VtInterceptApp] intercept 3rd app.processName: com.abhijeet.tvhome(service) before boot_completed, topPkgName: com.google.android.apps.tv.launcherx
   ```
 
   After a restart or a power cut the Home helper sits under "Binding services" in `dumpsys accessibility` and Home
@@ -256,8 +256,8 @@ So every HDMI session ended with dead buttons until the owner allowed the log ag
 accepted the known cost: held volume moves one step per press.
 
 - Both helpers have to be on (`INPUT_KEY_SERVICE=1 HOME_KEY_SERVICE=1 launcher/build-and-install.sh`), so that
-  `enabled_accessibility_services` lists `com.gathin.tvhome/.HomeKeyService` and
-  `com.gathin.tvhome/.InputKeyService`. `HomeKeyService` alone never turned on Android's key filter here
+  `enabled_accessibility_services` lists `com.abhijeet.tvhome/.HomeKeyService` and
+  `com.abhijeet.tvhome/.InputKeyService`. `HomeKeyService` alone never turned on Android's key filter here
   (`dumpsys input` kept `InputFilterEnabled: false`); adding `InputKeyService` did. Why is not known.
 - **It held through a restart**: both helpers were bound again with `InputFilterEnabled: true`, and nothing
   prompted.

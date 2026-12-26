@@ -13,12 +13,12 @@ disattivare qualcosa su cui la TV si appoggia, ed è per questo che gli elenchi 
 script di ripristino pronto. La pagina Impostazioni → App della TV può riattivare i pacchetti anche senza gli strumenti.
 
 Se la TV non parte più abbastanza da permetterlo, né da permettere l'ADB, di solito la via del ritorno è un ripristino
-di fabbrica dal menu di recovery ([#1578](https://github.com/Gathin23/cleanyourtv/issues/1578)):
+di fabbrica dal menu di recovery ([#1578](https://github.com/abhijeetprusty/CleanYourTV/issues/1578)):
 
 - Tutto ciò che questi strumenti cambiano sta nei dati utente che il ripristino cancella, quindi ogni app disattivata
   torna e il nuovo launcher sparisce, insieme alle tue app e ai tuoi account.
 - Una TV che dopo il ripristino continua a riavviarsi in ciclo fa pensare all'hardware più che alla pulizia
-  ([#1592](https://github.com/Gathin23/cleanyourtv/issues/1592)).
+  ([#1592](https://github.com/abhijeetprusty/CleanYourTV/issues/1592)).
 
 La [Risoluzione dei problemi](../TROUBLESHOOTING.md#working-on-the-tv) (in inglese) ha i casi visti finora.
 

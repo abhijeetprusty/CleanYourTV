@@ -31,7 +31,7 @@ Android TV 11, this one reports device `G13`, Google TV 14 (SDK 34), build `UKN2
 - **Settings key:** the remote's Settings key opens the launcher's quick settings panel only with the Home key
   helper installed (`HOME_KEY_SERVICE=1 launcher/build-and-install.sh`). After a reinstall without it, the key
   stops opening the panel.
-- **`am force-stop com.gathin.tvhome`:** also switches the helper off, until the next install with the flag.
+- **`am force-stop com.abhijeet.tvhome`:** also switches the helper off, until the next install with the flag.
 - **Sound settings:** `ACTION_SOUND_SETTINGS` has two handlers on this firmware:
   `com.android.tv.settings.device.sound.SoundActivity`, a side panel over the app in front, and
   `DisplaySoundActivity`, the full-screen page.
@@ -41,6 +41,6 @@ Android TV 11, this one reports device `G13`, Google TV 14 (SDK 34), build `UKN2
 ## Memory
 
 With the Home key helper on, the launcher's process stays in the foreground. While another app is in front,
-`dumpsys activity processes com.gathin.tvhome` reported `trimMemoryLevel=10` (`TRIM_MEMORY_RUNNING_LOW`), and
+`dumpsys activity processes com.abhijeet.tvhome` reported `trimMemoryLevel=10` (`TRIM_MEMORY_RUNNING_LOW`), and
 Android refused `am send-trim-memory ... BACKGROUND` for the process. On this 1 GB set, a full-screen app usually
 runs under that level.

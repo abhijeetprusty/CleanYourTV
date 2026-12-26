@@ -36,7 +36,7 @@
 #   projector stayed on Wi-Fi and ADB. If the network you are on is owned by setupwraith, forget and re-join it.
 # - Launcher: launcher/build-and-install.sh fails its Home check while setupwraith is enabled
 #   (RecoveryActivity takes Home) and puts launcherx back by itself. Disable setupwraith, then run it again:
-#   Home resolves to com.gathin.tvhome only, mFocusedApp confirms it after a HOME press.
+#   Home resolves to com.abhijeet.tvhome only, mFocusedApp confirms it after a HOME press.
 # - Persistence: a reboot, a cold mains cycle (30 s unplugged) and standby/wake (Power button, Android sleeps
 #   with reason power_button) all came back to the new launcher, with autofocus/keystone running at start-up.
 # - At every boot com.google.android.marvin.talkback and com.google.android.tv.remote.service come back enabled.
@@ -64,7 +64,7 @@
 #   sweep of all third-party apps brings Home back by itself, and the helper was bound again within 10 s
 #   (checked with am force-stop of every third-party package, 15 November 2026).
 # - With dreamx off, point the screensaver at the launcher's clock:
-#   settings put secure screensaver_components com.gathin.tvhome/.ClockDream
+#   settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream
 # - Once Assistant, the Cast receiver and the phone remote service are off, only ADB (5555) listens on the LAN
 #   until the next boot brings the phone remote service back.
 

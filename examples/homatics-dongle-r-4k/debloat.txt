@@ -20,7 +20,7 @@
 # - com.nes.coreservice (1.0.6.65) has a HOME-app uninstaller (EvoBlackListAppsFun), but it only runs when
 #   Build.PRODUCT is SEI500L, SEI700L, SEI700CAR, SEI700CR, SEI700PA, SEI700PR or SEI700CLARO, or a TiVo
 #   retail/MSO property is set. This dongle is SEI700DHM with none of those properties, and the CleanYourTV
-#   launcher (com.gathin.tvhome) stayed installed and was Home after the reboot.
+#   launcher (com.abhijeet.tvhome) stayed installed and was Home after the reboot.
 # - Wireless debugging is encrypted and uses a changing port; pair once with Google's adb, connect to the
 #   port on the main Wireless debugging screen, then use the TV_ADB_BINARY backend. After a reboot Wireless
 #   debugging is off and USB debugging alone opens port 5555 until it is switched off. When done, revoke the

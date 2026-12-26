@@ -11,7 +11,7 @@ leave that alone.
 Same trade as the Colombia 65U7ESG note on the GTV12 page: binding `HomeKeyService` with
 `key_filter: true` and leaving `com.google.android.apps.tv.launcherx` **enabled**, then setting
 `stock_home_redirect` to launcherx, keeps a held Volume key ramping while Home is redirected to
-`com.gathin.tvhome`. Install with:
+`com.abhijeet.tvhome`. Install with:
 
 ```bash
 STOCK_LAUNCHER=none HOME_KEY_SERVICE=1 RESTORE_KEY_SERVICES=1 launcher/build-and-install.sh

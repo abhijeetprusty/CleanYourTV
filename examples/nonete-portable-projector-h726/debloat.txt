@@ -106,6 +106,6 @@ com.htc.samescreen                     # htc_cast mirroring
 # disabled, and with its com.huawei.connection process it held about 160 MB.
 # com.android.toofifi
 
-# Stock Home, disabled here after com.gathin.tvhome was confirmed as Home (mFocusedApp, two reboots).
+# Stock Home, disabled here after com.abhijeet.tvhome was confirmed as Home (mFocusedApp, two reboots).
 # persist.sys.homePackage still names it; the remote's Home key follows the default Home activity.
 # com.htc.htclauncherhighenglishd08

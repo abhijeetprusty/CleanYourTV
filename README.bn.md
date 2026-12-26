@@ -63,7 +63,7 @@ Android SDK platform 34 ও build-tools 34 লাগবে (অ্যাসি�
 | কোথায় | কী করবেন |
 |---|---|
 | **1. টিভিতে** | Settings → Device Preferences → About → **Build**-এ সাতবার OK চাপুন → পেছনে যান → Developer options → **USB debugging** চালু করুন। Network বা ADB debugging সুইচ থাকলে সেটাও চালু করুন। কিছু Sony সেটে পথটি Settings → System → About → **Android TV OS build**, আর Developer options-এ শুধু **ADB debugging** থাকে: সেটা চালু করুন। টিভি চালু রাখুন। |
-| **2. কম্পিউটারে** | রিপোটি ক্লোন করে সেই ফোল্ডার অ্যাসিস্ট্যান্টে খুলুন (`git clone https://github.com/Gathin23/cleanyourtv`), তারপর [`PROMPT.md`](PROMPT.md) পেস্ট করে আপনার টিভির মডেল লিখুন। |
+| **2. কম্পিউটারে** | রিপোটি ক্লোন করে সেই ফোল্ডার অ্যাসিস্ট্যান্টে খুলুন (`git clone https://github.com/abhijeetprusty/CleanYourTV`), তারপর [`PROMPT.md`](PROMPT.md) পেস্ট করে আপনার টিভির মডেল লিখুন। |
 | **3. সাথে থাকুন** | টিভিতে "Allow USB debugging?" মেনে নিন, তারপর চেকলিস্টের উত্তর দিন: কোন অ্যাপ ব্যবহার করেন, ডকে কয়টি অ্যাপ আর কোন ক্রমে, ভয়েস অ্যাসিস্ট্যান্ট, Chromecast আর আপডেট রাখবেন কি না। |
 
 ক্লোন করা জরুরি: অ্যাসিস্ট্যান্ট নিজে নতুন কিছু না লিখে এই রিপোর `tools/disable.sh` আর
@@ -164,7 +164,7 @@ Android TV-র জন্য একটি ছোট নেটিভ হোম স
 | **কনফিগার** | ডকের ক্রম, লুকানো অ্যাপ, Live TV অ্যাপ, প্রতি সারিতে 4 থেকে 7 টাইল, কম অ্যানিমেশন। সব [`config.xml`](launcher/app/src/main/res/values/config.xml)-এ। |
 | **টিভিতে সেটিংস** | লঞ্চারের সেটিংসের জন্য Settings-এ OK চেপে ধরে রাখুন। |
 | **থিম** | Wi-Fi দিয়ে পাঠানো `config.json` থেকে ব্যাকগ্রাউন্ড, ওয়ালপেপার আর লেআউট, রিবিল্ড ছাড়া। [`themes/`](themes/) দেখুন। |
-| **ভাষা** | টিভির ভাষা অনুসরণ করে, বাংলাসহ। Android 13 থেকে শুধু লঞ্চারের ভাষা আলাদা করে দেওয়া যায়: `tools/venv/bin/python -I tools/tv.py 'cmd locale set-app-locales com.gathin.tvhome --locales bn'`। |
+| **ভাষা** | টিভির ভাষা অনুসরণ করে, বাংলাসহ। Android 13 থেকে শুধু লঞ্চারের ভাষা আলাদা করে দেওয়া যায়: `tools/venv/bin/python -I tools/tv.py 'cmd locale set-app-locales com.abhijeet.tvhome --locales bn'`। |
 | **টাইল মেনু** | টাইলে OK চেপে ধরলে ডকে যোগ, সরানো (Move) আর অ্যাপের তথ্য। |
 | **মডিউল কার্ড** | যেকোনো টিভি অ্যাপ নিজের টাইল দিতে পারে; প্রতিটি একবার আপনি অনুমোদন করেন। [`docs/modules.md`](docs/modules.md) দেখুন। |
 | **Clock স্ক্রিনসেভার** | আভার ওপর ভেসে বেড়ানো ঘড়ি, যাতে স্ক্রিনে দাগ না বসে। |
@@ -295,9 +295,9 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/
 
 | কীসের জন্য | কোথায় |
 |---|---|
-| **আপনার টিভি নিয়ে প্রশ্ন** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
+| **আপনার টিভি নিয়ে প্রশ্ন** | [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) |
 | **প্রেস ও অন্যান্য** | [ইংরেজি README-র যোগাযোগ অংশ](README.md#contact) |
-| **নিরাপত্তা সমস্যা** | গোপনে জানান [Security ট্যাব](https://github.com/Gathin23/cleanyourtv/security) দিয়ে, দেখুন [`SECURITY.md`](SECURITY.md) |
+| **নিরাপত্তা সমস্যা** | গোপনে জানান [Security ট্যাব](https://github.com/abhijeetprusty/CleanYourTV/security) দিয়ে, দেখুন [`SECURITY.md`](SECURITY.md) |
 
 ## আইনি তথ্য
 

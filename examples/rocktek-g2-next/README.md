@@ -15,14 +15,14 @@ covers the older RT-G2 on a different firmware.
 ## Home selection
 
 The reference launcher installed and started successfully. Android recorded
-`com.gathin.tvhome` as the Home role holder and `com.gathin.tvhome/.MainActivity`
+`com.abhijeet.tvhome` as the Home role holder and `com.abhijeet.tvhome/.MainActivity`
 as the preferred HOME activity for user 0. The HOME query returned these candidates:
 
 | Component | Priority |
 |---|---:|
 | `com.google.android.apps.tv.launcherx/.home.HomeActivity` | 2 |
 | `com.google.android.tungsten.setupwraith/.RecoveryActivity` | 1 |
-| `com.gathin.tvhome/.MainActivity` | 0 |
+| `com.abhijeet.tvhome/.MainActivity` | 0 |
 | `com.android.tv.settings/.system.FallbackHome` | -1000 |
 
 With the redirect paused, an injected Home press brought Google TV to the foreground

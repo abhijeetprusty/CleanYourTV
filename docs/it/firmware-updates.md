@@ -42,7 +42,7 @@ USB?», il percorso dell'elenco non esiste, l'elenco disattiva i pacchetti di si
 il record di ripristino di questa TV e di questo elenco non si può leggere o aggiornare (in quel caso sulla TV non
 cambia nulla). Esce con 2 anche una TV che non sa dire quale app possiede la Home: `cmd package` non esiste prima di
 Android 7 e, quando `dumpsys activity` non nomina nessun processo Home, l'esecuzione non ha alcun resoconto da fare e
-non cambia nulla ([#795](https://github.com/Gathin23/cleanyourtv/issues/795)). Quelle TV leggono la Home da
+non cambia nulla ([#795](https://github.com/abhijeetprusty/CleanYourTV/issues/795)). Quelle TV leggono la Home da
 `dumpsys activity`, la stessa riga che `tools/disable.sh` legge già, quindi una che lì nomina il suo processo Home
 viene controllata come le altre. Solo l'1 è una deriva, quindi un lavoro che manda una mail solo sull'1 resta zitto
 mentre il controllo non è mai partito; manda la mail su tutto tranne lo 0, oppure anche sul 2, e un lavoro settimanale
@@ -91,7 +91,7 @@ di installazione è stato lanciato con `STOCK_LAUNCHER=none`, Android lo tiene c
 schermata Home a questo launcher. Sul Chromecast con Google TV 4K quell'impostazione corrisponde al file
 `debloat-keep-cast.txt` della cartella, non al suo `debloat.txt`, che disattiva setupwraith e la coppia di salvaschermo
 che l'impostazione con reindirizzamento tiene. Sull'Acer AR55AR2851UDPRO è il `debloat.txt` della cartella. Controlla
-quegli elenchi con il launcher originale come secondo argomento. Senza, il controllo si aspetta `com.gathin.tvhome` sulla
+quegli elenchi con il launcher originale come secondo argomento. Senza, il controllo si aspetta `com.abhijeet.tvhome` sulla
 Home, quindi ogni esecuzione segnala la Home come deriva, e `--fix` prova a spostarla lì, cosa che quelle TV non
 mantengono:
 
@@ -116,7 +116,7 @@ riattiva il servizio sulla TV, lascia che aggiorni, esegui `check.py --fix` e di
 Tutto quanto sopra dà per scontato che l'aggiornamento si installi. C'è un caso in cui non succede: la TV lo scarica,
 si riavvia e non si riaccende.
 
-Una segnalazione così, [#4619](https://github.com/Gathin23/cleanyourtv/issues/4619), su uno Xiaomi TV S Pro 100 Mini
+Una segnalazione così, [#4619](https://github.com/abhijeetprusty/CleanYourTV/issues/4619), su uno Xiaomi TV S Pro 100 Mini
 LED 2025 (MiTV-MFFU0, `finch`, firmware cinese `OS3.0.115.0.UFFMATV`, HyperOS 3) ripulito con
 `examples/xiaomi-mitv-mffu0/debloat.txt`, un elenco che lascia attivo il servizio di aggiornamento: l'OTA a HyperOS 4
 non è partita e la TV è tornata solo dopo aver cancellato i dati utente dalla recovery. La strada del proprietario, e
@@ -137,7 +137,7 @@ recovery, come descrive [la pagina del ripristino](restore.md).
 
 La pulizia non cambia la versione: `tools/disable.sh` disattiva solo pacchetti e il launcher è un APK, quindi la TV
 resta sulla versione di Android che il suo firmware porta. Chi chiede se la TV può passare ad Android 8 o 9
-([#4625](https://github.com/Gathin23/cleanyourtv/issues/4625), un Realtek ATV su 7.1.1) sta chiedendo un firmware che
+([#4625](https://github.com/abhijeetprusty/CleanYourTV/issues/4625), un Realtek ATV su 7.1.1) sta chiedendo un firmware che
 il produttore deve pubblicare per quel modello esatto, e quello che chiedono la pagina di supporto o lo strumento di
 aggiornamento del produttore sono il modello e la stringa di build, che `tools/tv.py --probe` stampa. Nulla in questo
 repository flasha un firmware, e un elenco lascia in pace il servizio di aggiornamento salvo che la sua intestazione
@@ -155,7 +155,7 @@ dello stesso modello, quindi due TV possono stare su build diverse e a entrambe 
 installare. Una cartella qui lo registra: [`examples/xiaomi-mitv-moor2`](../../examples/xiaomi-mitv-moor2/debloat.txt)
 contiene lo stesso MiTV-MOOR2 (venom, MediaTek) su `RTM5.220609.003.2674` e, come quarta unità, sulla più vecchia
 `RTM5.220609.003.1917`, dove l'elenco è andato avanti senza modifiche e tre delle sue righe sono state saltate perché
-quella build non porta quei pacchetti. [#4760](https://github.com/Gathin23/cleanyourtv/issues/4760) è un proprietario
+quella build non porta quei pacchetti. [#4760](https://github.com/abhijeetprusty/CleanYourTV/issues/4760) è un proprietario
 di quel modello rimasto su `.1917` per uno strumento di aggiornamento che dichiara il software aggiornato.
 
 Nulla qui cambia quale build viene offerta a una TV: un elenco disattiva solo pacchetti, quindi un'unità che il

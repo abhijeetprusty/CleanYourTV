@@ -54,7 +54,7 @@ disabled, as no list for this board has tried that boot.
 - The Yandex YouTube client (`com.yandex.tv.ytplayer`, a Cobalt build) did not load in Russia while other apps
   reached YouTube; [SmartTube](https://github.com/yuliskov/SmartTube) (`org.smarttube.stable`) is in the dock instead.
 - With `com.yandex.tv.daydream` disabled there is no screensaver until another is set:
-  `TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.ClockDream'`.
+  `TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream'`.
 - The Miracast receiver (`com.mediatek.androidbox`, shown as "KindLink") is hidden from Home but kept.
 
 ## Undo

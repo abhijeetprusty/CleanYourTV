@@ -1,6 +1,6 @@
 # Xiaomi MiTV-MFFU1 on HyperOS 3 (`OS3.0.120.0.UFFMAMN`, Android 14): Home redirect loss and allowlisted ID
 
-From @Fantasy-liudd's report and follow-up in [#3313](https://github.com/Gathin23/cleanyourtv/issues/3313). On this
+From @Fantasy-liudd's report and follow-up in [#3313](https://github.com/abhijeetprusty/CleanYourTV/issues/3313). On this
 `MiTV-MFFU1` (`beekeeper`) running HyperOS 3, keeping Xiaomi Home enabled and redirecting with `HomeKeyService` did not
 hold across a reboot, whereas building the launcher under the allowlisted `com.ts.launcher` identity and disabling
 `com.mitv.tvhome` passed physical Home, standby/wake and a full reboot.
@@ -22,11 +22,11 @@ was unmodified. There was no separate clean-upstream A/B run.
 ### 1. `stock_home_redirect` + `HomeKeyService`
 
 The first attempt kept `com.mitv.tvhome` enabled, set `"stock_home_redirect": "com.mitv.tvhome"` with
-`"key_filter": false`, and enabled `com.ts.launcher/com.gathin.tvhome.HomeKeyService` alongside Xiaomi's existing
+`"key_filter": false`, and enabled `com.ts.launcher/com.abhijeet.tvhome.HomeKeyService` alongside Xiaomi's existing
 `com.xiaomi.voicecontrol/.VoiceAccessibilityService` (`restore_key_services` and `WRITE_SECURE_SETTINGS` were not
 used):
 
-- **Physical Home before reboot:** an injected `KEYCODE_HOME` reached `com.ts.launcher/com.gathin.tvhome.MainActivity`,
+- **Physical Home before reboot:** an injected `KEYCODE_HOME` reached `com.ts.launcher/com.abhijeet.tvhome.MainActivity`,
   but pressing the physical Home button showed the new launcher briefly and then resumed
   `com.xiaomi.mitv.tvplayer/.ExternalSourceActivity` about 3.6 seconds later (`wm_set_resumed_activity`). The caller
   that launched `ExternalSourceActivity` was not established.
@@ -67,7 +67,7 @@ configuration:
 ```
 
 1. Confirm `com.ts.launcher` is not already installed (`pm path com.ts.launcher` must print nothing), build with
-   `-PlauncherApplicationId=com.ts.launcher`, install, and verify `am start -W -n com.ts.launcher/com.gathin.tvhome.MainActivity`
+   `-PlauncherApplicationId=com.ts.launcher`, install, and verify `am start -W -n com.ts.launcher/com.abhijeet.tvhome.MainActivity`
    comes up in the foreground **before** touching the stock launcher (see
    [`xiaomi-mitv-aetp0-dofus.md`](xiaomi-mitv-aetp0-dofus.md) for the build and install commands).
 2. Disable the stock launcher (`pm disable-user --user 0 com.mitv.tvhome`) with no launcher accessibility service and
@@ -77,7 +77,7 @@ configuration:
 
 ```text
 priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
-com.ts.launcher/com.gathin.tvhome.MainActivity
+com.ts.launcher/com.abhijeet.tvhome.MainActivity
 ```
 
 ### Verified checks on the TV
@@ -89,7 +89,7 @@ com.ts.launcher/com.gathin.tvhome.MainActivity
   [`xiaomi-mitv-mffu0`](../../examples/xiaomi-mitv-mffu0/debloat.txt), which documents a different power-key path on
   `finch`.
 - **Full system reboot (`tools/tv.py --reboot`):** started straight into `com.ts.launcher`; read-back confirmed a new
-  boot ID, boot count incremented by one, HOME still resolving to `com.ts.launcher/com.gathin.tvhome.MainActivity`, and
+  boot ID, boot count incremented by one, HOME still resolving to `com.ts.launcher/com.abhijeet.tvhome.MainActivity`, and
   `com.mitv.tvhome` still disabled. After the cold boot Xiaomi's ADB switch still showed on while connections were
   refused until ADB debugging was toggled off and on under Account & Security.
 

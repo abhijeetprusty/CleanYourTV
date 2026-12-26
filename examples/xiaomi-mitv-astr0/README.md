@@ -38,12 +38,12 @@ allowlist. The sequence that works, in this order, is the one in
 1. Build the launcher as the allowlisted identity:
    `-PlauncherApplicationId=com.ts.launcher`, with `launcher/build-and-install.sh`'s preflight
    checks (the Android 8.0 minimum, `pm install` accepted).
-2. Install it and start `com.ts.launcher/com.gathin.tvhome.MainActivity`.
+2. Install it and start `com.ts.launcher/com.abhijeet.tvhome.MainActivity`.
 3. Set that component Home and confirm with
    `cmd package resolve-activity -a android.intent.action.MAIN -c android.intent.category.HOME`.
 4. Only then disable `com.mitv.tvhome`. The line stays commented out in both lists.
 
-Home then resolves to `com.ts.launcher/com.gathin.tvhome.MainActivity` and still does after a
+Home then resolves to `com.ts.launcher/com.abhijeet.tvhome.MainActivity` and still does after a
 reboot. Recovery is `pm enable --user 0 com.mitv.tvhome` plus a reboot. Do not disable PatchWall
 first: without an allowlisted home, Home lands on
 `com.xiaomi.mitv.settings/.entry.FallbackHome` with a black picture.
@@ -62,13 +62,13 @@ unit's mapping, read from `dumpsys tv_input`, is the one in the folder's `config
 | AV 1 | `com.droidlogic.tvinput/.services.AV1InputService/HW1` | 2 |
 
 `config.json` in this folder also sets the dock (Bilibili, CIBN, Dangbei Market, Tencent) and
-hides the TV player from the grid. `tools/theme.sh` hardcodes `com.gathin.tvhome` for the files
+hides the TV player from the grid. `tools/theme.sh` hardcodes `com.abhijeet.tvhome` for the files
 directory, so for this identity push the file by hand:
 
 ```sh
 TV_HOST=<tv ip> tools/tv.py --push examples/xiaomi-mitv-astr0/config.json /sdcard/Android/data/com.ts.launcher/files/config.json
 TV_HOST=<tv ip> tools/tv.py 'am force-stop com.ts.launcher'
-TV_HOST=<tv ip> tools/tv.py 'am start -W -a android.intent.action.MAIN -c android.intent.category.HOME -n com.ts.launcher/com.gathin.tvhome.MainActivity'
+TV_HOST=<tv ip> tools/tv.py 'am start -W -a android.intent.action.MAIN -c android.intent.category.HOME -n com.ts.launcher/com.abhijeet.tvhome.MainActivity'
 ```
 
 The config is the 50-inch unit's; the 55-inch list does not need it.

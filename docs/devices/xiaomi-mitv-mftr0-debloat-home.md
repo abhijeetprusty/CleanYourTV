@@ -62,7 +62,7 @@ One owner's unit took a silent OTA on 2026-10-24 from OS2.0 to **`OS3.0.28.0.UFT
 (HyperOS TV 3), Android 14 (SDK 34)** (`persist.os2.upgraded=true`, and
 `persist.sys.boot.reason.history` ending in `reboot,ota,...`). Everything above was
 written on OS2.0.23.0 / Android 11 and still describes that build. The report is
-[#1355](https://github.com/Gathin23/cleanyourtv/issues/1355): one unit, one session,
+[#1355](https://github.com/abhijeetprusty/CleanYourTV/issues/1355): one unit, one session,
 nothing re-run here. That unit ran a plain third-party home app (`app.orchard.tv`,
 MAIN + HOME + DEFAULT) with PatchWall left enabled - not the allowlist identity this
 repo installs on CN Xiaomi sets, so this section records what an ordinary third-party
@@ -181,15 +181,15 @@ What worked, in this order:
 
 1. Build the reference launcher with `-PlauncherApplicationId=com.ts.launcher`
    (`./gradlew assembleRelease`; the APK was 535,569 B) and install it. Its HOME component
-   is `com.ts.launcher/com.gathin.tvhome.MainActivity`, and
+   is `com.ts.launcher/com.abhijeet.tvhome.MainActivity`, and
    `cmd package query-activities --brief -a android.intent.action.MAIN -c
    android.intent.category.HOME` lists it next to PatchWall.
 2. `pm disable-user --user 0 com.mitv.tvhome`.
-3. HOME resolved to `com.ts.launcher/com.gathin.tvhome.MainActivity`, and it was still
+3. HOME resolved to `com.ts.launcher/com.abhijeet.tvhome.MainActivity`, and it was still
    Home after a reboot. The undo is `pm enable --user 0 com.mitv.tvhome` and a reboot.
 
 The HOME choice follows the package name: the same APK is accepted under `com.ts.launcher`
-and not under its default `com.gathin.tvhome`, which is why the identity is rebuilt with the
+and not under its default `com.abhijeet.tvhome`, which is why the identity is rebuilt with the
 Gradle property rather than renamed after the fact.
 
 ### What the behaviour does and does not establish
@@ -216,7 +216,7 @@ The two checks that decide it gave the same answers as 3.0.103:
 
 - `cmd package set-home-activity` printed `Success` and logcat carried the same
   `W/PackageManager: addPreferredActivity: Don't set 3-app default home`.
-- With `com.mitv.tvhome` disabled, the build under the default `com.gathin.tvhome` fell to
+- With `com.mitv.tvhome` disabled, the build under the default `com.abhijeet.tvhome` fell to
   `com.xiaomi.mitv.settings/.entry.FallbackHome` and the picture stayed black, while the
   `com.ts.launcher` build was Home and was still Home after a reboot.
 

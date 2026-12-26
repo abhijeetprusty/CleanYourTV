@@ -4,7 +4,7 @@ China-market Android 9 / API 28, firmware `23.5.10.1035`. This box is different
 from the global Mi Box S (`MIBOX4` / `oneday`) and Mi Box 3 (`MIBOX3` / `once`).
 
 This follows the [initial device report](../../docs/devices/xiaomi-mi-box-4s-pro-frozen.md)
-and [PR #2691](https://github.com/Gathin23/cleanyourtv/pull/2691).
+and [PR #2691](https://github.com/abhijeetprusty/CleanYourTV/pull/2691).
 The first on-device session was 2026-10-30. On 2026-11-02 the owner reported two
 days of intensive weekend use without problems; on 2026-11-05 the owner also
 confirmed successful casting and physical-remote standby/wake testing.

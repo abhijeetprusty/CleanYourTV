@@ -143,7 +143,7 @@ The screensaver is not in the record either. If you picked the Clock screensaver
 ([`docs/launcher.md`](launcher.md)), or a folder's notes told you to set another one, the undo leaves
 that choice as it is: the record carries the packages, the Home component and the three animation
 scales, and no other setting. Remove the new launcher after that and the screensaver still names
-`com.gathin.tvhome/.ClockDream`, an app the TV no longer has - set the one you want in the TV's
+`com.abhijeet.tvhome/.ClockDream`, an app the TV no longer has - set the one you want in the TV's
 screensaver settings, or over ADB with `settings put secure screensaver_components <component>` and
 `screensaver_default_component`. Anything else you changed by hand from a folder's notes, a surround
 format or custom input labels for instance, stays as you set it too.

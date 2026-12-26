@@ -53,7 +53,7 @@ not launched) and every other `com.hisilicon.*` package.
 The HOME claimants were the Zeasn launcher and Settings' `FallbackHome`; there is no `setupwraith`. The saved
 Wi-Fi network belongs to `android.uid.system`, so nothing in the handover touched it. `launcher/build-and-install.sh`
 started the reference launcher, disabled the Zeasn home and set Home; HOME resolved to
-`com.gathin.tvhome/.MainActivity` before and after the first restart, and the owner confirmed the physical Home key.
+`com.abhijeet.tvhome/.MainActivity` before and after the first restart, and the owner confirmed the physical Home key.
 The `minSdk` 26 launcher installed with `pm install` without a verification failure.
 
 ## Inputs

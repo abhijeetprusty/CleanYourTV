@@ -83,12 +83,12 @@ com.tcl.assistant                           # TCL voice assistant
 com.google.android.tungsten.setupwraith
 
 # ---- Google ambient screensaver ----
-# Switch the screensaver first: settings put secure screensaver_components com.gathin.tvhome/.ClockDream
+# Switch the screensaver first: settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream
 # Undo that after re-enabling this package:
 #   settings put secure screensaver_components com.google.android.apps.tv.dreamx/.service.Backdrop
 com.google.android.apps.tv.dreamx
 
-# ---- Stock Google TV home, after com.gathin.tvhome is Home ----
+# ---- Stock Google TV home, after com.abhijeet.tvhome is Home ----
 com.google.android.apps.tv.launcherx
 
 # ---- Optional: disabled on the second unit (55S450G-CA, lived with 17 days, 2026-11-28 to 2026-12-15) ----

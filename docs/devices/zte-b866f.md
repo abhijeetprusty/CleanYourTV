@@ -1,7 +1,7 @@
 # ZTE ZXV10 B866F V1.1 (Amlogic `oppen`, Android TV 14): disabling every system launcher triggers a factory reset on the next boot
 
 Android TV 14 (SDK 34), build `EBS.UKG3.250115.001` on the ZTE `oppen` board, reported in
-[#2318](https://github.com/Gathin23/cleanyourtv/pull/2318). This is a hazard note, not an `examples/`
+[#2318](https://github.com/abhijeetprusty/CleanYourTV/pull/2318). This is a hazard note, not an `examples/`
 list: on this box, disabling every `FLAG_SYSTEM` launcher makes ZTE's `com.control.device` watchdog
 broadcast `android.intent.action.FACTORY_RESET` about a minute after the next boot.
 
@@ -35,7 +35,7 @@ On boot completion, `ZteKeyInterceptorReceiver` schedules a `TimerTask`
 1. `Q(Context)` queries `PackageManager.queryIntentActivities(new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME), 0)`.
 2. It ignores `com.google.android.tungsten.setupwraith` and `com.android.tv.settings`, and checks
    whether any remaining enabled `HOME` activity has `ApplicationInfo.FLAG_SYSTEM` (`(flags & 1) != 0`).
-3. A sideloaded launcher (`com.gathin.tvhome`) is installed in `/data/app` without `FLAG_SYSTEM`. If
+3. A sideloaded launcher (`com.abhijeet.tvhome`) is installed in `/data/app` without `FLAG_SYSTEM`. If
    both `com.google.android.tvlauncher` and `com.ebsproject.drawer` (or `com.google.android.tvlauncher`
    alone on firmware where it is the only system launcher) have been disabled with
    `pm disable-user --user 0`, `Q(Context)` returns `null`.

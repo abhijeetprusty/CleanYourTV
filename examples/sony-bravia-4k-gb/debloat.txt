@@ -47,7 +47,7 @@
 # MemAvailable 697 -> 917 MB, app processes 50 -> 38, running services 85 -> 68; idle CPU and boot time (64 s)
 # unchanged. Disabling com.google.android.backdrop leaves screensaver_components pointing at it, and the set
 # went straight to a black screen when idle; pointing screensaver_components and
-# screensaver_default_component at com.gathin.tvhome/.ClockDream fixed it. Tested one day.
+# screensaver_default_component at com.abhijeet.tvhome/.ClockDream fixed it. Tested one day.
 #
 # Also confirmed 2026-12-07 on a Sony KD-75XE9005 (2017, EU, product BRAVIA_ATV2_EU, model BRAVIA 4K GB), same build:
 # BRAVIA_ATV2_EU-user 9 PTT1.190515.001.S54 672201 release-keys, security patch 2022-01-05. Wi-Fi.
@@ -57,7 +57,7 @@
 # "Also off on the KD-75XE9005" lines at the end. Chromecast, the phone remote, USB media and the updater stayed on.
 # launcher/ installed (live_tv_package empty, com.sony.dtv.tvx and its programme guide hidden), then
 # com.google.android.katniss went last (the replacement remote has no mic button). Rebooted twice: every package
-# stayed disabled, Home came up on the launcher (mFocusedApp com.gathin.tvhome) and Wi-Fi reconnected on its own.
+# stayed disabled, Home came up on the launcher (mFocusedApp com.abhijeet.tvhome) and Wi-Fi reconnected on its own.
 # Home, Input and Settings/Action Menu work on the remote; the Inputs pill lists HDMI 1-4 and AV 1-2, and HDMI gives
 # picture and sound. Same-day checks; not lived with for days yet.
 #
@@ -70,7 +70,7 @@
 # use). com.sony.dtv.smarthomesettings (Alexa setup) was held back by the TVINPUT_ALLOW check although it is not in
 # `pm query-services -a android.media.tv.TvInputService` here; left enabled and hidden in the launcher.
 # com.google.android.backdrop went after screensaver_components and screensaver_default_component pointed at
-# com.gathin.tvhome/.ClockDream, which starts as the screensaver. launcher/ installed (live_tv_package
+# com.abhijeet.tvhome/.ClockDream, which starts as the screensaver. launcher/ installed (live_tv_package
 # com.sony.dtv.tvx, programme guide hidden, no key helper); Home resolved to it once com.google.android.tvlauncher
 # was disabled. Rebooted after a sync: the disabled list was identical, Home came up on the launcher with no Live TV
 # takeover, and Wi-Fi reconnected on its own. The Inputs pill lists HDMI 1-4 with CEC names and TV in diretta, and
@@ -126,7 +126,7 @@ com.google.android.youtube.tvmusic
 com.google.android.videos
 com.google.android.play.games
 com.google.android.backdrop                    # ambient screensaver; first point screensaver_components and
-                                               # screensaver_default_component at com.gathin.tvhome/.ClockDream
+                                               # screensaver_default_component at com.abhijeet.tvhome/.ClockDream
 
 # Left enabled on purpose: features, not bloat. Uncomment any line to disable it too.
 # com.google.android.apps.mediashell           # Chromecast built-in

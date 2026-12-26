@@ -11,7 +11,7 @@
 # Everything is DISABLED, not uninstalled. Comment out any line you want to keep.
 #
 # Stock launcher: com.google.android.tvlauncher (HOME priority 2). Not listed here:
-#   launcher/build-and-install.sh installs com.gathin.tvhome and disables it afterwards. Other HOME
+#   launcher/build-and-install.sh installs com.abhijeet.tvhome and disables it afterwards. Other HOME
 #   claimants: com.tcl.keycustomfunctionservice/.FallbackHome and com.android.tv.settings FallbackHome.
 # Live TV app: com.tcl.tv, inputs: com.tcl.tvinput (both kept; set live_tv_package to com.tcl.tv).
 # Already disabled from the factory on the tested set: com.tcl.bootadservice (boot ad).

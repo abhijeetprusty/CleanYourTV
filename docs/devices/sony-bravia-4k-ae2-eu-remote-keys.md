@@ -2,7 +2,7 @@
 
 An owner report from 2026-10-28, with a read-back of every button on the physical remote. It is not a debloat
 list and not a launcher option. It extends the Android 12 note for the VH22
-([sony-bravia-4k-vh22-settings-key.md](sony-bravia-4k-vh22-settings-key.md), [#1680](https://github.com/Gathin23/cleanyourtv/issues/1680))
+([sony-bravia-4k-vh22-settings-key.md](sony-bravia-4k-vh22-settings-key.md), [#1680](https://github.com/abhijeetprusty/CleanYourTV/issues/1680))
 in two ways: it covers the remote's five app buttons as well as Settings, and it records what changes on
 **Android 14**, where that note's selection step silently does nothing.
 

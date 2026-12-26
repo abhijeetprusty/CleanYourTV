@@ -75,4 +75,4 @@ TV_HOST=<tv ip> tools/restore.sh examples/panasonic-4ktv-3mup/debloat.txt
 TV_HOST=<tv ip> tools/theme.sh --reset
 ```
 
-Uninstall the launcher (`pm uninstall com.gathin.tvhome`) to give the Home button back to launcherx.
+Uninstall the launcher (`pm uninstall com.abhijeet.tvhome`) to give the Home button back to launcherx.

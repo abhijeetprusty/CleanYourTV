@@ -10,7 +10,7 @@
 # Live TV package: com.kgzn.tvplayer (kept: it is the tuner/HDMI player; its EPG com.kgzn.epg stays too).
 #
 # Tested on 2026-11-05 in one session on a real set: every entry disabled, home handed to the reference
-# launcher (com.gathin.tvhome, 4 columns, dock: Play Store and Spotify, live_tv_package com.kgzn.tvplayer
+# launcher (com.abhijeet.tvhome, 4 columns, dock: Play Store and Spotify, live_tv_package com.kgzn.tvplayer
 # in launcher/app/src/main/res/values/config.xml), and everything held across a reboot.
 # Kept: Play Store and Play services, the MTK TV middleware (com.mediatek.tv.service, com.mediatek.tvinput),
 # remote and Bluetooth (com.mediatek.autopair, com.mediatek.bluetooth, com.mtk.bluetooth.dualmode),

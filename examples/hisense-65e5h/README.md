@@ -111,7 +111,7 @@ launcher could not be started until `com.jamdeo.tv.vod` was enabled again. The s
 when it tries to disable only `com.ju.main.launcher.LauncherActivity`.
 
 The reference launcher can sit beside JuUI with the stock launcher left enabled. After
-`cmd package set-home-activity` the Home key opens `com.gathin.tvhome`. A cold boot still starts
+`cmd package set-home-activity` the Home key opens `com.abhijeet.tvhome`. A cold boot still starts
 `com.jamdeo.tv.vod`. Pointing `stock_home_redirect` at that package and enabling the launcher's
 accessibility service did not move the picture off JuUI within about a minute, and the service was
 not bound, so this unit does not show an automatic handover.

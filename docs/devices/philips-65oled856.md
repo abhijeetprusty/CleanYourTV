@@ -62,7 +62,7 @@ resolved to the enabled stock launcher. The Home query listed stock Home at prio
 a Home claimant. This resembles the observation on
 [`65PUG7406/78`](philips-65pug7406-78.md), but was checked separately on this unit.
 
-An explicit MAIN/HOME start of `com.gathin.tvhome/.MainActivity` was confirmed as the
+An explicit MAIN/HOME start of `com.abhijeet.tvhome/.MainActivity` was confirmed as the
 focused and resumed activity, and its screenshot was inspected, before the stock
 launcher was disabled with the guarded disable tool. Home then resolved to the new
 launcher, and pressing Home displayed it. No install script or safety check was changed.

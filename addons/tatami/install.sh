@@ -13,7 +13,7 @@ HERE="$(cd "$(dirname "$0")" && (pwd -W 2>/dev/null || pwd))"
 case "$#:${1:-}" in 0:|1:--no-show|1:--uninstall) ;; *) echo "usage: $0 [--no-show | --uninstall]" >&2; exit 2 ;; esac
 : "${TV_HOST:?set TV_HOST to the TV IP address, e.g. TV_HOST=192.168.1.50 $0}"
 if [ -f "$HERE/../../tools/tv.py" ]; then TOOLS="$HERE/../../tools"; else TOOLS="${CLEANYOURTV:-$HERE/../cleanyourtv}/tools"; fi
-[ -f "$TOOLS/tv.py" ] || { echo "no cleanyourtv tools at $TOOLS: clone https://github.com/Gathin23/cleanyourtv next to this folder, or set CLEANYOURTV to your checkout" >&2; exit 1; }
+[ -f "$TOOLS/tv.py" ] || { echo "no cleanyourtv tools at $TOOLS: clone https://github.com/abhijeetprusty/CleanYourTV next to this folder, or set CLEANYOURTV to your checkout" >&2; exit 1; }
 # Windows Python cannot open /c/... paths, so hand it C:/... where Git Bash has them.
 TOOLS="$(cd "$TOOLS" && (pwd -W 2>/dev/null || pwd))"
 PY="$TOOLS/venv/bin/python"

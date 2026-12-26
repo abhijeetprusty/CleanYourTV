@@ -1,14 +1,14 @@
 <div dir="rtl" lang="fa" align="right">
 
-<p align="center"><a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/docs/banner.png" alt="CleanYourTV — صفحه اصلی تمیز و بدون تبلیغ برای تلویزیون" width="800"></a></p>
+<p align="center"><a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/abhijeetprusty/CleanYourTV/main/docs/banner.png" alt="CleanYourTV — صفحه اصلی تمیز و بدون تبلیغ برای تلویزیون" width="800"></a></p>
 
 <p align="center" dir="ltr"><a href="README.md">English</a> · <a href="README.he.md" lang="he" dir="rtl">עברית</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <strong lang="fa" dir="rtl">فارسی</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Gathin23/cleanyourtv/stargazers"><img src="https://img.shields.io/github/stars/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="ستاره‌ها در GitHub"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3AGathin23%2Fcleanyourtv%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="درخواست‌های ادغام‌شده"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/network/members"><img src="https://img.shields.io/github/forks/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="فورک‌ها"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://img.shields.io/github/contributors/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="مشارکت‌کنندگان"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/stargazers"><img src="https://img.shields.io/github/stars/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="ستاره‌ها در GitHub"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Aabhijeetprusty%2FCleanYourTV%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="درخواست‌های ادغام‌شده"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/network/members"><img src="https://img.shields.io/github/forks/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="فورک‌ها"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://img.shields.io/github/contributors/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="مشارکت‌کنندگان"></a>
   <a href="https://buymeacoffee.com/gathint"><img src="https://img.shields.io/badge/support-%E2%9D%A4-ff5e8a?style=flat&labelColor=15181e" alt="حمایت از پروژه"></a>
   <a href="https://www.producthunt.com/products/cleanyourtv"><img src="https://img.shields.io/badge/Product%20Hunt-upvote%20%E2%96%B2-da552f?style=flat&logo=producthunt&logoColor=white&labelColor=15181e" alt="CleanYourTV در Product Hunt"></a>
 </p>
@@ -26,7 +26,7 @@
 | **فقط گوشی یا کامپیوتر، بدون دستیار کدنویسی** | [اپ‌های جامعه کاربران](https://cleanyour.tv/app) برای گوشی‌های اندرویدی، Mac و Windows. |
 | **اول می‌خواهید نتیجه را ببینید** | [نتیجه کار](#نتیجه-کار) — اسکرین‌شات‌هایی از صفحه اصلی جدید. |
 
-سایت رسمی پروژه [cleanyour.tv](https://cleanyour.tv) است، در کنار همین مخزن. دامنه‌های cleanyourtv.com و clean-your-tv.net ربطی به این پروژه ندارند و پروژه هیچ اپی در فروشگاه‌های اپلیکیشن منتشر نکرده است. [جزئیات](https://github.com/Gathin23/cleanyourtv/issues/1004)
+سایت رسمی پروژه [cleanyour.tv](https://cleanyour.tv) است، در کنار همین مخزن. دامنه‌های cleanyourtv.com و clean-your-tv.net ربطی به این پروژه ندارند و پروژه هیچ اپی در فروشگاه‌های اپلیکیشن منتشر نکرده است. [جزئیات](https://github.com/abhijeetprusty/CleanYourTV/issues/1004)
 
 [روش کار](#روش-کار) · [شروع سریع](#شروع-سریع) · [نتیجه کار](#نتیجه-کار) · [سازگاری با تلویزیون](#سازگاری-با-تلویزیون) · [نصب دستی](#نصب-دستی) · [لانچر](#لانچر) · [بازگردانی](#بازگردانی-تلویزیون) · [آپدیت فریمور](#بعد-از-آپدیت-فریمور) · [سوالات متداول](#سوالات-متداول) · [مشارکت](#مشارکت-در-پروژه)
 
@@ -49,7 +49,7 @@
 | کجا | چه کار کنید |
 |---:|---:|
 | **1. روی تلویزیون** | بروید به Settings، بعد Device Preferences و About. روی Build هفت بار OK بزنید، برگردید به Developer options و USB debugging را روشن کنید. اگر گزینه‌ای برای دیباگ شبکه یا ADB هم هست، آن را هم روشن کنید. تلویزیون را روشن نگه دارید. |
-| **2. روی کامپیوتر** | مخزن را با <code dir="ltr">git clone https://github.com/Gathin23/cleanyourtv</code> کلون کنید، پوشه را در دستیار باز کنید، محتوای [PROMPT.md](PROMPT.md) را در آن بچسبانید و مدل تلویزیون را بگویید. |
+| **2. روی کامپیوتر** | مخزن را با <code dir="ltr">git clone https://github.com/abhijeetprusty/CleanYourTV</code> کلون کنید، پوشه را در دستیار باز کنید، محتوای [PROMPT.md](PROMPT.md) را در آن بچسبانید و مدل تلویزیون را بگویید. |
 | **3. حین کار** | درخواست دیباگ را روی تلویزیون تأیید کنید و انتخاب کنید کدام برنامه‌ها بمانند، کدام‌ها در ردیف اصلی باشند و به چه ترتیبی، و آیا دستیار صوتی، Chromecast و آپدیت فریمور بمانند یا نه. |
 
 کلون کردن مخزن مهم است، چون دستیار به جای نوشتن اسکریپت‌های خودش از همین اسکریپت‌های آزموده استفاده می‌کند: <code dir="ltr">tools/disable.sh</code> و <code dir="ltr">launcher/build-and-install.sh</code>. این‌ها پشتیبان می‌گیرند، مطمئن می‌شوند صفحه اصلی از دست نرود و راه برگشت را ثبت می‌کنند. دستیار پشتیبان می‌گیرد، غیرفعال می‌کند، لانچر را می‌سازد و نصب می‌کند و هر مرحله را با اسکرین‌شات از خود تلویزیون چک می‌کند.
@@ -329,7 +329,7 @@ ADB شبکه‌ای روی پورت 5555 رمزنگاری نمی‌شود و د�
 <details>
 <summary>از AirPlay پشتیبانی می‌کند؟</summary>
 
-پروژه سرور AirPlay ندارد. Chromecast داخلی برای گوشی‌های اندرویدی سر جایش می‌ماند. برای iPhone می‌توانید از [android-airplay-server](https://github.com/jqssun/android-airplay-server) استفاده کنید. [یک اسکریپت نصب پیشنهادی](https://github.com/Gathin23/cleanyourtv/pull/84)
+پروژه سرور AirPlay ندارد. Chromecast داخلی برای گوشی‌های اندرویدی سر جایش می‌ماند. برای iPhone می‌توانید از [android-airplay-server](https://github.com/jqssun/android-airplay-server) استفاده کنید. [یک اسکریپت نصب پیشنهادی](https://github.com/abhijeetprusty/CleanYourTV/pull/84)
 
 </details>
 
@@ -350,12 +350,12 @@ ADB شبکه‌ای روی پورت 5555 رمزنگاری نمی‌شود و د�
 
 [راهنمای مشارکت و تست‌ها](CONTRIBUTING.md) · [دستورالعمل دستیارهای کدنویسی](AGENTS.md)
 
-<a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://contrib.rocks/image?repo=Gathin23/cleanyourtv&columns=16&max=400" alt="مشارکت‌کنندگان پروژه"></a>
+<a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://contrib.rocks/image?repo=abhijeetprusty/CleanYourTV&columns=16&max=400" alt="مشارکت‌کنندگان پروژه"></a>
 
 <details>
 <summary>تاریخچه ستاره‌ها در GitHub</summary>
 
-<a href="https://star-history.com/#Gathin23/cleanyourtv&Date"><img src="https://api.star-history.com/svg?repos=Gathin23/cleanyourtv&type=Date" alt="نمودار تاریخچه ستاره‌ها" width="640"></a>
+<a href="https://star-history.com/#abhijeetprusty/CleanYourTV&Date"><img src="https://api.star-history.com/svg?repos=abhijeetprusty/CleanYourTV&type=Date" alt="نمودار تاریخچه ستاره‌ها" width="640"></a>
 
 </details>
 
@@ -363,9 +363,9 @@ ADB شبکه‌ای روی پورت 5555 رمزنگاری نمی‌شود و د�
 
 | موضوع | کجا |
 |---:|---:|
-| سوال درباره تلویزیون | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
+| سوال درباره تلویزیون | [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) |
 | رسانه و همکاری | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| مشکلات امنیتی | به‌صورت خصوصی از [زبانه Security](https://github.com/Gathin23/cleanyourtv/security) و طبق [SECURITY.md](SECURITY.md) گزارش کنید. |
+| مشکلات امنیتی | به‌صورت خصوصی از [زبانه Security](https://github.com/abhijeetprusty/CleanYourTV/security) و طبق [SECURITY.md](SECURITY.md) گزارش کنید. |
 
 ## شرایط استفاده
 

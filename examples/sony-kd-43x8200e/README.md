@@ -12,7 +12,7 @@
 batches with a screenshot between them, then `launcher/build-and-install.ps1` installed CleanYourTV
 3.6 and disabled the stock launcher last. After both reboots the disabled set was unchanged (26
 packages off on the TV: these 23, the two the factory had already disabled, and
-`com.google.android.tvlauncher`), Home came back on `com.gathin.tvhome`, Wi-Fi re-joined on its own,
+`com.google.android.tvlauncher`), Home came back on `com.abhijeet.tvhome`, Wi-Fi re-joined on its own,
 and the Inputs menu, Action Menu and Settings still worked. Nothing was re-enabled.
 
 The package set is the 2017 `BRAVIA_ATV2` one from [`sony-bravia-4k-gb`](../sony-bravia-4k-gb/),
@@ -55,7 +55,7 @@ same one the European, US and Brazilian 2017 sets report; only the region extras
 
 ## Launcher on this unit
 
-CleanYourTV 3.6 (`com.gathin.tvhome`) built from `launcher/`, installed with
+CleanYourTV 3.6 (`com.abhijeet.tvhome`) built from `launcher/`, installed with
 `launcher\build-and-install.ps1`, and verified as Home across two reboots. The folder's `config.json`
 carries this unit's layout and can be pushed without a rebuild:
 

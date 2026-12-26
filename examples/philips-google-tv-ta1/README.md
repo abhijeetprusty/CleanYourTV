@@ -98,7 +98,7 @@ wired Ethernet, lived with for six days. The details are at the end of `debloat.
   nothing, so `consume_volume_keys` cannot repeat it either. The owner chose no flicker over the ramp.
 - **Screensaver**: with `dreamx` disabled and still the selected screensaver, the TV went to sleep after the
   10-minute screensaver timeout instead. Selecting the launcher's clock screensaver fixed it:
-  `settings put secure screensaver_components com.gathin.tvhome/.ClockDream`.
+  `settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream`.
 - **Mimi kept**: with `io.mimi.sdk.service` and `io.mimi.tvapp` disabled, HBO Max dropped 33 to 46 % of its
   frames in some playback sessions (`dumpsys media.metrics`; MediaTek's tunneled A/V sync failed at the start,
   `DVB_DECCMD_AVSYNC`), with the CPU far from busy. After both were enabled again it played smoothly for the two days since.
@@ -146,7 +146,7 @@ end of `debloat.txt` lists what differed.
   `com.omni.ssutv.eu` (`/product/app/SSUTV`, purpose not checked; hidden only, still enabled).
   `org.droidtv.channels` shows as a "Guide TV" tile. The Inputs menu listed HDMI 1 to 4, Component, Composite and
   Live TV, and Live TV opened from the dock.
-- **Screensaver**: dreamx went off after `settings put secure screensaver_components com.gathin.tvhome/.ClockDream`,
+- **Screensaver**: dreamx went off after `settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream`,
   as on the third set.
 - **Second profile**: a second Google TV profile (Android user 10) exists on this set and was left as it was.
 - **Closing ADB**: Wireless debugging was on as well as USB debugging. It turned itself off at the first reboot,
@@ -187,7 +187,7 @@ stayed disabled each time. Not yet lived with for days. The end of `debloat.txt`
   by `tools/disable.sh`'s input-driver check, as on the other sets. The Aurora ambient screen was hidden with
   `hidden_apps` rather than disabled (the 50PUS8517 notes say xtv retries it forever when it is off). Philips
   Moments (phone photos by QR code or PIN) was disabled, and nothing retried it in 30 s of log.
-- **Screensaver**: set to `com.gathin.tvhome/.ClockDream` before dreamx went off, as on the third set.
+- **Screensaver**: set to `com.abhijeet.tvhome/.ClockDream` before dreamx went off, as on the third set.
 - **Closing ADB**: no Wireless debugging on this set. Port 5555 kept answering until the USB debugging toggle
   really stayed off; after that and a restart from Settings, `tools/adb-closed.py` reported it refused.
 

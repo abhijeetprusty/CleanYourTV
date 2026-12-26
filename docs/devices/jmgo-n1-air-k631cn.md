@@ -152,7 +152,7 @@ which is why those two are the ones measured here:
   706 and only then into 3, so nothing watching for HOME at the input layer ever sees it. That is enough to
   explain why an injected `input keyevent 3` and a real press behave differently on this unit.
 - 设置 (settings) is an overlay, not an activity: `input_focus` moves to `com.jmgo.setting.x` and back while
-  `com.gathin.tvhome.MainActivity` is never paused, so the guard has nothing to correct. The next 桌面
+  `com.abhijeet.tvhome.MainActivity` is never paused, so the guard has nothing to correct. The next 桌面
   (home) press dismisses it - `input_cancel` on the panel window at the moment the key is consumed, then its
   input channel is disposed.
 - None of them interrupts anything else: the launcher process kept its pid across every press, the
@@ -181,7 +181,7 @@ During shutdown `com.jmgo.hippo` runs `StrKillProcessUtils.clearBackagroundAppli
 the foreground app:
 
 ```text
-23:11:55.158  Force stopping com.gathin.tvhome : from pid 1532
+23:11:55.158  Force stopping com.abhijeet.tvhome : from pid 1532
 23:11:55.456  am_proc_start {GuardRevival}          <- the process is started again immediately
 23:11:57.446  STR start off
 ```

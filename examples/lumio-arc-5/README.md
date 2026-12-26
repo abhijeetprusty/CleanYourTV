@@ -39,7 +39,7 @@ TV_HOST=<tv ip> tools/restore.sh examples/lumio-arc-5/debloat.txt
 
 ## Installing the Launcher
 
-Build and install `com.gathin.tvhome` with `launcher/build-and-install.sh`:
+Build and install `com.abhijeet.tvhome` with `launcher/build-and-install.sh`:
 
 ```bash
 TV_HOST=<tv ip> launcher/build-and-install.sh
@@ -92,4 +92,4 @@ projector's picture-off mode (picture off, sound on) and nothing answers it on t
 package or intent that does it. Worth a line here if someone does.
 
 His report, with the `dumpsys` readings this section quotes, is
-[#4775](https://github.com/Gathin23/cleanyourtv/issues/4775).
+[#4775](https://github.com/abhijeetprusty/CleanYourTV/issues/4775).

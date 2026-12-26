@@ -39,7 +39,7 @@ commented out so each owner can choose whether to keep it.
 ## Home and HDMI
 
 Stock Home is `com.google.android.tvlauncher`. The replacement tested was the
-repository's `com.gathin.tvhome`, built from source.
+repository's `com.abhijeet.tvhome`, built from source.
 
 During handover, `set-home-activity` returned `Success` while stock Home still
 resolved. The replacement was started explicitly and checked as the focused

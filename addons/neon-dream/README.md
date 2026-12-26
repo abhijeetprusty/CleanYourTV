@@ -12,7 +12,7 @@ On cleanyourtv's Home it is also a module card, **Neon Dream**: press OK to open
 - **Choose screensaver…**: opens the TV's own screensaver menu, where you pick Neon Dream.
 
 Changes apply the next time the screensaver starts. This began as a launcher feature
-([#2262](https://github.com/Gathin23/cleanyourtv/pull/2262)) and moved here so the launcher stays untouched.
+([#2262](https://github.com/abhijeetprusty/CleanYourTV/pull/2262)) and moved here so the launcher stays untouched.
 
 - Package: `io.github.smartgenius2.neondream`
 - Author: [@SmartGenius2](https://github.com/SmartGenius2)

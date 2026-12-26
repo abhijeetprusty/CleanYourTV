@@ -32,7 +32,7 @@
 # A third-party launcher with an accessibility service that catches Home (Projectivy Launcher was installed
 #   here) keeps Home after set-home-activity: switch its service off or disable it before installing.
 # screensaver_components pointed at an app that was no longer installed; point it at the launcher's clock:
-#   settings put secure screensaver_components com.gathin.tvhome/.ClockDream
+#   settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream
 #
 # Status: applied 2026-11-14 with the reference launcher (default theme, 7 columns); Home, Back, D-pad,
 # Input, Settings, volume repeat and the remote's app buttons checked on the real remote, and YouTube TV

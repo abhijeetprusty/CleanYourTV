@@ -61,8 +61,8 @@ class OptInTest(unittest.TestCase):
             self.assertRegex(body, r"app[\\/]build\.gradle")
             self.assertRegex(body, r"launcherApplicationId")
         # The only place the literal may appear is the fallback for a file that cannot be read.
-        self.assertLessEqual(SH_CODE.count("com.gathin.tvhome"), 1, "no copies of the default in the shell")
-        self.assertLessEqual(PS1_CODE.count("com.gathin.tvhome"), 1, "no copies of the default in PowerShell")
+        self.assertLessEqual(SH_CODE.count("com.abhijeet.tvhome"), 1, "no copies of the default in the shell")
+        self.assertLessEqual(PS1_CODE.count("com.abhijeet.tvhome"), 1, "no copies of the default in PowerShell")
 
     def test_no_detection_of_any_kind(self):
         """The maintainer's point: a guess would rebuild working sets. Nothing may infer the identity."""
@@ -76,7 +76,7 @@ class OptInTest(unittest.TestCase):
     def test_every_step_that_addresses_the_tv_uses_the_variable(self):
         """Build, start, force-stop, the grants and the Home check must agree on one identity.
 
-        A leftover com.gathin.tvhome in any of them addressed a package the TV does not have, which is the
+        A leftover com.abhijeet.tvhome in any of them addressed a package the TV does not have, which is the
         failure this switch exists to avoid.
         """
         for name, body in (("shell", SH_CODE), ("powershell", PS1_CODE)):
@@ -84,11 +84,11 @@ class OptInTest(unittest.TestCase):
                 # Drop the fallback that names the default on purpose.
                 stripped = re.sub(r"[^\n]*LAUNCHER_APPLICATION_ID[^\n]*\n[^\n]*-not[^\n]*\n(?:[^\n]*\n)*?[^\n]*com\.gathin\.tvhome[^\n]*\n",
                                   "", body)
-                stripped = stripped.replace("$gradleDefault = 'com.gathin.tvhome'", "")
-                stripped = stripped.replace('DEFAULT_APPLICATION_ID=com.gathin.tvhome', "")
+                stripped = stripped.replace("$gradleDefault = 'com.abhijeet.tvhome'", "")
+                stripped = stripped.replace('DEFAULT_APPLICATION_ID=com.abhijeet.tvhome', "")
                 stripped = stripped.replace("$gradleNamespace = $gradleDefault", "")
                 stripped = stripped.replace("APP_CLASS_PKG=$DEFAULT_APPLICATION_ID", "")
-                self.assertNotIn("com.gathin.tvhome", stripped)
+                self.assertNotIn("com.abhijeet.tvhome", stripped)
 
     def test_the_activity_class_is_not_taken_from_the_application_id(self):
         """$APP_ID/.MainActivity expands to com.ts.launcher.MainActivity, a class that does not exist.
@@ -123,7 +123,7 @@ class OptInTest(unittest.TestCase):
     def test_the_chooser_check_matches_the_resolved_id(self):
         """The chooser-tie path keeps the handover only when *our* launcher is a HOME claimant.
 
-        It used to test the literal com.gathin.tvhome, so under an allowlisted id it never matched and a
+        It used to test the literal com.abhijeet.tvhome, so under an allowlisted id it never matched and a
         good handover was rolled back as if it had failed.
         """
         self.assertIn('grep -qx "$APP_ID"', SH_CODE)

@@ -22,7 +22,7 @@ and `sdkmanager "platforms;android-34" "build-tools;34.0.0"`. On Linux the insta
 `~/Android/Sdk` and the `java` on your PATH.
 
 The build reads three project properties. The first is `launcherApplicationId`
-([`launcher/app/build.gradle`](../launcher/app/build.gradle)), and answers `com.gathin.tvhome` when it is
+([`launcher/app/build.gradle`](../launcher/app/build.gradle)), and answers `com.abhijeet.tvhome` when it is
 not passed. It exists because some firmware only accepts a package name it allowlists as Home, so those
 sets are built under another id - `com.ts.launcher` on China-market Xiaomi, `com.coocaa.tvhome` on a
 Coocaa. `launcher/build-and-install.sh` builds and installs the default id, and takes another one itself:
@@ -31,7 +31,7 @@ Coocaa. `launcher/build-and-install.sh` builds and installs the default id, and 
 the Home handover, the accessibility grants - instead of the default. It is opt-in with no detection: the
 allowlist is a property of the installed launcher, so nothing tells a China set from a global one
 beforehand. The classes do not follow the id, so the component reads
-`com.ts.launcher/com.gathin.tvhome.MainActivity`, and the scripts spell the class out when the two names
+`com.ts.launcher/com.abhijeet.tvhome.MainActivity`, and the scripts spell the class out when the two names
 differ. Building outside the script still works: `./gradlew assembleRelease -PlauncherApplicationId=<id>`
 leaves the APK in `launcher/app/build/outputs/apk/release/app-release.apk`. The
 [device notes](devices/) and [Troubleshooting](TROUBLESHOOTING.md) name the id each such set wants.
@@ -120,7 +120,7 @@ home picker.
 English, German, Danish, Spanish, Latin American Spanish, Catalan, French, Russian, Serbian (Latin), Slovenian, Polish, Czech, Italian, Portuguese,
 Turkish, Arabic, Hebrew, Simplified Chinese, Traditional Chinese (Taiwan), Thai, Finnish, Vietnamese,
 Bangla, Indonesian, Norwegian Bokmål, Swedish, Dutch, Uzbek (Latin), Ukrainian, Japanese, Korean, Asturian, Hungarian, Greek and Slovak. The launcher follows the TV's language. Android 13+ can set it for the launcher
-alone: `tools/tv.py 'cmd locale set-app-locales com.gathin.tvhome --locales ca'`.
+alone: `tools/tv.py 'cmd locale set-app-locales com.abhijeet.tvhome --locales ca'`.
 
 Hebrew mirrors the layout:
 
@@ -149,7 +149,7 @@ contract: [`docs/specs/card.md`](specs/card.md). Ready-made ones are in [`addons
 Pick "Clock" in the TV's screensaver settings, or over ADB:
 
 ```bash
-tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.ClockDream; settings put secure screensaver_enabled 1'
+tools/tv.py 'settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream; settings put secure screensaver_enabled 1'
 ```
 
 ## Remote keys

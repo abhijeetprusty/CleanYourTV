@@ -6,7 +6,7 @@ reach people's living rooms. Please report anything you find privately, not in a
 ## How to report
 
 Use GitHub's private vulnerability reporting: open the
-[Security tab](https://github.com/Gathin23/cleanyourtv/security) and choose **Report a vulnerability**.
+[Security tab](https://github.com/abhijeetprusty/CleanYourTV/security) and choose **Report a vulnerability**.
 Only the maintainer sees the report. If that doesn't work for you, email
 [hello@itsgathin.com](mailto:hello@itsgathin.com) with "Security" in the subject.
 
@@ -15,7 +15,7 @@ the steps to reproduce it, and what an attacker could do with it.
 
 ## What counts
 
-- The launcher (`com.gathin.tvhome`) doing something it shouldn't: reaching the network, exposing
+- The launcher (`com.abhijeet.tvhome`) doing something it shouldn't: reaching the network, exposing
   data to other apps, or being made to open something it shouldn't.
 - The tools (`tools/tv.py`, `disable.sh`, `restore.sh`, `theme.sh`, `recovery.py`) running commands
   on a device or computer they weren't pointed at, or mishandling paths and input.

@@ -2,7 +2,7 @@
 
 One owner-reported read on 2026-10-25 (#1829), taken with the phone app (0.3.4) before any change
 was made, and the list the same owner sent for that set landed on 2026-11-07
-([#3382](https://github.com/Gathin23/cleanyourtv/pull/3382)): this page is the read, and what to
+([#3382](https://github.com/abhijeetprusty/CleanYourTV/pull/3382)): this page is the read, and what to
 apply is [`examples/toshiba-shandao-atv11/`](../../examples/toshiba-shandao-atv11/debloat.txt) -
 same unit, same firmware. Android identifies it as brand `Toshiba`, manufacturer `My`, device
 `shandao`, Android 11 / SDK 30, firmware

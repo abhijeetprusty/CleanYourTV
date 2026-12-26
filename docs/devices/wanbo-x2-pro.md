@@ -1,6 +1,6 @@
 # Wanbo X2 Pro (`WPA22`): a `wtprovision` deadlock, and two panel revisions behind one model name
 
-From @666xgod's report and follow-up in [#2809](https://github.com/Gathin23/cleanyourtv/issues/2809). This is a
+From @666xgod's report and follow-up in [#2809](https://github.com/abhijeetprusty/CleanYourTV/issues/2809). This is a
 device report: no package was disabled for it, no image is linked or hosted here, and nothing on this page was
 measured by the repo. It is recorded because a factory image applied from a USB stick was the only thing that
 brought a stuck unit back, and because which panel a unit carries decides whether an image is the right one for

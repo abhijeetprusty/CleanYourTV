@@ -3,8 +3,8 @@
 Notes for the China-market Skyworth 70A9. It ships Coocaa OS, so the stock home is
 `com.tianci.movieplatform`, and Home and the boot flow follow `persist.service.homepage.pkg` / `.cls`
 rather than Android's HOME resolution. Two units on different firmware fail the launcher's Home redirect
-for different reasons, and both failures are silent. Source: [#1351](https://github.com/Gathin23/cleanyourtv/issues/1351),
-which follows [#1339](https://github.com/Gathin23/cleanyourtv/issues/1339); the second firmware's full
+for different reasons, and both failures are silent. Source: [#1351](https://github.com/abhijeetprusty/CleanYourTV/issues/1351),
+which follows [#1339](https://github.com/abhijeetprusty/CleanYourTV/issues/1339); the second firmware's full
 write-up is @v2j4b68z5's
 [skyworth-70a9-cleanup](https://github.com/v2j4b68z5/skyworth-70a9-cleanup).
 
@@ -88,7 +88,7 @@ launcher, and two cold boots reached it with nothing pressed, with the stock lau
 `ro.secure=1`). The `CoocaaSources` half was written from the provider queries below and compiles, but
 the owner did not replace the working install just to re-check a list whose contents they had already
 read off the provider. The patch itself is in
-[#1351](https://github.com/Gathin23/cleanyourtv/issues/1351).
+[#1351](https://github.com/abhijeetprusty/CleanYourTV/issues/1351).
 
 Two things that cost that owner time:
 
@@ -118,7 +118,7 @@ Every step answered success and nothing bound:
 
 ```
 $ settings get secure enabled_accessibility_services
-com.coocaa.tvhome/com.gathin.tvhome.HomeKeyService
+com.coocaa.tvhome/com.abhijeet.tvhome.HomeKeyService
 $ settings get secure accessibility_enabled
 1
 $ dumpsys accessibility
@@ -138,7 +138,7 @@ The same firmware refuses the other routes as well:
 
 - **`persist.service.model.*` is cleared at boot here.** Both properties were written, the TV rebooted,
   and `getprop persist.service.model.pkg` answered nothing while `persist.service.homepage.pkg` had been
-  rewritten to the stock home. The 7S77_G650P in [#1938](https://github.com/Gathin23/cleanyourtv/issues/1938)
+  rewritten to the stock home. The 7S77_G650P in [#1938](https://github.com/abhijeetprusty/CleanYourTV/issues/1938)
   keeps that property; this build does not.
 - **The boot home is hardcoded on a read-only partition.**
   `/system/pcfg/7S86_A9/config/general_config.xml` carries `DEFAULT_HOMEPAGE` for the stock home, beside
@@ -176,7 +176,7 @@ What does work on this unit:
 
 - **The boot video**: `setprop persist.sys.bootvideo.time 1`.
 - **Home from outside the TV**: a machine on the LAN polls `dumpsys window | grep mCurrentFocus` and,
-  while the stock home is in front, sends `am start -n com.coocaa.tvhome/com.gathin.tvhome.MainActivity`.
+  while the stock home is in front, sends `am start -n com.coocaa.tvhome/com.abhijeet.tvhome.MainActivity`.
   The owner measured the launcher up about 25 s after power-on, and an app in use is never pulled out of,
   because the watcher only fires while the stock home is in front. It needs a machine on the network and
   is not part of this repository; the write-up above has the detail.

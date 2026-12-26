@@ -32,7 +32,7 @@ The handover that worked, after the new launcher had been opened and with the ow
 
 ```bash
 tools/venv/bin/python -I tools/tv.py 'pm disable-user --user 0 com.google.android.tvlauncher'
-tools/venv/bin/python -I tools/tv.py 'cmd package set-home-activity --user 0 com.gathin.tvhome/.MainActivity'
+tools/venv/bin/python -I tools/tv.py 'cmd package set-home-activity --user 0 com.abhijeet.tvhome/.MainActivity'
 ```
 
 `com.google.android.tvlauncher` is one of the stock launchers the installer already knows by name

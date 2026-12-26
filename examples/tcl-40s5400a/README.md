@@ -54,7 +54,7 @@ Play services (Chromecast), `com.google.android.tv.remote.service`, and `setupwr
 ## Launcher
 
 Built in Docker (`tools/docker-build.sh`), installed with `launcher/build-and-install.sh`,
-which disabled `com.google.android.tvlauncher` after Home moved. `com.gathin.tvhome/.MainActivity`
+which disabled `com.google.android.tvlauncher` after Home moved. `com.abhijeet.tvhome/.MainActivity`
 was confirmed as both `ResumedActivity` and `mFocusedApp`. Plain `tv.py --push` timed out on
 the APK and on a 4.4 MB test APK, so `tools/b64push.py` (base64 chunks + md5) was used.
 

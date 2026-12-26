@@ -1,10 +1,10 @@
 # eSTREAM4K SEI500L (SEI Robotics, Android TV 10): `pm disable-user` is refused, so the set is suspended
 
-Three units of the same box (two on Wi-Fi, one on Ethernet), one day, [reported in #4861](https://github.com/Gathin23/cleanyourtv/issues/4861).
+Three units of the same box (two on Wi-Fi, one on Ethernet), one day, [reported in #4861](https://github.com/abhijeetprusty/CleanYourTV/issues/4861).
 That is why this is a note and not an `examples/` folder: CONTRIBUTING asks for a few days of living with a
 list, and `tools/disable.sh` cannot apply one here anyway - every line of a list is refused, so the packages
 below were suspended by hand, one shell call each. The same device was reported once before with ADB never
-reached ([#2312](https://github.com/Gathin23/cleanyourtv/issues/2312), same `SEI500L`, same `6945` build).
+reached ([#2312](https://github.com/abhijeetprusty/CleanYourTV/issues/2312), same `SEI500L`, same `6945` build).
 
 ## Identify the device
 
@@ -68,7 +68,7 @@ The launcher was built from `launcher/` with `STOCK_LAUNCHER=none INPUT_KEY_SERV
 operator app as Home, and the remote's Apps button (scancode 580, which the layout reports as
 `KEYCODE_ALL_APPS`, 284) opens the launcher through `InputKeyService`.
 
-`am force-stop com.gathin.tvhome` unbinds `InputKeyService` with it; writing `enabled_accessibility_services`
+`am force-stop com.abhijeet.tvhome` unbinds `InputKeyService` with it; writing `enabled_accessibility_services`
 again brings the service back. `com.nes.coreservice` did **not** remove the launcher across two reboots on
 this box, unlike what the TiVo Stream 4K does.
 

@@ -7,7 +7,7 @@ has a different set of Xiaomi packages, so it has its own folder.
 
 **Status:** applied 2026-11-05 in three batches (telemetry; PatchWall and content rows; preloads), with a
 screenshot of Home after each, then `launcher/build-and-install.sh` with the dock set to Netflix, Prime Video,
-YouTube and Disney+. Two reboots: Home came up as `com.gathin.tvhome` straight after the boot screen, with no
+YouTube and Disney+. Two reboots: Home came up as `com.abhijeet.tvhome` straight after the boot screen, with no
 Live TV in between. On the real remote: Home, the Netflix button, Input and an HDMI port, Settings and the
 Google Assistant voice search all worked with the stock launcher disabled, with no key helper switched on.
 Updated 2026-11-12: a week of daily use with no problems reported by the owner. ADB was closed after the
@@ -41,7 +41,7 @@ GlobalKey: ActivityNotFound
 The receiver starts a `VIEW_INPUTS` intent with no component in it, and nothing answered it once
 `tvlauncher` was disabled. `handle_view_inputs` set to `true` in `config.xml` (or in a theme's
 `config.json`) fixes it, with no key helper: `cmd package query-activities -a
-com.android.tv.action.VIEW_INPUTS` then lists `com.gathin.tvhome/.InputsRequestActivity`. Checked on the real
+com.android.tv.action.VIEW_INPUTS` then lists `com.abhijeet.tvhome/.InputsRequestActivity`. Checked on the real
 remote: the Input button opened the launcher's Inputs menu on Home and inside an app, picking an HDMI port
 switched to it, and holding Volume Up still ramped.
 
@@ -56,7 +56,7 @@ installed a new PatchWall (09:12) and a new Mi TV+ (09:20), and each update put 
 Both stayed disabled after a check with `--fix` and a reboot. Run the check now and then:
 
 ```
-TV_HOST=<tv ip> tools/venv/bin/python -I tools/check.py --fix examples/xiaomi-mitv-mssp2-android11/debloat.txt com.gathin.tvhome
+TV_HOST=<tv ip> tools/venv/bin/python -I tools/check.py --fix examples/xiaomi-mitv-mssp2-android11/debloat.txt com.abhijeet.tvhome
 ```
 
 ## Undo

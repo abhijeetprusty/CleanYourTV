@@ -38,7 +38,7 @@
 #
 # Third A4 unit (status checked 2026-11-11; same Android TV 11 firmware
 # RTT2.221108.001 / 00.00.00.18): 32-bit armeabi-v7a, 1920x1080.
-# CleanYourTV 3.4 resolves as HOME (com.gathin.tvhome/.MainActivity).
+# CleanYourTV 3.4 resolves as HOME (com.abhijeet.tvhome/.MainActivity).
 # This unit's original inventory ALREADY had both com.google.android.tvlauncher
 # and com.hisense.tv.customerlauncher disabled. The latter remains in the
 # keep list below: its state here is not advice to disable it on other sets.

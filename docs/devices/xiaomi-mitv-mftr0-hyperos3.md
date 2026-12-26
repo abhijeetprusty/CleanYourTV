@@ -66,10 +66,10 @@ two recovery lines above at hand.
 - **关机 in the power menu is standby, not a power-off.** On `OS3.0.106.0.UFTMATV` the vendor middleware logs
   `Set enter_standby:1`, `uptime` does not reset and ADB still answers afterwards, so a symptom that clears only
   on a real cold boot needs a reboot or the plug, not 关机. Noted while chasing the standby-LED report in
-  [#2948](https://github.com/Gathin23/cleanyourtv/issues/2948).
+  [#2948](https://github.com/abhijeetprusty/CleanYourTV/issues/2948).
 - **The standby LED can latch into a fast blink, and the package that owns the LED state machine is named.**
   Two owners reported it again, three times, on 2026-11-21 and 2026-11-22, on `OS3.0.101.0.UFTMATV`
-  ([#4302](https://github.com/Gathin23/cleanyourtv/issues/4302)) and on `OS3.0.106.0.UFTMATV` (a comment on
+  ([#4302](https://github.com/abhijeetprusty/CleanYourTV/issues/4302)) and on `OS3.0.106.0.UFTMATV` (a comment on
   #2948 from a second set, and that set's owner again on 2026-11-22 with the APK reading below), so both
   builds carry it. Their kernel log names the transition:
   `Leds_Breath_Suspend_Noirq`, then `Leds_Breath_Resume_Noirq` about 20 ms later,

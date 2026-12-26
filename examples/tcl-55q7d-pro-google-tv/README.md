@@ -57,7 +57,7 @@ button back, from any app:
 
 ## What was changed on this set
 
-- Launcher `com.gathin.tvhome` (Clean Your TV) as Home, stock `com.google.android.apps.tv.launcherx` disabled.
+- Launcher `com.abhijeet.tvhome` (Clean Your TV) as Home, stock `com.google.android.apps.tv.launcherx` disabled.
 - Theme `config.json`: black background, four apps per row, four dock tiles, Live TV = `com.tcl.tv`.
 - The 33 packages in `debloat.txt`, with `com.tcl.ttvs` kept as the firmware updater, plus the Assistant,
   Cast, TTS, AirPlay/Miracast, the Play Store and the streaming apps.

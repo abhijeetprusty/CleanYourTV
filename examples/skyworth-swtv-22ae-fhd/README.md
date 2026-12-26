@@ -72,12 +72,12 @@ STOCK_LAUNCHER=com.google.android.apps.tv.launcherx TV_HOST=<tv ip> launcher/bui
 
 ## Verified
 - Debloat applied cleanly
-- CleanYourTV launcher (`com.gathin.tvhome`) installed and set as default HOME
+- CleanYourTV launcher (`com.abhijeet.tvhome`) installed and set as default HOME
 - Stock `com.google.android.apps.tv.launcherx` disabled
 
 ## Additional SWTV-22SA-FHD units (28 October 2026)
 
-Owner report: [#2726](https://github.com/Gathin23/cleanyourtv/issues/2726).
+Owner report: [#2726](https://github.com/abhijeetprusty/CleanYourTV/issues/2726).
 
 The similar **SWTV-22SA-FHD** model also reports `umeda` and product `SW7_B`.
 Two separate units were inspected during setup; this was not an Android 11-to-14

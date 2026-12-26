@@ -24,7 +24,7 @@ TV_HOST=<tv ip> tools/restore.sh examples/kunft-k8415h40f/debloat.txt com.google
 ## Launcher
 
 `launcher/build-and-install.sh` with `HOME_KEY_SERVICE=1` installed the reference launcher, set it as Home
-and disabled `tvlauncher`. `cmd package query-activities` then listed only `com.gathin.tvhome` and the
+and disabled `tvlauncher`. `cmd package query-activities` then listed only `com.abhijeet.tvhome` and the
 framework's `FallbackHome`, and `mFocusedApp` named the new launcher. Inputs lists HDMI 1, HDMI 2,
 HDMI 3, AV and Live TV. HDMI 1 and Live TV both open `com.mediatek.wwtv.tvcenter`. No HDMI device was
 connected, so a picture from an HDMI source was not checked.
@@ -63,4 +63,4 @@ Sound. The full Settings menu is the launcher's Settings pill. Remapping the gea
 ## Memory
 
 Measured about 12 minutes after a restart, just after pushing a theme with `advanced_effects` on:
-`com.gathin.tvhome` at 55 MB PSS, and `MemAvailable` at 316 MB.
+`com.abhijeet.tvhome` at 55 MB PSS, and `MemAvailable` at 316 MB.

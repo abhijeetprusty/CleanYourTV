@@ -26,7 +26,7 @@
 #
 # Notes from this unit:
 # - Network ADB on port 5555 opened with USB debugging alone; no pairing needed.
-# - Launcher: HOME takeover works once setupwraith is disabled; power-on lands on com.gathin.tvhome.
+# - Launcher: HOME takeover works once setupwraith is disabled; power-on lands on com.abhijeet.tvhome.
 # - Remote: Home, Back, volume, D-pad, Input and the Prime Video button keep working without launcherx.
 #   The Settings (gear) button goes dead with launcherx; Settings stays reachable from the launcher's
 #   Settings pill. HOME_KEY_SERVICE was left off to keep held-key repeat (see examples/benq-gv32).

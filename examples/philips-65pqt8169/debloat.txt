@@ -43,7 +43,7 @@
 # built-in, which the owner uses. No firmware-updater package was found, so updates are untouched.
 #
 # Screensaver: with com.google.android.apps.tv.dreamx (ambient mode) disabled, the owner set the launcher's clock:
-# settings put secure screensaver_components com.gathin.tvhome/.ClockDream. After the undo, put ambient mode back
+# settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream. After the undo, put ambient mode back
 # with com.google.android.apps.tv.dreamx/.service.Backdrop in the same setting.
 #
 # ro.adb.secure=1. Port 5555 was open with USB debugging on and came back after a reboot (service.adb.tcp.port=5555).

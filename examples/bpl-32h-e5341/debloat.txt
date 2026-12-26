@@ -5,7 +5,7 @@
 #
 # Status: applied 2026-11-28 on one set, in three batches, each followed by a reboot. After every reboot
 # the packages below stayed disabled, Home came back on its own (launcherx before the new launcher,
-# com.gathin.tvhome after), Wi-Fi reconnected by itself, and logcat's crash buffer was empty.
+# com.abhijeet.tvhome after), Wi-Fi reconnected by itself, and logcat's crash buffer was empty.
 #
 # Apply:   TV_HOST=<tv ip> tools/disable.sh examples/bpl-32h-e5341/debloat.txt
 # Then:    TV_HOST=<tv ip> launcher/build-and-install.sh   (makes the new launcher Home, then disables launcherx)

@@ -23,7 +23,7 @@ from test_adb_key_fallback import bullets, connecting  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 TVPY = ROOT / "tools" / "tv.py"
-ISSUES = "https://github.com/Gathin23/cleanyourtv/issues/"
+ISSUES = "https://github.com/abhijeetprusty/CleanYourTV/issues/"
 
 
 def second_client_bullet():

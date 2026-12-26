@@ -72,7 +72,7 @@ power-off on this build, like the first 8313 unit and unlike the `8835` one.
 Home went to `launcher/` itself, not Projectivy: the install script disabled the stock launcher only
 after `dumpsys activity activities` showed it as the focused app, and it was still Home after the reboot
 and the hard power-off. The Inputs pill lists HDMI 1-3, AV and Live TV. The screensaver was pointed at
-`com.gathin.tvhome/.ClockDream` before `com.mitv.dream` went off, the order the #81 note in the list
+`com.abhijeet.tvhome/.ClockDream` before `com.mitv.dream` went off, the order the #81 note in the list
 header describes, and the dream stayed off. The dock holds the owner's five apps at five columns, set in the launcher's own
 config.xml for this TV, so no dock becomes a default for every MOOQ0 owner.
 

@@ -6,7 +6,7 @@
 # Comment out anything you use. The scripts disable and re-enable packages.
 #
 # Status: 2026-12-17. Used for three days after a reboot on 2026-12-14.
-# All four packages stayed disabled. The installed Home (com.gathin.tvhome)
+# All four packages stayed disabled. The installed Home (com.abhijeet.tvhome)
 # started automatically and wired Ethernet came back on its own. Wi-Fi was
 # not tested. No packages needed re-enabling.
 # Stock Home is com.google.android.tvlauncher. It was already off on this set.

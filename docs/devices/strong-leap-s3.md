@@ -292,7 +292,7 @@ on another unit:
    found the saved record. Disable **only setupwraith** with `tools/disable.sh`, while stock Home stays
    enabled. Check the screen, Home and ADB before continuing.
 4. With the replacement holding the HOME role, disable **only launcherx** with `tools/disable.sh`.
-   Check that the resolver and focused activity both name `com.gathin.tvhome/.MainActivity`, then test
+   Check that the resolver and focused activity both name `com.abhijeet.tvhome/.MainActivity`, then test
    the real remote. Only after those checks did the owner approve a restart and confirm Home and the
    buttons again.
 

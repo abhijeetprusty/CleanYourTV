@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/docs/banner.png" alt="CleanYourTV. Je tv, zonder advertenties. Verwijder overbodige software van elke Android TV of Google TV via wifi en vervang het startscherm vol advertenties door een overzichtelijke launcher die eruitziet als Apple TV. Geen root, geen kabel, niets wordt verwijderd en herstellen kan met één opdracht." width="800"></a>
+  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/abhijeetprusty/CleanYourTV/main/docs/banner.png" alt="CleanYourTV. Je tv, zonder advertenties. Verwijder overbodige software van elke Android TV of Google TV via wifi en vervang het startscherm vol advertenties door een overzichtelijke launcher die eruitziet als Apple TV. Geen root, geen kabel, niets wordt verwijderd en herstellen kan met één opdracht." width="800"></a>
 </p>
 
 <p align="center">
@@ -24,10 +24,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gathin23/cleanyourtv/stargazers"><img src="https://img.shields.io/github/stars/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Stars"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3AGathin23%2Fcleanyourtv%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="Merged PRs"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/network/members"><img src="https://img.shields.io/github/forks/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://img.shields.io/github/contributors/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Contributors"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/stargazers"><img src="https://img.shields.io/github/stars/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Stars"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Aabhijeetprusty%2FCleanYourTV%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="Merged PRs"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/network/members"><img src="https://img.shields.io/github/forks/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://img.shields.io/github/contributors/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Contributors"></a>
   <a href="https://buymeacoffee.com/gathint"><img src="https://img.shields.io/badge/support-%E2%9D%A4-ff5e8a?style=flat&labelColor=15181e" alt="Steun ons, koop een kop koffie"></a>
   <a href="https://www.producthunt.com/products/cleanyourtv"><img src="https://img.shields.io/badge/Product%20Hunt-upvote%20%E2%96%B2-da552f?style=flat&logo=producthunt&logoColor=white&labelColor=15181e" alt="CleanYourTV op Product Hunt"></a>
 </p>
@@ -45,7 +45,7 @@ Twee weken later was het de #1 trending repository op GitHub in de week van 19 t
 
 **Thema's, schakelaars en uitbreidingen:** [cleanyour.tv/addons](https://cleanyour.tv/addons)
 
-**Officiële links:** de website is [cleanyour.tv](https://cleanyour.tv); de code, launcher en hulpmiddelen staan uitsluitend in deze repository. Andere domeinen die de naam gebruiken, zoals cleanyourtv.com, worden niet door dit project beheerd ([#1004](https://github.com/Gathin23/cleanyourtv/issues/1004)). CleanYourTV publiceert geen app in een app store, en ook clean-your-tv.net is niet van ons.
+**Officiële links:** de website is [cleanyour.tv](https://cleanyour.tv); de code, launcher en hulpmiddelen staan uitsluitend in deze repository. Andere domeinen die de naam gebruiken, zoals cleanyourtv.com, worden niet door dit project beheerd ([#1004](https://github.com/abhijeetprusty/CleanYourTV/issues/1004)). CleanYourTV publiceert geen app in een app store, en ook clean-your-tv.net is niet van ons.
 
 <a id="how-it-works"></a>
 ## Hoe het werkt
@@ -77,7 +77,7 @@ Je kunt onder meer Claude Code gebruiken (via [0G Private Computer](https://pc.0
 | Waar | Wat je moet doen |
 |---|---|
 | **1. Op de tv** | Instellingen → Apparaatvoorkeuren → Over → druk zeven keer op OK bij **Build** → ga terug → Ontwikkelaarsopties → schakel **USB-foutopsporing** in. Schakel ook Netwerk- of ADB-foutopsporing in als die optie beschikbaar is. Laat de tv aanstaan. |
-| **2. Op je computer** | Kloon de repository en open die map in je assistent (`git clone https://github.com/Gathin23/cleanyourtv`). Plak daarna de inhoud van [`PROMPT.md`](PROMPT.md) en vul je tv-model in. |
+| **2. Op je computer** | Kloon de repository en open die map in je assistent (`git clone https://github.com/abhijeetprusty/CleanYourTV`). Plak daarna de inhoud van [`PROMPT.md`](PROMPT.md) en vul je tv-model in. |
 | **3. Volg de stappen** | Accepteer op de tv de melding 'USB-foutopsporing toestaan?' en beantwoord daarna de checklist: welke apps je gebruikt, de grootte en volgorde van het dock, en of je de spraakassistent, Chromecast en updates wilt behouden. |
 
 Het klonen is belangrijk: de assistent gebruikt de scripts `tools/disable.sh` en `launcher/build-and-install.sh` uit deze repository in plaats van zelf scripts te schrijven. De back-up, de bescherming van het startscherm en het hersteloverzicht worden daar beheerd.
@@ -865,7 +865,7 @@ Hiervoor heb je JDK 17 en Android SDK-platform 34 nodig. Op macOS: `brew install
 <details>
 <summary><b>Talen</b></summary>
 
-Engels, Duits, Deens, Spaans, Catalaans, Frans, Russisch, Servisch (Latijn), Pools, Tsjechisch, Italiaans, Portugees, Turks, Arabisch, Hebreeuws, Vereenvoudigd Chinees, Traditioneel Chinees (Taiwan), Thai, Fins, Vietnamees, Bangla, Indonesisch, Noors Bokmål, Nederlands, Oezbeeks (Latijn), Oekraïens en Koreaans. De launcher volgt de taal van de tv. Vanaf Android 13 kun je de taal alleen voor de launcher instellen met `tools/tv.py 'cmd locale set-app-locales com.gathin.tvhome --locales ca'`.
+Engels, Duits, Deens, Spaans, Catalaans, Frans, Russisch, Servisch (Latijn), Pools, Tsjechisch, Italiaans, Portugees, Turks, Arabisch, Hebreeuws, Vereenvoudigd Chinees, Traditioneel Chinees (Taiwan), Thai, Fins, Vietnamees, Bangla, Indonesisch, Noors Bokmål, Nederlands, Oezbeeks (Latijn), Oekraïens en Koreaans. De launcher volgt de taal van de tv. Vanaf Android 13 kun je de taal alleen voor de launcher instellen met `tools/tv.py 'cmd locale set-app-locales com.abhijeet.tvhome --locales ca'`.
 
 Bij Hebreeuws wordt de indeling gespiegeld: menuknoppen staan links, datum en klok rechts met de begroeting erboven, dock en app-rijen beginnen rechts met bijbehorende navigatie via de afstandsbediening, en de pictogrammen en labels van de ingangsselector staan rechts. Datums gebruiken het Hebreeuwse voorvoegsel ב voor de maand (bijvoorbeeld 19 באוקטובר). De klokschermbeveiliging lijnt datum en tijd rechts uit. Het Russisch is op alle schermen vertaald, inclusief raceweekenden, feestdagbegroetingen en de Shamsi-datum. Andere talen behouden hun oorspronkelijke indeling.
 
@@ -884,7 +884,7 @@ Elke tv-app kan een eigen tegel declareren (label, bijschrift en gloed). De laun
 Kies 'Klok' in de instellingen voor schermbeveiliging van de tv, of voer via ADB het volgende uit:
 
 ```bash
-tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.ClockDream; settings put secure screensaver_enabled 1'
+tools/tv.py 'settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream; settings put secure screensaver_enabled 1'
 ```
 
 </details>
@@ -966,7 +966,7 @@ De taak krijgt alleen antwoord van een tv waarop netwerk-ADB tussen uitvoeringen
 Voordat het iets uitschakelt, voert het dezelfde veiligheidscontroles uit als `tools/disable.sh`, omdat die na een update opnieuw van belang zijn. Het laat setupwraith ingeschakeld zolang het opgeslagen wifi-netwerk daarvan afhankelijk is (`FORCE_SETUPWRAITH=1` bij ethernet), laat pakketten voor HDMI-/AV-ingangen ingeschakeld (`TVINPUT_ALLOW=1` als je ze echt wilt uitschakelen), laat apps ingeschakeld waarmee de tv ingangen en Instellingen opent (`HANDLERS_ALLOW=1`) en stelt het startscherm nooit in op de `FallbackHome` van een fabrikant of een fabrieks-testapp.
 Bij elk pakket dat ingeschakeld blijft, wordt de reden vermeld en eindigt de opdracht met code `1`. De tv komt pas weer overeen met de lijst als je dat pakket handmatig hebt afgehandeld.
 
-Met `stock_home_redirect` kan de standaardlauncher bewust het startscherm blijven beheren: de lijst laat die ongemoeid, het installatiescript is uitgevoerd met `STOCK_LAUNCHER=none`, Android houdt die launcher als startscherm en `HomeKeyService` stuurt het startscherm door naar deze launcher. Op de Chromecast met Google TV 4K hoort deze configuratie bij `debloat-keep-cast.txt` in de betreffende map, niet bij `debloat.txt`; die laatste schakelt setupwraith en de twee schermbeveiligingspakketten uit die de omleidingsconfiguratie behoudt. Op de Acer AR55AR2851UDPRO hoort deze bij `debloat.txt`. Controleer deze lijsten met de standaardlauncher als tweede argument. Zonder dat argument verwacht de controle dat `com.gathin.tvhome` het startscherm beheert, waardoor elke uitvoering een afwijking meldt. `--fix` probeert het startscherm dan daarnaar om te zetten, maar deze tv's behouden die instelling niet:
+Met `stock_home_redirect` kan de standaardlauncher bewust het startscherm blijven beheren: de lijst laat die ongemoeid, het installatiescript is uitgevoerd met `STOCK_LAUNCHER=none`, Android houdt die launcher als startscherm en `HomeKeyService` stuurt het startscherm door naar deze launcher. Op de Chromecast met Google TV 4K hoort deze configuratie bij `debloat-keep-cast.txt` in de betreffende map, niet bij `debloat.txt`; die laatste schakelt setupwraith en de twee schermbeveiligingspakketten uit die de omleidingsconfiguratie behoudt. Op de Acer AR55AR2851UDPRO hoort deze bij `debloat.txt`. Controleer deze lijsten met de standaardlauncher als tweede argument. Zonder dat argument verwacht de controle dat `com.abhijeet.tvhome` het startscherm beheert, waardoor elke uitvoering een afwijking meldt. `--fix` probeert het startscherm dan daarnaar om te zetten, maar deze tv's behouden die instelling niet:
 
 ```bash
 TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/google-chromecast-gtv-4k/debloat-keep-cast.txt com.google.android.apps.tv.launcherx
@@ -1012,7 +1012,7 @@ Deze apps zijn onafhankelijke projecten, niet verbonden aan of goedgekeurd door 
 
 Er wordt niets geflasht, geroot of verwijderd; pakketten worden uitgeschakeld in het gebruikersprofiel. Het risico is dat je iets uitschakelt waarvan de tv afhankelijk is. Pas lijsten daarom in kleine stappen toe en houd het herstelscript bij de hand. Via Instellingen → Apps op de tv kun je pakketten ook zonder deze hulpmiddelen opnieuw inschakelen.
 
-Als de tv niet meer ver genoeg opstart om dit te doen of ADB te gebruiken, is een fabrieksreset via het herstelmenu meestal de oplossing ([#1578](https://github.com/Gathin23/cleanyourtv/issues/1578)). Alles wat deze hulpmiddelen wijzigen, staat in gebruikersgegevens die bij de reset worden gewist. Alle uitgeschakelde apps worden dus teruggezet en de nieuwe launcher verdwijnt, samen met je eigen apps en accounts. Als de tv na de reset nog steeds in een herstartlus zit, wijst dat eerder op een hardwareprobleem dan op het opschonen ([#1592](https://github.com/Gathin23/cleanyourtv/issues/1592)). In [Problemen oplossen](docs/TROUBLESHOOTING.md#working-on-the-tv) staan de gevallen die tot nu toe zijn gezien.
+Als de tv niet meer ver genoeg opstart om dit te doen of ADB te gebruiken, is een fabrieksreset via het herstelmenu meestal de oplossing ([#1578](https://github.com/abhijeetprusty/CleanYourTV/issues/1578)). Alles wat deze hulpmiddelen wijzigen, staat in gebruikersgegevens die bij de reset worden gewist. Alle uitgeschakelde apps worden dus teruggezet en de nieuwe launcher verdwijnt, samen met je eigen apps en accounts. Als de tv na de reset nog steeds in een herstartlus zit, wijst dat eerder op een hardwareprobleem dan op het opschonen ([#1592](https://github.com/abhijeetprusty/CleanYourTV/issues/1592)). In [Problemen oplossen](docs/TROUBLESHOOTING.md#working-on-the-tv) staan de gevallen die tot nu toe zijn gezien.
 
 </details>
 
@@ -1089,7 +1089,7 @@ Op Fire OS: Instellingen → Voorkeuren → Privacy-instellingen. Schakel 'Op in
 
 Niet vanuit deze repository. Chromecast built-in blijft beschikbaar voor Android-telefoons. Voor iPhones werkt
 [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server) works; an install
-een installatiescript daarvoor staat in [PR #84](https://github.com/Gathin23/cleanyourtv/pull/84).
+een installatiescript daarvoor staat in [PR #84](https://github.com/abhijeetprusty/CleanYourTV/pull/84).
 
 </details>
 
@@ -1113,12 +1113,12 @@ De nuttigste bijdrage is de opschoonlijst voor jouw tv, zodat de volgende gebrui
 
 De volgende mensen hebben bijgedragen aan deze repository:
 
-<a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://contrib.rocks/image?repo=Gathin23/cleanyourtv&columns=16&max=400" alt="Contributors"></a>
+<a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://contrib.rocks/image?repo=abhijeetprusty/CleanYourTV&columns=16&max=400" alt="Contributors"></a>
 
 <details>
 <summary><strong>Geschiedenis van sterren</strong></summary>
 
-<a href="https://star-history.com/#Gathin23/cleanyourtv&Date"><img src="https://api.star-history.com/svg?repos=Gathin23/cleanyourtv&type=Date" alt="Star history chart" width="640"></a>
+<a href="https://star-history.com/#abhijeetprusty/CleanYourTV&Date"><img src="https://api.star-history.com/svg?repos=abhijeetprusty/CleanYourTV&type=Date" alt="Star history chart" width="640"></a>
 
 </details>
 
@@ -1127,9 +1127,9 @@ De volgende mensen hebben bijgedragen aan deze repository:
 
 | Onderwerp | Waar |
 |---|---|
-| **Vragen over je tv** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
+| **Vragen over je tv** | [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) |
 | **Pers en vragen** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Beveiligingsproblemen** | Meld deze vertrouwelijk via het tabblad [Security](https://github.com/Gathin23/cleanyourtv/security); zie [`SECURITY.md`](SECURITY.md). |
+| **Beveiligingsproblemen** | Meld deze vertrouwelijk via het tabblad [Security](https://github.com/abhijeetprusty/CleanYourTV/security); zie [`SECURITY.md`](SECURITY.md). |
 
 <a id="legal"></a>
 ## Juridische informatie

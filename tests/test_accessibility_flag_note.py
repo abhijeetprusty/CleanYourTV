@@ -99,7 +99,7 @@ class AccessibilityFlagNoteTest(unittest.TestCase):
                 self.assertIn(command, self.note)
 
     def test_bullet_names_the_component_a_reader_will_see(self):
-        self.assertIn("com.gathin.tvhome/com.gathin.tvhome.HomeKeyService", self.note)
+        self.assertIn("com.abhijeet.tvhome/com.abhijeet.tvhome.HomeKeyService", self.note)
 
     def test_bullet_names_the_device_and_build_it_was_seen_on(self):
         self.assertIn("TCL C6K Pro", self.note)
@@ -107,7 +107,7 @@ class AccessibilityFlagNoteTest(unittest.TestCase):
         self.assertIn("Android 14", self.note)
 
     def test_bullet_links_the_issue(self):
-        self.assertIn("[#1047](https://github.com/Gathin23/cleanyourtv/issues/1047)", self.note)
+        self.assertIn("[#1047](https://github.com/abhijeetprusty/CleanYourTV/issues/1047)", self.note)
 
     def test_bullet_says_what_restore_key_services_covers(self):
         self.assertIn("restore_key_services", self.note)
@@ -147,8 +147,8 @@ class AccessibilityFlagNoteTest(unittest.TestCase):
         self.assertEqual(broken, [], "the bullet must not link a page that does not exist")
         for target in LINK.findall(self.note):
             if target.startswith(("http://", "https://")):
-                self.assertIn(target, ("https://github.com/Gathin23/cleanyourtv/issues/1047",
-                                       "https://github.com/Gathin23/cleanyourtv/issues/3404"))
+                self.assertIn(target, ("https://github.com/abhijeetprusty/CleanYourTV/issues/1047",
+                                       "https://github.com/abhijeetprusty/CleanYourTV/issues/3404"))
 
     def test_bullet_extraction_stops_at_the_next_bullet(self):
         sample = "\n".join([START + " one", "  two", "- **Next** three"])

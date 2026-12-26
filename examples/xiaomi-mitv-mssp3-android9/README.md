@@ -40,7 +40,7 @@ com.google.android.leanbacklauncher
 com.google.android.leanbacklauncher.recommendations
 ```
 
-`com.google.android.tvlauncher` was disabled by `launcher/build-and-install.sh` after `com.gathin.tvhome` was
+`com.google.android.tvlauncher` was disabled by `launcher/build-and-install.sh` after `com.abhijeet.tvhome` was
 confirmed as Home.
 
 ## Differences from `debloat.txt` and the first PI.4663 notes
@@ -59,7 +59,7 @@ confirmed as Home.
   wizard (`setupwraith`) does not, but it owns the saved Wi-Fi network (`dumpsys wifi` shows
   `cname=com.google.android.tungsten.setupwraith`), so it must stay enabled, which `tools/disable.sh` enforces.
 - At power-on the TV shows FallbackHome for a few seconds and then the new Home by itself
-  (`logcat -b events`: `am_set_resumed_activity` FallbackHome, then `com.gathin.tvhome/.MainActivity`).
+  (`logcat -b events`: `am_set_resumed_activity` FallbackHome, then `com.abhijeet.tvhome/.MainActivity`).
 - `android.autoinstalls.config.xiaomi.amelie` and `com.google.android.leanbacklauncher.recommendations` have no
   permission block in `dumpsys package`, so `tools/disable.sh` skips both with its input-driver warning. They
   were disabled with `TVINPUT_ALLOW=1` only after HDMI 1 and Live TV had been opened from the new launcher and

@@ -8,7 +8,7 @@
 > built for webOS, see [SHOWCASE.md](../../SHOWCASE.md#other-platforms-fire-tv-and-lg-webos).
 
 One owner's notes from a Mac on the same network, reported in
-[#3092](https://github.com/Gathin23/cleanyourtv/issues/3092) by
+[#3092](https://github.com/abhijeetprusty/CleanYourTV/issues/3092) by
 [@joaomj](https://github.com/joaomj) between 2026-10-30 and 2026-11-26. This is not a port and not a tested
 list. Nothing in `tools/` speaks webOS: `tools/tv.py` drives `adb`, and this set has no `adb` to
 connect to.
@@ -66,7 +66,7 @@ A firmware update can reset these switches, so check them again after each updat
 
 The list above is the 2026 menu. A 2019 set carries the same switches, one level lower, and its General
 page has no System level at all: an owner typed out every path below on an LG 50UM7300AUE (`UM7300`,
-UHD) and reported them in [#2989](https://github.com/Gathin23/cleanyourtv/issues/2989), arriving from
+UHD) and reported them in [#2989](https://github.com/abhijeetprusty/CleanYourTV/issues/2989), arriving from
 the guide's `#lg-all` section.
 
 | Step | Path on the 2019 set | What it offers |
@@ -88,7 +88,7 @@ and does not depend on which menu a year's firmware puts the switches in.
 ## The same switches on a 2025 set
 
 A 2025 set calls one of them something else. An owner of a 65QNED85AQA typed the page behind step 4 of
-the guide's `#lg-2025` section in [#3432](https://github.com/Gathin23/cleanyourtv/issues/3432): it
+the guide's `#lg-2025` section in [#3432](https://github.com/abhijeetprusty/CleanYourTV/issues/3432): it
 offers **Power On Screen** and **Content Recommendation**, where the 2026 set above turns off **Home
 Promotion** and **Content Recommendation**. **Limit AD Tracking** is not on that page; it is a separate
 **Advertisement** entry, which is where he turns it on.
@@ -200,7 +200,7 @@ unmarked.
 
 ## A 2024 set from another region
 
-A 2024 set reported in [#4832](https://github.com/Gathin23/cleanyourtv/issues/4832) adds two data points:
+A 2024 set reported in [#4832](https://github.com/abhijeetprusty/CleanYourTV/issues/4832) adds two data points:
 an LG OLED77B46LA (B4), webOS 25 `10.3.2-33`, firmware `33.31.75`, in the UAE, on Wi-Fi with its DNS from a
 UniFi gateway over DHCP. One 24-hour window on one gateway, in one region, is all the numbers below are.
 

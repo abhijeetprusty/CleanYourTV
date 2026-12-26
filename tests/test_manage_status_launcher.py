@@ -2,7 +2,7 @@
 
 Some firmware only lets a package name it allowlists be Home, so `launcher/app/build.gradle` takes
 `-PlauncherApplicationId` and the device notes send people there (a China Xiaomi set wants `com.ts.launcher`, a
-Coocaa one `com.coocaa.tvhome`). The activity class stays `com.gathin.tvhome.MainActivity` under any id, so the
+Coocaa one `com.coocaa.tvhome`). The activity class stays `com.abhijeet.tvhome.MainActivity` under any id, so the
 package answering HOME with that activity is the launcher - and the directory whose `config.json` holds the theme
 that was pushed. `status` read the default id and its directory, so on such a set it answered `launcher: not
 installed` about a launcher that is installed and `theme: none (the built-in config.xml)` about a theme that is
@@ -24,8 +24,8 @@ manage = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(manage)
 
 FORK = "com.ts.launcher"
-FORK_COMPONENT = f"{FORK}/com.gathin.tvhome.MainActivity"
-DEFAULT_COMPONENT = f"{manage.LAUNCHER_PKG}/com.gathin.tvhome.MainActivity"
+FORK_COMPONENT = f"{FORK}/com.abhijeet.tvhome.MainActivity"
+DEFAULT_COMPONENT = f"{manage.LAUNCHER_PKG}/com.abhijeet.tvhome.MainActivity"
 STOCK_COMPONENT = "com.google.android.tvlauncher/.tvlauncher.MainActivity"
 
 
@@ -58,7 +58,7 @@ class LauncherPackageTest(unittest.TestCase):
         # says whose it is.
         for claims in (f"{STOCK_COMPONENT}\n",
                        "com.android.tv.settings/com.android.tv.settings.FallbackHome\n",
-                       f"{FORK}/com.gathin.tvhome.MainActivityExtra\n"):
+                       f"{FORK}/com.abhijeet.tvhome.MainActivityExtra\n"):
             with self.subTest(claims=claims):
                 self.assertEqual(self.package(claims), manage.LAUNCHER_PKG)
 
@@ -179,8 +179,8 @@ class OneHomeQueryInTheTreeTest(unittest.TestCase):
         self.assertIn('android:name=".MainActivity"', manifest)
         java = ROOT / "launcher" / "app" / "src" / "main" / "java" / "com" / "gathin" / "tvhome" / "MainActivity.java"
         self.assertTrue(java.is_file())
-        self.assertEqual(manage.LAUNCHER_ACTIVITY, "com.gathin.tvhome.MainActivity")
-        self.assertEqual(manage.LAUNCHER_ACTIVITY.rsplit(".", 1)[0], "com.gathin.tvhome")
+        self.assertEqual(manage.LAUNCHER_ACTIVITY, "com.abhijeet.tvhome.MainActivity")
+        self.assertEqual(manage.LAUNCHER_ACTIVITY.rsplit(".", 1)[0], "com.abhijeet.tvhome")
 
 
 if __name__ == "__main__":

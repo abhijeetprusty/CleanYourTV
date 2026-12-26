@@ -93,7 +93,7 @@ through those properties therefore only survives until the next cold boot.
 **Android's own default-home setting does survive**, and it is enough to boot into a third-party home:
 
 ```bash
-cmd package set-home-activity com.coocaa.tvhome/com.gathin.tvhome.MainActivity
+cmd package set-home-activity com.coocaa.tvhome/com.abhijeet.tvhome.MainActivity
 ```
 
 With `persist.service.model.pkg` empty, Coocaa falls back to the standard HOME resolution, which answers

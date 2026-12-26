@@ -1,6 +1,6 @@
 # Haier MatrixTV CE (`deto`, Android 11 `RTM9.241015.206`): an observed-state note
 
-From @ihimranhossain's report in [#5171](https://github.com/Gathin23/cleanyourtv/issues/5171),
+From @ihimranhossain's report in [#5171](https://github.com/abhijeetprusty/CleanYourTV/issues/5171),
 2026-12-22. This is **not** a `debloat.txt`: the report answers "Debloat worked, launcher did not",
 names no package it disabled, and carries no error output and no screenshot, so there is nothing
 [`tools/disable.sh`](../../tools/disable.sh) could apply. It is recorded because the model string and

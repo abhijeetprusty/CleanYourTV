@@ -21,7 +21,7 @@ The debloat list disables **7 packages**: Formuler stock launcher (already disab
 - System updates can proceed (previously may have failed with low space)
 - All disabled packages held across reboots
 - Real remote works with no accessibility key helper
-- Launcher (`com.gathin.tvhome`) confirmed as Home via `dumpsys activity activities`
+- Launcher (`com.abhijeet.tvhome`) confirmed as Home via `dumpsys activity activities`
 
 ## Apply / Undo
 

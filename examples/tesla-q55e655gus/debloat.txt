@@ -51,7 +51,7 @@
 #   tools/disable.sh refuses the list until then.
 # - cmd package set-home-activity prints Success and changes nothing here, also after a reboot. Disabling
 #   launcherx on its own sends Home to setupwraith/.RecoveryActivity. Disable setupwraith, then launcherx:
-#   Home then opens com.gathin.tvhome. The launcher package is commented out below so disable.sh does not remove
+#   Home then opens com.abhijeet.tvhome. The launcher package is commented out below so disable.sh does not remove
 #   Home first; launcher/build-and-install.sh disables it after the new home is installed.
 # - The stock screensaver is com.google.android.apps.tv.dreamx/.service.Backdrop. It was switched off with
 #   settings put secure screensaver_enabled 0 (and screensaver_activate_on_sleep, screensaver_activate_on_dock),

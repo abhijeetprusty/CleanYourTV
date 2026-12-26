@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/docs/banner.png" alt="CleanYourTV. Tu televisor, sin anuncios. Elimina las aplicaciones innecesarias de cualquier Android TV o Google TV por Wi-Fi y reemplaza la pantalla de inicio llena de anuncios por un launcher limpio con aspecto de Apple TV. Sin root, sin cables, sin desinstalar nada y con restauración en una sola línea." width="800"></a>
+  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/abhijeetprusty/CleanYourTV/main/docs/banner.png" alt="CleanYourTV. Tu televisor, sin anuncios. Elimina las aplicaciones innecesarias de cualquier Android TV o Google TV por Wi-Fi y reemplaza la pantalla de inicio llena de anuncios por un launcher limpio con aspecto de Apple TV. Sin root, sin cables, sin desinstalar nada y con restauración en una sola línea." width="800"></a>
 </p>
 
 <p align="center">
@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gathin23/cleanyourtv/stargazers"><img src="https://img.shields.io/github/stars/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Estrellas"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3AGathin23%2Fcleanyourtv%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="PRs fusionadas"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/network/members"><img src="https://img.shields.io/github/forks/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://img.shields.io/github/contributors/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Colaboradores"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/stargazers"><img src="https://img.shields.io/github/stars/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Estrellas"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Aabhijeetprusty%2FCleanYourTV%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="PRs fusionadas"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/network/members"><img src="https://img.shields.io/github/forks/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://img.shields.io/github/contributors/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Colaboradores"></a>
   <a href="https://buymeacoffee.com/gathint"><img src="https://img.shields.io/badge/support-%E2%9D%A4-ff5e8a?style=flat&labelColor=15181e" alt="Apoya el proyecto, invítame a un café"></a>
   <a href="https://www.producthunt.com/products/cleanyourtv"><img src="https://img.shields.io/badge/Product%20Hunt-upvote%20%E2%96%B2-da552f?style=flat&logo=producthunt&logoColor=white&labelColor=15181e" alt="CleanYourTV en Product Hunt"></a>
 </p>
@@ -44,7 +44,7 @@ En caso de discrepancia, prevalece el [README en inglés](README.md). Las notas 
 | **Un móvil o portátil, sin asistente de programación** | Una de las [aplicaciones de la comunidad](https://cleanyour.tv/app) para móviles Android, Mac y Windows, desarrolladas por personas independientes. |
 | **Quieres ver cómo queda antes** | [Lo que obtienes](#lo-que-obtienes): capturas de pantalla de la nueva pantalla de inicio. |
 
-**Enlaces oficiales:** [cleanyour.tv](https://cleanyour.tv) y este repositorio. Otros dominios que usan este nombre, como cleanyourtv.com, no son gestionados por este proyecto ([#1004](https://github.com/Gathin23/cleanyourtv/issues/1004)). CleanYourTV no publica aplicaciones en ninguna tienda de aplicaciones, y clean-your-tv.net tampoco nos pertenece.
+**Enlaces oficiales:** [cleanyour.tv](https://cleanyour.tv) y este repositorio. Otros dominios que usan este nombre, como cleanyourtv.com, no son gestionados por este proyecto ([#1004](https://github.com/abhijeetprusty/CleanYourTV/issues/1004)). CleanYourTV no publica aplicaciones en ninguna tienda de aplicaciones, y clean-your-tv.net tampoco nos pertenece.
 
 [Cómo funciona](#cómo-funciona) · [Inicio rápido](#inicio-rápido) · [Lo que obtienes](#lo-que-obtienes) · [Televisores compatibles](#televisores-compatibles) · [Hacerlo manualmente](#hacerlo-manualmente) · [El launcher](#el-launcher) · [Restauración](#restaurar-tu-televisor) · [Actualizaciones de firmware](#después-de-una-actualización-de-firmware) · [Preguntas frecuentes](#preguntas-frecuentes) · [Cómo contribuir](#cómo-contribuir)
 
@@ -77,7 +77,7 @@ Puedes utilizar cualquiera de estos: Claude Code (en [0G Private Computer](https
 | Dónde | Qué hacer |
 |---|---|
 | **1. En el televisor** | Ajustes → Preferencias del dispositivo → Información → pulsa OK siete veces en **Compilación** → vuelve atrás → Opciones para desarrolladores → activa **Depuración por USB**. Si hay una opción de Depuración de red o ADB inalámbrica, actívala también. Mantén el televisor encendido. |
-| **2. En el ordenador** | Clona este repositorio y abre esa carpeta en tu asistente (`git clone https://github.com/Gathin23/cleanyourtv`). Luego pega el contenido de [`PROMPT.md`](PROMPT.md) e indica el modelo de tu televisor. |
+| **2. En el ordenador** | Clona este repositorio y abre esa carpeta en tu asistente (`git clone https://github.com/abhijeetprusty/CleanYourTV`). Luego pega el contenido de [`PROMPT.md`](PROMPT.md) e indica el modelo de tu televisor. |
 | **3. Sigue el proceso** | Acepta la solicitud "¿Permitir depuración por USB?" en el televisor y responde a las preguntas: qué aplicaciones utilizas, el tamaño del dock y el orden de las apps, y si deseas mantener el asistente de voz, Chromecast y las actualizaciones. |
 
 Clonar el repositorio es importante: de este modo, el asistente reutiliza los scripts `tools/disable.sh` y `launcher/build-and-install.sh` de este proyecto, en lugar de crear los suyos propios. Es en esos scripts donde residen la copia de seguridad, la protección de la pantalla de inicio y el registro necesario para restaurar todo.
@@ -361,7 +361,7 @@ Más información, con las rutas exactas para Google TV, Android TV y Fire OS: [
 <details>
 <summary><b>¿AirPlay?</b></summary>
 
-No mediante este repositorio directamente. Chromecast integrado sigue operativo para dispositivos Android. Para iPhone, la solución comunitaria [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server) funciona adecuadamente; dispones de un script de instalación en la [PR #84](https://github.com/Gathin23/cleanyourtv/pull/84).
+No mediante este repositorio directamente. Chromecast integrado sigue operativo para dispositivos Android. Para iPhone, la solución comunitaria [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server) funciona adecuadamente; dispones de un script de instalación en la [PR #84](https://github.com/abhijeetprusty/CleanYourTV/pull/84).
 
 </details>
 
@@ -390,12 +390,12 @@ La contribución más valiosa es la lista de limpieza de aplicaciones de tu tele
 
 Las personas cuyo trabajo forma parte de este repositorio:
 
-<a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://contrib.rocks/image?repo=Gathin23/cleanyourtv&columns=16&max=400" alt="Colaboradores"></a>
+<a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://contrib.rocks/image?repo=abhijeetprusty/CleanYourTV&columns=16&max=400" alt="Colaboradores"></a>
 
 <details>
 <summary><strong>Historial de estrellas</strong></summary>
 
-<a href="https://star-history.com/#Gathin23/cleanyourtv&Date"><img src="https://api.star-history.com/svg?repos=Gathin23/cleanyourtv&type=Date" alt="Gráfico del historial de estrellas" width="640"></a>
+<a href="https://star-history.com/#abhijeetprusty/CleanYourTV&Date"><img src="https://api.star-history.com/svg?repos=abhijeetprusty/CleanYourTV&type=Date" alt="Gráfico del historial de estrellas" width="640"></a>
 
 </details>
 
@@ -403,9 +403,9 @@ Las personas cuyo trabajo forma parte de este repositorio:
 
 | Motivo | Dónde |
 |---|---|
-| **Preguntas sobre tu televisor** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
+| **Preguntas sobre tu televisor** | [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) |
 | **Prensa y consultas generales** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Problemas de seguridad** | Notifícalos de forma privada mediante la pestaña [Security](https://github.com/Gathin23/cleanyourtv/security). Consulta también [`SECURITY.md`](SECURITY.md). |
+| **Problemas de seguridad** | Notifícalos de forma privada mediante la pestaña [Security](https://github.com/abhijeetprusty/CleanYourTV/security). Consulta también [`SECURITY.md`](SECURITY.md). |
 
 ## Información legal
 

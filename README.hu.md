@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gathin23/cleanyourtv/stargazers"><img src="https://img.shields.io/github/stars/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Stars"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3AGathin23%2Fcleanyourtv%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="Merged PRs"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/network/members"><img src="https://img.shields.io/github/forks/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://img.shields.io/github/contributors/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Contributors"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/stargazers"><img src="https://img.shields.io/github/stars/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Stars"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Aabhijeetprusty%2FCleanYourTV%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="Merged PRs"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/network/members"><img src="https://img.shields.io/github/forks/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://img.shields.io/github/contributors/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Contributors"></a>
   <a href="https://buymeacoffee.com/gathint"><img src="https://img.shields.io/badge/support-%E2%9D%A4-ff5e8a?style=flat&labelColor=15181e" alt="Support, buy me a coffee"></a>
   <a href="https://www.producthunt.com/products/cleanyourtv"><img src="https://img.shields.io/badge/Product%20Hunt-upvote%20%E2%96%B2-da552f?style=flat&logo=producthunt&logoColor=white&labelColor=15181e" alt="CleanYourTV on Product Hunt"></a>
 </p>
@@ -29,7 +29,7 @@
 | **Először megnéznéd** | [Amit kapsz](#amit-kapsz): képernyőképek az új kezdőképernyőről. |
 
 **Hivatalos linkek:** a [cleanyour.tv](https://cleanyour.tv) és ez a repó. A nevet használó más domaineket, például a
-cleanyourtv.com-ot, nem ez a projekt üzemelteti ([#1004](https://github.com/Gathin23/cleanyourtv/issues/1004)).
+cleanyourtv.com-ot, nem ez a projekt üzemelteti ([#1004](https://github.com/abhijeetprusty/CleanYourTV/issues/1004)).
 A CleanYourTV egyetlen alkalmazásboltban sem publikál alkalmazást, és a clean-your-tv.net sem a miénk.
 
 [Hogyan működik](#hogyan-működik) · [Gyors kezdés](#gyors-kezdés) · [Amit kapsz](#amit-kapsz) ·
@@ -72,7 +72,7 @@ Bármelyik megfelel ezek közül: Claude Code ([0G Private Computer](https://pc.
 | Hol | Mit tegyél |
 |---|---|
 | **1. A tévén** | Settings → Device Preferences → About → nyomd meg hétszer az OK gombot a **Build** opción → vissza → Developer options → kapcsold be az **USB debugging** lehetőséget. Ha látsz Network vagy ADB debugging kapcsolót, azt is kapcsold be. Egyes Sony készülékeken ez Settings → System → About → **Android TV OS build**, és a Developer options alatt csak az **ADB debugging** jelenik meg: kapcsold be. Hagyd bekapcsolva a tévét. |
-| **2. A számítógépeden** | Klónozd a repót, és nyisd meg azt a mappát az asszisztensedben (`git clone https://github.com/Gathin23/cleanyourtv`), majd illeszd be a [`PROMPT.md`](PROMPT.md) tartalmát, és töltsd ki a tévéd modelljét. |
+| **2. A számítógépeden** | Klónozd a repót, és nyisd meg azt a mappát az asszisztensedben (`git clone https://github.com/abhijeetprusty/CleanYourTV`), majd illeszd be a [`PROMPT.md`](PROMPT.md) tartalmát, és töltsd ki a tévéd modelljét. |
 | **3. Kövesd végig** | Fogadd el az "Allow USB debugging?" kérdést a tévén, majd válaszolj az ellenőrzőlistára: mely alkalmazásokat használod, a dock mérete és az alkalmazások sorrendje, maradjon-e a hangasszisztens, a Chromecast és a frissítések. |
 
 A klónozás számít: az asszisztens ennek a repónak a `tools/disable.sh` és `launcher/build-and-install.sh` szkriptjeit használja újra
@@ -496,7 +496,7 @@ Továbbiak, a Google TV, az Android TV és a Fire OS elérési útjaival:
 <summary><b>AirPlay?</b></summary>
 
 Ebből a repóból nem. A beépített Chromecast megmarad az Androidos telefonokhoz. iPhone-okhoz a
-[jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server) működik; telepítő szkript hozzá a [PR #84](https://github.com/Gathin23/cleanyourtv/pull/84) alatt található.
+[jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server) működik; telepítő szkript hozzá a [PR #84](https://github.com/abhijeetprusty/CleanYourTV/pull/84) alatt található.
 
 </details>
 
@@ -528,12 +528,12 @@ Kódoló ágensen keresztül járulsz hozzá? Az [AGENTS.md](AGENTS.md) ugyanazo
 
 Azok az emberek, akiknek a munkája ebben a repóban van:
 
-<a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://contrib.rocks/image?repo=Gathin23/cleanyourtv&columns=16&max=400" alt="Contributors"></a>
+<a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://contrib.rocks/image?repo=abhijeetprusty/CleanYourTV&columns=16&max=400" alt="Contributors"></a>
 
 <details>
 <summary><strong>Csillagok története</strong></summary>
 
-<a href="https://star-history.com/#Gathin23/cleanyourtv&Date"><img src="https://api.star-history.com/svg?repos=Gathin23/cleanyourtv&type=Date" alt="Star history chart" width="640"></a>
+<a href="https://star-history.com/#abhijeetprusty/CleanYourTV&Date"><img src="https://api.star-history.com/svg?repos=abhijeetprusty/CleanYourTV&type=Date" alt="Star history chart" width="640"></a>
 
 </details>
 
@@ -541,9 +541,9 @@ Azok az emberek, akiknek a munkája ebben a repóban van:
 
 | Mihez | Hol |
 |---|---|
-| **Kérdések a tévédről** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
+| **Kérdések a tévédről** | [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) |
 | **Sajtó és megkeresések** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Biztonsági problémák** | Jelentsd őket privátban a [Security fülön](https://github.com/Gathin23/cleanyourtv/security) keresztül, lásd [`SECURITY.md`](SECURITY.md) |
+| **Biztonsági problémák** | Jelentsd őket privátban a [Security fülön](https://github.com/abhijeetprusty/CleanYourTV/security) keresztül, lásd [`SECURITY.md`](SECURITY.md) |
 
 ## Jogi tudnivalók
 

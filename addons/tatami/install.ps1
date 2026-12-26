@@ -25,7 +25,7 @@ if (-not (Test-Path (Join-Path $tools 'tv.py'))) {
     $tools = Join-Path $cyt 'tools'
 }
 if (-not (Test-Path (Join-Path $tools 'tv.py'))) {
-    throw "no cleanyourtv tools at ${tools}: clone https://github.com/Gathin23/cleanyourtv next to this folder, or set `$env:CLEANYOURTV to your checkout"
+    throw "no cleanyourtv tools at ${tools}: clone https://github.com/abhijeetprusty/CleanYourTV next to this folder, or set `$env:CLEANYOURTV to your checkout"
 }
 $py = Join-Path $tools 'venv\Scripts\python.exe'
 if (-not (Test-Path $py)) { throw 'run: python -m venv tools\venv; tools\venv\Scripts\python.exe -m pip install -r tools\requirements.txt' }

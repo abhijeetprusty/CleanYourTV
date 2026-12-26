@@ -1,7 +1,7 @@
 # HD+ IP TV-Stick (SEI Robotics `SEI900HDPLUS`, Android TV 14): no profile in the app, and the Home switch blocked
 
 Read from the owner's own Clean Your TV report on 2026-11-16 (app 0.4.8, full),
-[filed as #4056](https://github.com/Gathin23/cleanyourtv/issues/4056). The app matched no profile for the
+[filed as #4056](https://github.com/abhijeetprusty/CleanYourTV/issues/4056). The app matched no profile for the
 set and did not take the Home step, and nothing in the report is a disable attempt: this is an
 observed-state note, not a list, and no `examples/` folder exists for the box.
 

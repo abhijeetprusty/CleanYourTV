@@ -7,7 +7,7 @@
 # Everything is DISABLED (pm disable-user --user 0), never uninstalled. Comment out a line to keep it.
 #
 # Stock launcher: com.google.android.tvlauncher. NOT in this list. The launcher half works on this set:
-# API 26 is exactly minSdk 26, and com.gathin.tvhome installed and took Home without trouble.
+# API 26 is exactly minSdk 26, and com.abhijeet.tvhome installed and took Home without trouble.
 # Live TV / input app: com.sony.dtv.tvx, which also plays every HDMI input. Kept, and set as
 # live_tv_package; hidden as a tile since the Inputs menu covers it.
 #

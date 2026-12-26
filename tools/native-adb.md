@@ -52,7 +52,7 @@ leaves the work to it. Local Network privacy grants the permission to the app th
 Terminal, iTerm2, VS Code - and that daemon outlives the command, which the report reads as the
 grant not reaching it: `adb connect <tv-ip>:5555` answers `failed to connect to '<tv-ip>:5555': No
 route to host (65)` while `tools/tv.py` in the same window reaches the TV. Reported on macOS Sequoia
-in [#3336](https://github.com/Gathin23/cleanyourtv/issues/3336), which names no TV model.
+in [#3336](https://github.com/abhijeetprusty/CleanYourTV/issues/3336), which names no TV model.
 
 The Python client needs nothing here, since it opens its own socket from the window that holds the
 permission. The stock binary is what `TV_ADB_BINARY` runs for a Wireless debugging pairing, and what

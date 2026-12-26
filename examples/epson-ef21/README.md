@@ -40,7 +40,7 @@ TV_HOST=<tv ip> tools/theme.sh examples/epson-ef21
 3. The list disables Google's ambient screensaver, so turn on the launcher's Clock screensaver:
 
 ```bash
-TV_HOST=<tv ip> tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.ClockDream; settings put secure screensaver_enabled 1'
+TV_HOST=<tv ip> tools/tv.py 'settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream; settings put secure screensaver_enabled 1'
 ```
 
 ## Remote buttons
@@ -69,7 +69,7 @@ TV_HOST=<tv ip> tools/restore.sh examples/epson-ef21/debloat.txt com.google.andr
 TV_HOST=<tv ip> tools/theme.sh --reset
 ```
 
-`tools/tv.py 'pm uninstall com.gathin.tvhome'` then removes the launcher itself.
+`tools/tv.py 'pm uninstall com.abhijeet.tvhome'` then removes the launcher itself.
 
 ## After a firmware update
 

@@ -116,7 +116,7 @@ screenshots) before treating `2304` as universal. Factory backups on this unit h
 ## `persist.vt.use_home_pkg` does not pick the first Home at boot
 
 ```sh
-tools/tv.py 'setprop persist.vt.use_home_pkg com.gathin.tvhome'
+tools/tv.py 'setprop persist.vt.use_home_pkg com.abhijeet.tvhome'
 ```
 
 Hisense honors that prop in `ResolveIntentHelper.chooseBestActivity` **after** the user is
@@ -132,7 +132,7 @@ not. Setting `use_home_pkg` to another package and rebooting still started vod f
 3. Install a launcher build that exposes a **direct-boot-aware** HOME activity which does not
    read CE storage, then forwards to `MainActivity` after unlock (see the `boot_direct_home`
    launcher switch once merged; until then the local shape is a separate `BootHomeActivity`).
-4. `cmd package set-home-activity --user 0 com.gathin.tvhome/.MainActivity`.
+4. `cmd package set-home-activity --user 0 com.abhijeet.tvhome/.MainActivity`.
 5. Confirm after a cold boot:
 
 ```sh
@@ -163,7 +163,7 @@ push them with a theme or a future `examples/` `config.json`, never by changing 
 ## Self-launch allow-list on a modded ROM
 
 This unit has no `com.hisense.tv.protector` and no on-TV "Device Assistant" self-launch screen.
-`settings put global allowed_self_launch_3rd_packages com.gathin.tvhome` survived a reboot here.
+`settings put global allowed_self_launch_3rd_packages com.abhijeet.tvhome` survived a reboot here.
 That **conflicts** with the 55A53FUA / Android 11 observation in
 [`docs/TROUBLESHOOTING.md`](../TROUBLESHOOTING.md) (#3304), where protector rewrites the list every
 boot — treat this as a modded-ROM counter-example, not a replacement for that entry.

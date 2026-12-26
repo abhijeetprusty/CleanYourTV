@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/docs/banner.png" alt="CleanYourTV. Η τηλεόρασή σας, χωρίς τις διαφημίσεις. Αφαιρέστε το περιττό λογισμικό από οποιαδήποτε Android TV ή Google TV μέσω Wi-Fi και αντικαταστήστε τη γεμάτη διαφημίσεις αρχική οθόνη με έναν καθαρό launcher που θυμίζει Apple TV. Χωρίς root, χωρίς καλώδιο, χωρίς καμία απεγκατάσταση, και με επαναφορά σε μία γραμμή." width="800"></a>
+  <a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/abhijeetprusty/CleanYourTV/main/docs/banner.png" alt="CleanYourTV. Η τηλεόρασή σας, χωρίς τις διαφημίσεις. Αφαιρέστε το περιττό λογισμικό από οποιαδήποτε Android TV ή Google TV μέσω Wi-Fi και αντικαταστήστε τη γεμάτη διαφημίσεις αρχική οθόνη με έναν καθαρό launcher που θυμίζει Apple TV. Χωρίς root, χωρίς καλώδιο, χωρίς καμία απεγκατάσταση, και με επαναφορά σε μία γραμμή." width="800"></a>
 </p>
 
 <p align="center">
@@ -14,10 +14,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gathin23/cleanyourtv/stargazers"><img src="https://img.shields.io/github/stars/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Αστέρια"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3AGathin23%2Fcleanyourtv%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="Συγχωνευμένα PR"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/network/members"><img src="https://img.shields.io/github/forks/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://img.shields.io/github/contributors/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Συνεισφέροντες"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/stargazers"><img src="https://img.shields.io/github/stars/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Αστέρια"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Aabhijeetprusty%2FCleanYourTV%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="Συγχωνευμένα PR"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/network/members"><img src="https://img.shields.io/github/forks/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Forks"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://img.shields.io/github/contributors/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="Συνεισφέροντες"></a>
   <a href="https://buymeacoffee.com/gathint"><img src="https://img.shields.io/badge/support-%E2%9D%A4-ff5e8a?style=flat&labelColor=15181e" alt="Υποστηρίξτε το έργο, κεράστε με έναν καφέ"></a>
   <a href="https://www.producthunt.com/products/cleanyourtv"><img src="https://img.shields.io/badge/Product%20Hunt-upvote%20%E2%96%B2-da552f?style=flat&logo=producthunt&logoColor=white&labelColor=15181e" alt="Το CleanYourTV στο Product Hunt"></a>
 </p>
@@ -57,7 +57,7 @@
 | **Θέλετε πρώτα να δείτε το αποτέλεσμα** | [Τι αποκτάτε](#τι-αποκτάτε): στιγμιότυπα της νέας αρχικής οθόνης. |
 
 **Επίσημοι σύνδεσμοι:** το [cleanyour.tv](https://cleanyour.tv) και αυτό το αποθετήριο. Άλλα domain που
-χρησιμοποιούν το όνομα, όπως το cleanyourtv.com, δεν τα διαχειρίζεται αυτό το έργο ([#1004](https://github.com/Gathin23/cleanyourtv/issues/1004)).
+χρησιμοποιούν το όνομα, όπως το cleanyourtv.com, δεν τα διαχειρίζεται αυτό το έργο ([#1004](https://github.com/abhijeetprusty/CleanYourTV/issues/1004)).
 Το CleanYourTV δεν δημοσιεύει καμία εφαρμογή σε κανένα κατάστημα εφαρμογών, και ούτε το clean-your-tv.net είναι δικό μας.
 
 [Πώς λειτουργεί](#πώς-λειτουργεί) · [Γρήγορη εκκίνηση](#γρήγορη-εκκίνηση) · [Τι αποκτάτε](#τι-αποκτάτε) ·
@@ -102,7 +102,7 @@
 | Πού | Τι να κάνετε |
 |---|---|
 | **1. Στην τηλεόραση** | Ρυθμίσεις → Προτιμήσεις συσκευής → Πληροφορίες → πατήστε OK επτά φορές στο **Build / Αριθμός έκδοσης** → πίσω → Επιλογές προγραμματιστή → ενεργοποιήστε τον **Εντοπισμό σφαλμάτων USB**. Αν δείτε διακόπτη για εντοπισμό σφαλμάτων δικτύου ή ADB, ενεργοποιήστε και αυτόν. Αφήστε την τηλεόραση αναμμένη. |
-| **2. Στον υπολογιστή σας** | Κλωνοποιήστε το αποθετήριο και ανοίξτε τον φάκελο αυτόν στον βοηθό σας (`git clone https://github.com/Gathin23/cleanyourtv`), έπειτα επικολλήστε το [`PROMPT.md`](PROMPT.md) και συμπληρώστε το μοντέλο της τηλεόρασής σας. |
+| **2. Στον υπολογιστή σας** | Κλωνοποιήστε το αποθετήριο και ανοίξτε τον φάκελο αυτόν στον βοηθό σας (`git clone https://github.com/abhijeetprusty/CleanYourTV`), έπειτα επικολλήστε το [`PROMPT.md`](PROMPT.md) και συμπληρώστε το μοντέλο της τηλεόρασής σας. |
 | **3. Ακολουθήστε τη διαδικασία** | Αποδεχτείτε το «Να επιτρέπεται ο εντοπισμός σφαλμάτων USB;» στην τηλεόραση και έπειτα απαντήστε στη λίστα ερωτήσεων: ποιες εφαρμογές χρησιμοποιείτε, το μέγεθος του dock και τη σειρά των εφαρμογών, και αν θα κρατήσετε τον φωνητικό βοηθό, το Chromecast και τις ενημερώσεις. |
 
 Η κλωνοποίηση έχει σημασία: ο βοηθός χρησιμοποιεί τα `tools/disable.sh` και `launcher/build-and-install.sh` αυτού
@@ -528,7 +528,7 @@ launcher. Αλλάξτε το «Χρήση και διαγνωστικά» πρ�
 
 Όχι από αυτό το αποθετήριο. Το ενσωματωμένο Chromecast παραμένει για τα κινητά Android. Για iPhone, λειτουργεί το
 [jqssun/android-airplay-server](https://github.com/jqssun/android-airplay-server)· ένα script εγκατάστασής του
-βρίσκεται στο [PR #84](https://github.com/Gathin23/cleanyourtv/pull/84).
+βρίσκεται στο [PR #84](https://github.com/abhijeetprusty/CleanYourTV/pull/84).
 
 </details>
 
@@ -569,12 +569,12 @@ tv-vibehack μέχρι τις 19 του μήνα· οι παλιοί σύνδε�
 
 Οι άνθρωποι των οποίων η δουλειά βρίσκεται σε αυτό το αποθετήριο:
 
-<a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://contrib.rocks/image?repo=Gathin23/cleanyourtv&columns=16&max=400" alt="Συνεισφέροντες"></a>
+<a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://contrib.rocks/image?repo=abhijeetprusty/CleanYourTV&columns=16&max=400" alt="Συνεισφέροντες"></a>
 
 <details>
 <summary><strong>Ιστορικό αστεριών</strong></summary>
 
-<a href="https://star-history.com/#Gathin23/cleanyourtv&Date"><img src="https://api.star-history.com/svg?repos=Gathin23/cleanyourtv&type=Date" alt="Γράφημα ιστορικού αστεριών" width="640"></a>
+<a href="https://star-history.com/#abhijeetprusty/CleanYourTV&Date"><img src="https://api.star-history.com/svg?repos=abhijeetprusty/CleanYourTV&type=Date" alt="Γράφημα ιστορικού αστεριών" width="640"></a>
 
 </details>
 
@@ -582,9 +582,9 @@ tv-vibehack μέχρι τις 19 του μήνα· οι παλιοί σύνδε�
 
 | Για | Πού |
 |---|---|
-| **Ερωτήσεις για την τηλεόρασή σας** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
+| **Ερωτήσεις για την τηλεόρασή σας** | [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) |
 | **Τύπος και ερωτήματα** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Ζητήματα ασφαλείας** | Αναφέρετέ τα ιδιωτικά μέσω της [καρτέλας Security](https://github.com/Gathin23/cleanyourtv/security), δείτε το [`SECURITY.md`](SECURITY.md) |
+| **Ζητήματα ασφαλείας** | Αναφέρετέ τα ιδιωτικά μέσω της [καρτέλας Security](https://github.com/abhijeetprusty/CleanYourTV/security), δείτε το [`SECURITY.md`](SECURITY.md) |
 
 ## Νομικά
 

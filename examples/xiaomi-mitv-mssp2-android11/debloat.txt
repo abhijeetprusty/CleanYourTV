@@ -14,7 +14,7 @@
 # - The Xiaomi updater (com.xiaomi.mitv.updateservice, kept) installed new versions of PatchWall
 #   (com.mitv.tvhome.atv) and Mi TV+ (com.mitv.tvhome.mitvplus) in the first hour, and an update puts a
 #   package back to enabled. dumpsys package names the updater as lastDisabledCaller. Re-disable with
-#     tools/venv/bin/python -I tools/check.py --fix examples/xiaomi-mitv-mssp2-android11/debloat.txt com.gathin.tvhome
+#     tools/venv/bin/python -I tools/check.py --fix examples/xiaomi-mitv-mssp2-android11/debloat.txt com.abhijeet.tvhome
 # - Applied in three batches (telemetry, content rows, preloads) with a screenshot after each; one
 #   screenshot of the stock home came back all black while it reloaded after the content providers went,
 #   and was normal five seconds later.

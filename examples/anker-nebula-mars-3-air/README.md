@@ -15,7 +15,7 @@ address (Settings > Network on the projector).
 | **Back after every boot** | The firmware turns `com.google.android.katniss` (Assistant) back on at each boot. The owner keeps it on, so the mic button works. To keep it off instead, uncomment `com.google.android.katniss` and `com.google.android.tv.assistant` in [`debloat.txt`](debloat.txt) and run `tools/disable.sh` on it again, which records them first so [Undo everything](#undo-everything) brings them back; after each boot, `tools/venv/bin/python -I tools/check.py --fix` re-disables what came back |
 | **Kept** | Chromecast built-in, Prime Video, YouTube + YouTube Music, Play Games, Nebula Play, Nebula Life, Netflix (see quirks), Google's Ambient Mode screensaver, and everything the projector needs: focus / keystone / battery settings, remote, Bluetooth pairing, HDMI inputs, USB media player, Dolby audio, keyboard, Play Store, firmware-update UI |
 | **Screensaver** | Google Ambient Mode: disabled at first with the screensaver switched to the built-in "Colors", then re-enabled on request and made the active screensaver again |
-| **Home** | `com.gathin.tvhome`, configured by [`config.json`](config.json): six-column dock (YouTube, Twitch, Netflix, Prime Video, Vodafone TV, VLC), the app library and the gear menu |
+| **Home** | `com.abhijeet.tvhome`, configured by [`config.json`](config.json): six-column dock (YouTube, Twitch, Netflix, Prime Video, Vodafone TV, VLC), the app library and the gear menu |
 
 ## The quirks that cost the most time
 
@@ -33,7 +33,7 @@ address (Settings > Network on the projector).
    launcherx off, Home has no other claimant and setupwraith's `.RecoveryActivity` takes it — the
    behaviour quirk 1 above describes — and on a Xiaomi MiTV-MOEU0 (`V816.0.26.10.12.1`) a reboot in that
    state never left the boot animation and only a factory reset brought the TV back
-   ([#3578](https://github.com/Gathin23/cleanyourtv/issues/3578)). `cmd package set-home-activity` did not
+   ([#3578](https://github.com/abhijeetprusty/CleanYourTV/issues/3578)). `cmd package set-home-activity` did not
    move Home off `.RecoveryActivity` with the wizard on, so order matters rather than the command. Disable
    setupwraith and launcherx again once casting works, one package per call.
 2. **The firmware re-enables Assistant at every boot.** `com.google.android.katniss` comes back

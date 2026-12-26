@@ -21,7 +21,7 @@ class IdleCpuTest(TestCase):
         tv.shell.side_effect = read
         with mock.patch.object(bench, "launcher_pid", return_value="42"), \
                 mock.patch.object(bench.time, "sleep") as sleep:
-            result = bench.idle_cpu(tv, "com.gathin.tvhome", 5)
+            result = bench.idle_cpu(tv, "com.abhijeet.tvhome", 5)
         sleep.assert_called_once_with(5)
         self.assertEqual(tv.shell.call_count, 2)
         return result[1]
@@ -56,7 +56,7 @@ class IdleCpuTest(TestCase):
                                         sample(after_name, 200, 100, 110, 200, 1900)]
                 with mock.patch.object(bench, "launcher_pid", return_value="42"), \
                         mock.patch.object(bench.time, "sleep"):
-                    device, launcher = bench.idle_cpu(tv, "com.gathin.tvhome", 5)
+                    device, launcher = bench.idle_cpu(tv, "com.abhijeet.tvhome", 5)
                 # 150 user+system ticks / (100 ticks per second * 10 device seconds).
                 self.assertAlmostEqual(15.0, launcher)
                 self.assertAlmostEqual(10.0, device)
@@ -67,7 +67,7 @@ class IdleCpuTest(TestCase):
         tv.shell.side_effect = [before, after]
         with mock.patch.object(bench, "launcher_pid", return_value=None), \
                 mock.patch.object(bench.time, "sleep"):
-            result = bench.idle_cpu(tv, "com.gathin.tvhome", 5)
+            result = bench.idle_cpu(tv, "com.abhijeet.tvhome", 5)
         self.assertEqual(tv.shell.call_count, 2)
         return result
 

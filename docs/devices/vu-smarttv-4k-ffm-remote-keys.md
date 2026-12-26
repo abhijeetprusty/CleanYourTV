@@ -89,15 +89,15 @@ Or in a pushed theme `config.json`:
 ### 2. Enable `InputKeyService`
 
 Check `settings get secure enabled_accessibility_services` first; if it lists other services, append
-`:com.gathin.tvhome/.InputKeyService` instead of replacing them. On a set whose answer is empty or `null`
+`:com.abhijeet.tvhome/.InputKeyService` instead of replacing them. On a set whose answer is empty or `null`
 there is nothing to keep in front of it, and the launcher's service alone is the list.
 
 ```bash
-cmd appops set com.gathin.tvhome AUTO_START allow 2>/dev/null || true
-cmd appops set com.gathin.tvhome APP_AUTO_START allow 2>/dev/null || true
+cmd appops set com.abhijeet.tvhome AUTO_START allow 2>/dev/null || true
+cmd appops set com.abhijeet.tvhome APP_AUTO_START allow 2>/dev/null || true
 appops write-settings 2>/dev/null || true
 # <existing> is the answer the get above printed: the services this set already had
-settings put secure enabled_accessibility_services '<existing>:com.gathin.tvhome/.InputKeyService'
+settings put secure enabled_accessibility_services '<existing>:com.abhijeet.tvhome/.InputKeyService'
 settings put secure accessibility_enabled 1
 ```
 
@@ -110,7 +110,7 @@ accessibility services from `enabled_accessibility_services`.
 To make the service persistent:
 1. Grant `WRITE_SECURE_SETTINGS`:
    ```bash
-   pm grant com.gathin.tvhome android.permission.WRITE_SECURE_SETTINGS
+   pm grant com.abhijeet.tvhome android.permission.WRITE_SECURE_SETTINGS
    ```
    (Or run `build-and-install.sh` with `RESTORE_KEY_SERVICES=1`).
 2. Set `restore_key_services` to `true` in `config.xml` or `"restore_key_services": true` in `config.json`.

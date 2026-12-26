@@ -53,7 +53,7 @@ Apply in small batches, with a screenshot between them (`tools/tv.py --screensho
 
 1. Disable everything above the "Launcher handover" block with `tools/disable.sh` (or `disable.ps1`).
 2. Set the clock screensaver, then run the full list again so setupwraith and dreamx go:
-   `tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.ClockDream'`.
+   `tools/tv.py 'settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream'`.
 3. Build and install the launcher. It disables launcherx once it owns Home:
    `launcher/build-and-install.sh` (or `.ps1`).
 4. Push this folder's [config.json](config.json): `tools/theme.sh examples/tcl-65qm8l-google-tv`.
@@ -82,7 +82,7 @@ the ones you don't use.
 - **The TV button** is the 4001 above. TCL's firmware hands it to Live TV's `GlobalKeyService`, which does nothing
   with it while Live TV is closed (its log says `isTvActivityOnStarted = false`); with no antenna it did nothing at
   all. `"4001:com.tcl.tv"` opens Live TV on its last input instead.
-- **The gear in every app**: `"83:com.gathin.tvhome/.QuickSettingsActivity"` opens the launcher's small settings
+- **The gear in every app**: `"83:com.abhijeet.tvhome/.QuickSettingsActivity"` opens the launcher's small settings
   panel over any app, rather than the TV's Settings. Without the key helper, `"settings_key_keycodes": [83]` with
   `"settings_key_panel": true` makes the gear work on Home only, and held Volume keeps its ramp.
 - **TCL tv+ in the Input panel**: the panel's Apps row had a TCL tv+ shortcut. Open the panel, go right to **+**,

@@ -3,7 +3,7 @@
 # Undo:    TV_HOST=<tv ip> tools/restore.sh examples/formuler-z10-neo/debloat.txt
 # Everything is DISABLED, not uninstalled. Comment out any line you want to keep.
 #
-# Tested: launcher (com.gathin.tvhome) already installed and set as Home.
+# Tested: launcher (com.abhijeet.tvhome) already installed and set as Home.
 # Freed storage allowing system updates. All disabled packages held across reboots.
 # Remote works on real remote with no key helper.
 #

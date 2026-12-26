@@ -45,7 +45,7 @@ front of you. This unit's answer is not a reason to skip that check.
 
 Order that stuck: disable `setupwraith` while `launcherx` still owned Home, then disable
 `launcherx`, then `set-home-activity`. `resolve-activity` for HOME and the focused app
-were both `com.gathin.tvhome/.MainActivity`. After a reboot the screen was Android's
+were both `com.abhijeet.tvhome/.MainActivity`. After a reboot the screen was Android's
 `FallbackHome` for a few seconds, then the new launcher. It did not open Live TV, so
 `boot_to_live_tv` was left unset. No key helper was turned on.
 

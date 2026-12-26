@@ -3,7 +3,7 @@
 Checked on one physical Android TV set-top box on 2026-10-21. The box already had
 a working replacement Home and owner-chosen package disables. This report covers
 an in-place update to upstream main
-[`3e996739`](https://github.com/Gathin23/cleanyourtv/commit/3e996739ce0b470b51c1c438bf5d0559d1c9e7eb),
+[`3e996739`](https://github.com/abhijeetprusty/CleanYourTV/commit/3e996739ce0b470b51c1c438bf5d0559d1c9e7eb),
 including a reboot. It does not supply a package-disable list or establish the
 initial carrier-launcher handover on factory firmware.
 
@@ -18,14 +18,14 @@ initial carrier-launcher handover on factory firmware.
 | Security patch | `2025-06-05` |
 
 The device and firmware details were previously shared in
-[discussion #254](https://github.com/Gathin23/cleanyourtv/discussions/254).
+[discussion #254](https://github.com/abhijeetprusty/CleanYourTV/discussions/254).
 Earlier launcher validation is recorded in
-[PR #412](https://github.com/Gathin23/cleanyourtv/pull/412); the checks below
+[PR #412](https://github.com/abhijeetprusty/CleanYourTV/pull/412); the checks below
 describe the newer, unmodified upstream application source.
 
 ## Carrier-update takeover during earlier setup
 
-As recorded in [discussion #254](https://github.com/Gathin23/cleanyourtv/discussions/254),
+As recorded in [discussion #254](https://github.com/abhijeetprusty/CleanYourTV/discussions/254),
 the carrier update installed DIRECTV interface `34.4.9.255`, took back the Home
 preference and restarted the box after earlier Home/reboot checks had passed.
 The observed updater and installer were `com.att.ngc.swdl.service` and
@@ -50,7 +50,7 @@ is safe to disable.
 
 The launcher's app source and resources were byte-for-byte upstream. Only the
 local `versionCode` was raised above the previously installed build, and the
-existing signing key was retained. The package stayed `com.gathin.tvhome`;
+existing signing key was retained. The package stayed `com.abhijeet.tvhome`;
 there was no uninstall or app-data reset. No unmerged performance PR or local launcher
 fix was carried into this build.
 
@@ -91,7 +91,7 @@ accessibility key service or new remote-button mapping was enabled in this run.
 - With VLC in front, an artificial `RUNNING_LOW` memory-trim notification was
   sent to the launcher. Home returned with its tiles. This
   checks the recovery path, not natural memory-pressure performance.
-- After reboot, Home still resolved to `com.gathin.tvhome/.MainActivity`.
+- After reboot, Home still resolved to `com.abhijeet.tvhome/.MainActivity`.
   The installed APK matched the signed build, the external theme and disabled
   package set were unchanged, and the crash buffer had no launcher crash.
 

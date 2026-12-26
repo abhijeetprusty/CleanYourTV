@@ -50,7 +50,7 @@ its Home shortcut in the launcher instead.
 
 ## Launcher
 
-The reference launcher runs as Home (`com.gathin.tvhome`), with a six-app dock and the stock
+The reference launcher runs as Home (`com.abhijeet.tvhome`), with a six-app dock and the stock
 `com.google.android.tvlauncher` disabled. The launcher's App library can be
 used as a Home visibility picker if wanted.
 

@@ -39,7 +39,7 @@ keycode, not scancode:
 `config.json` here sets the gear (`settings_key_keycodes` `[83]`), which needs `HOME_KEY_SERVICE=1` on
 `launcher/build-and-install.sh`. The tested set also remapped the others with `app_keys` and
 `INPUT_KEY_SERVICE=1`: `284:input:com.mediatek.tvinput/.hdmi.HDMIInputService/HW5` (HDMI 2), `288` and
-`191`/`409` to other apps, and `178:com.gathin.tvhome/.InputsRequestActivity` with `handle_view_inputs`
+`191`/`409` to other apps, and `178:com.abhijeet.tvhome/.InputsRequestActivity` with `handle_view_inputs`
 true for the launcher's Inputs menu, keeping the vendor picker on
 `hold:178:com.smartdevice.dailyshortcut/.ui.MainActivity`. The profile chooser lives inside launcherx and
 cannot be reached with it disabled: the TV Settings account page hangs on a spinner without it.

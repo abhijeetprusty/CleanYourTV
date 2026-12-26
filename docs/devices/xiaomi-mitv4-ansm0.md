@@ -136,7 +136,7 @@ What sticks on this build:
 
 ## MiTV4 / pulpfiction (Android 6.0.1, build 9.1.8.2318)
 
-From [@hankzty's report in #2646](https://github.com/Gathin23/cleanyourtv/issues/2646):
+From [@hankzty's report in #2646](https://github.com/abhijeetprusty/CleanYourTV/issues/2646):
 China-market Xiaomi MiTV4, device and board `pulpfiction`, Amlogic, Android 6.0.1
 (API 23), firmware `9.1.8.2318`. This is a different platform from `xmen` above.
 The CleanYourTV launcher was not tested; this repo's launcher requires API 26.

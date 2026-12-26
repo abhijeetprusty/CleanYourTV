@@ -11,7 +11,7 @@ this folder's `debloat.txt` unchanged, so this report does not validate every en
 - The stock Home was `com.google.android.tvlauncher/.MainActivity`.
   The reference launcher 3.5 built from source, installed successfully and became Home.
   After reboot, both the resolved Home component and the focused window were
-  `com.gathin.tvhome/.MainActivity`.
+  `com.abhijeet.tvhome/.MainActivity`.
 - Disabled-package state was read back after reboot. Wi-Fi and the remote continued working.
   The launcher showed the selected dock apps, navigated between the dock and app grid,
   opened the HDMI/AV/Live TV input dropdown, opened TV Settings and returned Home.
@@ -66,9 +66,9 @@ already disabled before the session).
 - The stock Home was `com.google.android.tvlauncher/.MainActivity`. The reference launcher 3.7,
   built from source, was installed with `launcher/build-and-install.ps1` and became Home. After
   reboot both the resolved Home component and the focused window were
-  `com.gathin.tvhome/.MainActivity`; the older `com.google.android.leanbacklauncher` was disabled
+  `com.abhijeet.tvhome/.MainActivity`; the older `com.google.android.leanbacklauncher` was disabled
   after that handover.
-- The system screensaver was pointed at `com.gathin.tvhome/.ClockDream` before
+- The system screensaver was pointed at `com.abhijeet.tvhome/.ClockDream` before
   `com.google.android.backdrop` was disabled; the clock dream was seen on screen.
 - Disabled-package state was read back after reboot and every package listed below stayed
   disabled. Wi-Fi and the remote continued working.

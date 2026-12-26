@@ -10,7 +10,7 @@ def no_trace(path):
 
 class RunNameTest(unittest.TestCase):
     def names(self, *paths):
-        return [name for name, _ in trace_report.measure(list(paths), "com.gathin.tvhome", no_trace)]
+        return [name for name, _ in trace_report.measure(list(paths), "com.abhijeet.tvhome", no_trace)]
 
     def test_pftrace_drops_the_extension(self):
         self.assertEqual(self.names("traces/home-1.pftrace"), ["home-1"])

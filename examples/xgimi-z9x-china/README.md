@@ -38,7 +38,7 @@ symptom and the way back are in
    again after each session. Deep standby drops the TCP connection after about 70 seconds; run
    `adb connect` again.
 2. **`set-home-activity` is not enough.** With `com.xgimi.home` still enabled,
-   `cmd package set-home-activity --user 0 com.gathin.tvhome/.MainActivity` prints `Success` but
+   `cmd package set-home-activity --user 0 com.abhijeet.tvhome/.MainActivity` prints `Success` but
    writes a preferred activity with `mAlways=false`. HOME then opens
    `com.xgimi.xgimiframeworkui/.resolver.ResolverActivity` (打开方式: 极米桌面 / 主屏幕). Choosing
    始终 in that dialog did not stick. The fix is the install script with
@@ -56,7 +56,7 @@ symptom and the way back are in
    them.
 6. **Voice and OTA** are commented out of the default list. The author's unit disables them by
    choice (uncomment to match).
-7. **`cmd package compile -m speed -f com.gathin.tvhome`** fails on this firmware during
+7. **`cmd package compile -m speed -f com.abhijeet.tvhome`** fails on this firmware during
    `launcher/build-and-install.sh`. The install and Home handover still succeed; the failure is
    harmless.
 
@@ -146,5 +146,5 @@ tools\restore.ps1 -TvHost <tv ip> examples\xgimi-z9x-china\debloat.txt -Stock co
 
 The Undo line in `debloat.txt` passes the same `com.xgimi.home`. After restore, `stock_home_redirect`
 and `HomeKeyService` may still send the stock home screen back to the new launcher; drop
-`com.gathin.tvhome/.HomeKeyService` from `enabled_accessibility_services`, or uninstall the
+`com.abhijeet.tvhome/.HomeKeyService` from `enabled_accessibility_services`, or uninstall the
 launcher, if you want the stock home to stay in front.

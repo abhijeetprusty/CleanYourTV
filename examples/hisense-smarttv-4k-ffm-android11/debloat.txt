@@ -162,7 +162,7 @@
 #   no kernel repeat, so the ramp is Android's own key repeat.
 # - INPUT_KEY_SERVICE=1 with app_keys 83:com.android.tv.settings made the gear work everywhere, but a held volume
 #   then stepped once per press. consume_volume_keys did not bring the repeat back: `dumpsys audio` showed every
-#   adjustSuggestedStreamVolume from android/WindowManager and none from com.gathin.tvhome, so the helper never saw
+#   adjustSuggestedStreamVolume from android/WindowManager and none from com.abhijeet.tvhome, so the helper never saw
 #   the volume key. key_filter false brought the ramp back and the gear went dead again.
 # - Standby with an app in front killed the launcher and its helper, but left the helper on the enabled list, under
 #   `Crashed services`, so restore_key_services saw nothing missing (docs/TROUBLESHOOTING.md, "Accessibility helper

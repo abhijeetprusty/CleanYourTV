@@ -36,7 +36,7 @@
 # ---- Launcher --------------------------------------------------------------------------------
 # com.google.android.tvlauncher holds HOME with priority 2 on this firmware and must be disabled
 # before "cmd package set-home-activity" takes effect; the command prints Success either way.
-# Launcher config: /sdcard/Android/data/com.gathin.tvhome/files/config.json (no rebuild needed).
+# Launcher config: /sdcard/Android/data/com.abhijeet.tvhome/files/config.json (no rebuild needed).
 #
 # ---- RAM -------------------------------------------------------------------------------------
 # Kernel 3.10 exposes MemTotal, MemFree, Buffers and Cached but no MemAvailable, so any stats line
@@ -74,7 +74,7 @@
 # V8-T658T01-LF1V602, build OTT1.180130.001), a week after a list based on
 # examples/tcl-50dp660/debloat.txt: com.google.android.tvlauncher, com.tcl.partnercustomizer,
 # android.autoinstalls.config.tcl.device and two of the three PERSISTENT packages disabled,
-# com.gathin.tvhome Home, and one control reboot passed.
+# com.abhijeet.tvhome Home, and one control reboot passed.
 # Then a spontaneous reboot came up in the first-run wizard. The language choice works, and
 # after a minute or two the screen is black with only power working, on every power cycle;
 # 5555 refuses. The set is not bricked: with the stock launcher disabled the wizard has no Home
@@ -86,7 +86,7 @@
 # the key helper filtering Home presses, plus home_long_press_home. user_setup_complete and
 # adb_enabled stay 1. Disabling the PERSISTENT packages buys nothing here anyway - see the note
 # at the bottom of the list.
-# Report: https://github.com/Gathin23/cleanyourtv/issues/4071
+# Report: https://github.com/abhijeetprusty/CleanYourTV/issues/4071
 #
 # ---- Audio jack ------------------------------------------------------------------------------
 # After a power cut the set keeps playing through the internal speakers with the 3.5 mm plug in.

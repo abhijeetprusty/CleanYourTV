@@ -14,7 +14,7 @@
 #
 # Tested 2026-11-08 (Taiwan unit), in batches with a screenshot after each and a reboot after the last: the packages
 # this list applies, the two the firmware already had off and the stock launcher stayed disabled after the reboot
-# (the firmware re-enables nothing), Home came up on com.gathin.tvhome straight from boot (no Live TV at power-on), HDMI
+# (the firmware re-enables nothing), Home came up on com.abhijeet.tvhome straight from boot (no Live TV at power-on), HDMI
 # switching from the launcher's Inputs menu worked, Chromecast casting from the YouTube phone app still worked with
 # setupwraith disabled.
 # Remote (BLE, vendor 0x1d5a product 0xc580): gear = keycode 83 (KEYCODE_NOTIFICATION, HID 0x0c009f),
@@ -75,7 +75,7 @@ com.google.android.tungsten.setupwraith
 
 # Batch 5: ambient mode screensaver (owner opted out). Point the screensaver at the launcher's clock first,
 # which drifts across the screen (OLED panel):
-#   settings put secure screensaver_components com.gathin.tvhome/.ClockDream
-#   settings put secure screensaver_default_component com.gathin.tvhome/.ClockDream
+#   settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream
+#   settings put secure screensaver_default_component com.abhijeet.tvhome/.ClockDream
 # Before: both were com.google.android.apps.tv.dreamx/.service.Backdrop (put them back if you restore).
 com.google.android.apps.tv.dreamx

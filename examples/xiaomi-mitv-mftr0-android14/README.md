@@ -23,14 +23,14 @@ cd launcher
 ./gradlew assembleRelease -PlauncherApplicationId=com.ts.launcher
 # then push app/build/outputs/apk/release/app-release.apk and install it, e.g.
 #   tools/tv.py 'pm install -r /data/local/tmp/tvhome.apk'
-# its HOME component is com.ts.launcher/com.gathin.tvhome.MainActivity
+# its HOME component is com.ts.launcher/com.abhijeet.tvhome.MainActivity
 cmd package query-activities --brief -a android.intent.action.MAIN -c android.intent.category.HOME
 pm disable-user --user 0 com.mitv.tvhome
 sync                       # let the state land before rebooting
 ```
 
-HOME then resolves to `com.ts.launcher/com.gathin.tvhome.MainActivity`, and still does after a reboot. The
-same APK under its default `com.gathin.tvhome` falls to `com.xiaomi.mitv.settings/.entry.FallbackHome` with
+HOME then resolves to `com.ts.launcher/com.abhijeet.tvhome.MainActivity`, and still does after a reboot. The
+same APK under its default `com.abhijeet.tvhome` falls to `com.xiaomi.mitv.settings/.entry.FallbackHome` with
 a black picture, so the identity is part of the recipe, not a preference.
 
 Two things that cost time here:
@@ -38,19 +38,19 @@ Two things that cost time here:
 - **Wait before rebooting.** `pm disable-user` returns before PackageManager writes the state down; a reboot
   inside that window brings PatchWall back and looks like the firmware re-enabling it. `sync` plus 15-30 s
   was enough.
-- **`tools/theme.sh` cannot push a theme to this identity.** It hardcodes `com.gathin.tvhome` for the files
+- **`tools/theme.sh` cannot push a theme to this identity.** It hardcodes `com.abhijeet.tvhome` for the files
   directory, the `ThemeProvider` authority and the restart, so a launcher installed under `com.ts.launcher`
   gets the files in a directory it never reads and no restart. Until that is fixed, push by hand:
 
   ```shell
   adb push themes/<name>/config.json /sdcard/Android/data/com.ts.launcher/files/config.json
   tools/tv.py 'am force-stop com.ts.launcher'
-  tools/tv.py 'am start -W -a android.intent.action.MAIN -c android.intent.category.HOME -n com.ts.launcher/com.gathin.tvhome.MainActivity'
+  tools/tv.py 'am start -W -a android.intent.action.MAIN -c android.intent.category.HOME -n com.ts.launcher/com.abhijeet.tvhome.MainActivity'
   ```
 
   `launcher/build-and-install.sh` has the same assumption in its start/verify steps (`am force-stop`, the
   `am start -n`, the `set-home-activity` line and its `Home now resolves to ...` check all name
-  `com.gathin.tvhome`), so on this set the handover was done by hand with the commands above.
+  `com.abhijeet.tvhome`), so on this set the handover was done by hand with the commands above.
 
 ## Inputs: the rows need `input_action` and the port numbers
 

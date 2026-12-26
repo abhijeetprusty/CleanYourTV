@@ -1,7 +1,7 @@
 # TCL 40S330 (Android product BeyondTV5, device BeyondTV; North America, Realtek RTD2851 / rtd285o, TCL-NA-RT2851-S1),
 # Android TV 9 (API 28), build PPR1.180610.011 AP14, software V8-R851T10-LF1V112, security patch 2021-09-05.
 # Status: applied 2026-11-25 in three batches with tools/disable.sh and a screenshot after each, then rebooted:
-# every package below stayed disabled, the TV powered on straight into CleanYourTV (com.gathin.tvhome), Wi-Fi
+# every package below stayed disabled, the TV powered on straight into CleanYourTV (com.abhijeet.tvhome), Wi-Fi
 # came back on its own and the D-pad worked (no arrow-key lock on this build). Lived with daily since, nothing
 # re-enabled. Started from examples/tcl-32s334 (same BeyondTV5 platform, older build AP13).
 #

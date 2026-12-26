@@ -31,7 +31,7 @@ tools\theme.ps1 -TvHost <tv ip> examples\homatics-dongle-r-4k
 `EvoBlackListAppsFun` HOME-app uninstaller, but its gate (`i0()` / `o0()`) only runs for `Build.PRODUCT`
 values `SEI500L`, `SEI700L`, `SEI700CAR`, `SEI700CR`, `SEI700PA`, `SEI700PR` or `SEI700CLARO`, or when a
 TiVo retail/MSO property is set. This dongle is `SEI700DHM` with none of those properties, and
-`com.gathin.tvhome` remained installed and Home across the reboot.
+`com.abhijeet.tvhome` remained installed and Home across the reboot.
 
 **ADB on this dongle.** Wireless debugging is encrypted and uses a changing port: pair once with Google's
 `adb`, connect to the port on the main Wireless debugging screen, and point `TV_ADB_BINARY` at `adb.exe` with

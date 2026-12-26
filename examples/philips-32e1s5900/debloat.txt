@@ -37,12 +37,12 @@
 # group were applied after that reboot and are screenshot-checked but NOT yet reboot-checked.
 #
 # 2026-12-22, LATER THE SAME EVENING - why com.dangbeimarket below carries a warning: while this list
-# was applied, 当贝市场's own app manager sent ACTION_DELETE for com.gathin.tvhome (uid 10050). The set
+# was applied, 当贝市场's own app manager sent ACTION_DELETE for com.abhijeet.tvhome (uid 10050). The set
 # was left with no Home at all: FallbackHome, black screen, "User unlocked but no home", and every
 # `adb install` / `pm install` hung on the commit step until the TV was rebooted. Recovery that worked:
 #   pm enable --user 0 com.bestv.ott ; adb reboot ; adb install -r <launcher.apk> ;
-#   cmd package set-home-activity com.gathin.tvhome/.MainActivity ; pm disable-user --user 0 com.bestv.ott
-# The theme files under /sdcard/Android/data/com.gathin.tvhome/ go with the uninstall, so the theme has
+#   cmd package set-home-activity com.abhijeet.tvhome/.MainActivity ; pm disable-user --user 0 com.bestv.ott
+# The theme files under /sdcard/Android/data/com.abhijeet.tvhome/ go with the uninstall, so the theme has
 # to be pushed again afterwards.
 
 # Telemetry, promotion and BestV background services

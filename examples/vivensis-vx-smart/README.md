@@ -11,13 +11,13 @@
    `com.vivensis.launcher` contains both the stock launcher (`LauncherActivity`) and the satellite TV player (`TvActivity`), as well as the `BOOT_COMPLETED` tuner initialization receiver (`TunerInputController$IntentReceiver`). Leave it enabled and pass `STOCK_LAUNCHER=none` to `launcher/build-and-install.sh`.
 
 2. **Holding Home across reboots (`stock_home_redirect` + `HOME_KEY_SERVICE=1`):**
-   On reboot, the firmware restores `com.vivensis.launcher/com.skyworthdigital.launcher.LauncherActivity` as the default Home activity. Setting `"stock_home_redirect": "com.vivensis.launcher"`, `"home_long_press_home": true` and `"restore_key_services": true` in `examples/vivensis-vx-smart/config.json` (or `launcher/app/src/main/res/values/config.xml`) with `HOME_KEY_SERVICE=1 RESTORE_KEY_SERVICES=1` redirects `LauncherActivity` and the remote's Home button straight to `com.gathin.tvhome`, while leaving `TvActivity` (Live TV) untouched.
+   On reboot, the firmware restores `com.vivensis.launcher/com.skyworthdigital.launcher.LauncherActivity` as the default Home activity. Setting `"stock_home_redirect": "com.vivensis.launcher"`, `"home_long_press_home": true` and `"restore_key_services": true` in `examples/vivensis-vx-smart/config.json` (or `launcher/app/src/main/res/values/config.xml`) with `HOME_KEY_SERVICE=1 RESTORE_KEY_SERVICES=1` redirects `LauncherActivity` and the remote's Home button straight to `com.abhijeet.tvhome`, while leaving `TvActivity` (Live TV) untouched.
 
 3. **Adopted USB storage (`/mnt/expand/`) drops Home at boot:**
-   If the box has a USB flash drive formatted as internal/adopted storage, Android installs new APKs onto `/mnt/expand/<uuid>/` by default. Because the USB drive mounts ~13 seconds after `PackageManagerService` and `AccessibilityManagerService` start at boot, Android logs `Removing dangling preferred activity: ComponentInfo{com.gathin.tvhome/com.gathin.tvhome.MainActivity}` and unbinds `HomeKeyService` on every reboot.
-   - Move `com.gathin.tvhome` to internal flash storage (`/data/app`) after installing:
+   If the box has a USB flash drive formatted as internal/adopted storage, Android installs new APKs onto `/mnt/expand/<uuid>/` by default. Because the USB drive mounts ~13 seconds after `PackageManagerService` and `AccessibilityManagerService` start at boot, Android logs `Removing dangling preferred activity: ComponentInfo{com.abhijeet.tvhome/com.abhijeet.tvhome.MainActivity}` and unbinds `HomeKeyService` on every reboot.
+   - Move `com.abhijeet.tvhome` to internal flash storage (`/data/app`) after installing:
      ```bash
-     TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm move-package com.gathin.tvhome internal'
+     TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py 'pm move-package com.abhijeet.tvhome internal'
      ```
 
 ## Apply & Undo

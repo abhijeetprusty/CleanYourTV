@@ -89,7 +89,7 @@ com.google.android.tungsten.setupwraith
 
 # Batch 6: Google's ambient screensaver, after screensaver_components and screensaver_default_component were
 # set to another screensaver (both were com.google.android.apps.tv.dreamx/.service.Backdrop): on this unit the
-# launcher's com.gathin.tvhome/.ClockDream first, now the koi-pond add-on (io.github.nottoobright.koipond/.PondDream).
+# launcher's com.abhijeet.tvhome/.ClockDream first, now the koi-pond add-on (io.github.nottoobright.koipond/.PondDream).
 # Leave it enabled if Google's screensaver stays the one in use.
 com.google.android.apps.tv.dreamx
 

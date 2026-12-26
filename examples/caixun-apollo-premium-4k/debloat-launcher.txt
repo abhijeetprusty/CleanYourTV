@@ -8,7 +8,7 @@
 #          TV_HOST=<tv ip> STOCK_LAUNCHER=com.google.android.apps.tv.launcherx launcher/build-and-install.sh
 # Undo:    TV_HOST=<tv ip> tools/restore.sh examples/caixun-apollo-premium-4k/debloat-launcher.txt com.google.android.apps.tv.launcherx
 #
-# Status: applied 2026-12-16 after debloat.txt, then the launcher; after a reboot Home resolves to com.gathin.tvhome
+# Status: applied 2026-12-16 after debloat.txt, then the launcher; after a reboot Home resolves to com.abhijeet.tvhome
 # (mFocusedApp), no recovery screen, Wi-Fi and ADB back on their own. Phone casting and the remote's app buttons
 # were not tested yet on this unit.
 

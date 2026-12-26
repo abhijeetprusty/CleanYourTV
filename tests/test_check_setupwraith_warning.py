@@ -22,7 +22,7 @@ from test_drift_check import FAKE_TV  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 STOCK = "com.google.android.tvlauncher"
-CUSTOM = "com.gathin.tvhome"
+CUSTOM = "com.abhijeet.tvhome"
 SETUPWRAITH = "com.google.android.tungsten.setupwraith"
 RECOVERY = f"{SETUPWRAITH}/.RecoveryActivity"
 

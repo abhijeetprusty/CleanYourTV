@@ -154,7 +154,7 @@ blaming the tuner.
 ## Module cards and the card prompt
 
 Nothing about module cards was observed on this set in this pass; the mechanism is the repository's,
-not Sharp's. With `module_cards` on (the default), an app that declares a `com.gathin.tvhome.card`
+not Sharp's. With `module_cards` on (the default), an app that declares a `com.abhijeet.tvhome.card`
 meta-data on an activity that also carries a `MAIN` + `DOCK_CARD` filter is offered **once** as a card
 and the owner answers Show or Hide on the TV; a Hide is remembered. The decision is keyed on package +
 signer digest + folded label (`Cards.java:312`-`:317`, [`card.md`](../specs/card.md), "Launcher behaviour" items 3-5), so it

@@ -5,8 +5,8 @@ from unittest import mock
 from tools import bench
 
 
-COMPONENT = "com.gathin.tvhome/.MainActivity"
-PACKAGE = "com.gathin.tvhome"
+COMPONENT = "com.abhijeet.tvhome/.MainActivity"
+PACKAGE = "com.abhijeet.tvhome"
 OTHER = "com.android.tv.settings/.MainSettings"
 HEADER = "Flags,IntendedVsync,SyncQueued,FrameCompleted"
 

@@ -11,7 +11,7 @@
 # com.android.tv.settings/.system.FallbackHome answer HOME.
 # Tested on one set on 5 Nov 2026, the same day and through one reboot, not a multi-day soak. Disabled in two
 # batches with a screenshot between them; every package stayed disabled through the reboot. Then
-# launcher/build-and-install.sh set com.gathin.tvhome as Home (mFocusedApp checked, also after the reboot) and
+# launcher/build-and-install.sh set com.abhijeet.tvhome as Home (mFocusedApp checked, also after the reboot) and
 # tools/theme.sh pushed config.json. The remote's buttons were pressed on the real remote and worked.
 #
 # KEEP: Google Assistant (com.google.android.katniss), Prime Video, com.homwee.dmt.upgrade and com.homwee.upgrade

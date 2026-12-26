@@ -1,14 +1,14 @@
 <div dir="rtl" lang="he" align="right">
 
-<p align="center"><a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/Gathin23/cleanyourtv/main/docs/banner.png" alt="CleanYourTV — מסך בית נקי מפרסומות לטלוויזיה" width="800"></a></p>
+<p align="center"><a href="https://cleanyour.tv"><img src="https://raw.githubusercontent.com/abhijeetprusty/CleanYourTV/main/docs/banner.png" alt="CleanYourTV — מסך בית נקי מפרסומות לטלוויזיה" width="800"></a></p>
 
 <p align="center" dir="ltr"><a href="README.md">English</a> · <strong lang="he" dir="rtl">עברית</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">正體中文</a> · <a href="README.vi.md">Tiếng Việt</a> · <a href="README.ja.md">日本語</a> · <a href="README.it.md">Italiano</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.nl.md">Nederlands</a> · <a href="README.de.md">Deutsch</a> · <a href="README.uk.md">Українська</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.uz.md">Oʻzbekcha</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <a href="README.el.md">Ελληνικά</a> · <a href="README.th.md">ภาษาไทย</a> · <a href="README.bn.md">বাংলা</a> · <a href="README.hu.md">Magyar</a> · <a href="README.fa.md" lang="fa" dir="rtl">فارسی</a></p>
 
 <p align="center">
-  <a href="https://github.com/Gathin23/cleanyourtv/stargazers"><img src="https://img.shields.io/github/stars/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="כוכבים ב־GitHub"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3AGathin23%2Fcleanyourtv%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="בקשות מיזוג שהתקבלו"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/network/members"><img src="https://img.shields.io/github/forks/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="פיצולים"></a>
-  <a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://img.shields.io/github/contributors/Gathin23/cleanyourtv?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="תורמים"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/stargazers"><img src="https://img.shields.io/github/stars/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="כוכבים ב־GitHub"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/pulls?q=is%3Amerged"><img src="https://img.shields.io/github/issues-search?query=repo%3Aabhijeetprusty%2FCleanYourTV%20is%3Apr%20is%3Amerged&style=flat&cacheSeconds=1800&label=merged%20PRs&color=cfffcf&labelColor=15181e" alt="בקשות מיזוג שהתקבלו"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/network/members"><img src="https://img.shields.io/github/forks/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="פיצולים"></a>
+  <a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://img.shields.io/github/contributors/abhijeetprusty/CleanYourTV?style=flat&cacheSeconds=1800&color=cfffcf&labelColor=15181e" alt="תורמים"></a>
   <a href="https://buymeacoffee.com/gathint"><img src="https://img.shields.io/badge/support-%E2%9D%A4-ff5e8a?style=flat&labelColor=15181e" alt="תמיכה בפרויקט"></a>
   <a href="https://www.producthunt.com/products/cleanyourtv"><img src="https://img.shields.io/badge/Product%20Hunt-upvote%20%E2%96%B2-da552f?style=flat&logo=producthunt&logoColor=white&labelColor=15181e" alt="CleanYourTV ב־Product Hunt"></a>
 </p>
@@ -26,7 +26,7 @@
 | **טלפון או מחשב בלי עוזר קוד** | [אפליקציות הקהילה](https://cleanyour.tv/app) לטלפוני Android, ל־Mac ול־Windows. |
 | **רוצים לראות את התוצאה קודם** | [מה מקבלים](#מה-מקבלים) — צילומי מסך של מסך הבית החדש. |
 
-האתר הרשמי הוא [cleanyour.tv](https://cleanyour.tv), לצד המאגר הזה. האתרים cleanyourtv.com ו־clean-your-tv.net אינם קשורים לפרויקט, והוא אינו מפרסם אפליקציה בחנויות האפליקציות. [פרטים](https://github.com/Gathin23/cleanyourtv/issues/1004)
+האתר הרשמי הוא [cleanyour.tv](https://cleanyour.tv), לצד המאגר הזה. האתרים cleanyourtv.com ו־clean-your-tv.net אינם קשורים לפרויקט, והוא אינו מפרסם אפליקציה בחנויות האפליקציות. [פרטים](https://github.com/abhijeetprusty/CleanYourTV/issues/1004)
 
 [איך זה עובד](#איך-זה-עובד) · [התחלה מהירה](#התחלה-מהירה) · [מה מקבלים](#מה-מקבלים) · [טלוויזיות נתמכות](#טלוויזיות-נתמכות) · [התקנה ידנית](#התקנה-ידנית) · [מסך הבית](#מסך-הבית) · [שחזור](#שחזור-הטלוויזיה) · [עדכוני קושחה](#אחרי-עדכון-קושחה) · [שאלות נפוצות](#שאלות-נפוצות) · [תרומה לפרויקט](#תרומה-לפרויקט)
 
@@ -49,7 +49,7 @@
 | איפה | מה עושים |
 |---:|---:|
 | **1. בטלוויזיה** | נכנסים להגדרות, להעדפות המכשיר ואז ל״מידע״. לוחצים 7 פעמים על OK בשורה ״מספר Build״, חוזרים לאפשרויות למפתחים ומפעילים ניפוי שגיאות ב־USB. אם יש מתג לניפוי שגיאות דרך הרשת או ADB, מפעילים גם אותו. משאירים את הטלוויזיה דולקת. |
-| **2. במחשב** | משכפלים את המאגר באמצעות <code dir="ltr">git clone https://github.com/Gathin23/cleanyourtv</code>, פותחים את התיקייה בעוזר הקוד, מדביקים את תוכן [PROMPT.md](PROMPT.md) ומציינים את דגם הטלוויזיה. |
+| **2. במחשב** | משכפלים את המאגר באמצעות <code dir="ltr">git clone https://github.com/abhijeetprusty/CleanYourTV</code>, פותחים את התיקייה בעוזר הקוד, מדביקים את תוכן [PROMPT.md](PROMPT.md) ומציינים את דגם הטלוויזיה. |
 | **3. במהלך ההתקנה** | מאשרים את בקשת ניפוי השגיאות בטלוויזיה ובוחרים אילו אפליקציות להשאיר, מה יוצג בשורת המועדפים ובאיזה סדר, ואם להשאיר את העוזר הקולי, Chromecast ועדכוני הקושחה. |
 
 חשוב לשכפל את המאגר כדי שעוזר הקוד ישתמש בסקריפטים הקיימים, <code dir="ltr">tools/disable.sh</code> ו־<code dir="ltr">launcher/build-and-install.sh</code>. הם כוללים גיבוי, בדיקה שמסך הבית נשאר זמין ותיעוד לשחזור. העוזר מגבה, משבית, בונה ומתקין, ובודק את השלבים בעזרת צילומי מסך מהטלוויזיה.
@@ -365,7 +365,7 @@ ADB ברשת ביציאה 5555 אינו מוצפן. בחלק מהטלוויזי�
 <details>
 <summary>יש תמיכה ב־AirPlay?</summary>
 
-הפרויקט אינו כולל שרת AirPlay. ‏Chromecast המובנה נשאר זמין לטלפוני Android. ל־iPhone אפשר להשתמש ב־[android-airplay-server](https://github.com/jqssun/android-airplay-server). [סקריפט התקנה מוצע](https://github.com/Gathin23/cleanyourtv/pull/84)
+הפרויקט אינו כולל שרת AirPlay. ‏Chromecast המובנה נשאר זמין לטלפוני Android. ל־iPhone אפשר להשתמש ב־[android-airplay-server](https://github.com/jqssun/android-airplay-server). [סקריפט התקנה מוצע](https://github.com/abhijeetprusty/CleanYourTV/pull/84)
 
 </details>
 
@@ -388,12 +388,12 @@ ADB ברשת ביציאה 5555 אינו מוצפן. בחלק מהטלוויזי�
 
 [מדריך תרומה ובדיקות](CONTRIBUTING.md) · [הנחיות לעוזרי קוד](AGENTS.md)
 
-<a href="https://github.com/Gathin23/cleanyourtv/graphs/contributors"><img src="https://contrib.rocks/image?repo=Gathin23/cleanyourtv&columns=16&max=400" alt="התורמים לפרויקט"></a>
+<a href="https://github.com/abhijeetprusty/CleanYourTV/graphs/contributors"><img src="https://contrib.rocks/image?repo=abhijeetprusty/CleanYourTV&columns=16&max=400" alt="התורמים לפרויקט"></a>
 
 <details>
 <summary>היסטוריית הכוכבים ב־GitHub</summary>
 
-<a href="https://star-history.com/#Gathin23/cleanyourtv&Date"><img src="https://api.star-history.com/svg?repos=Gathin23/cleanyourtv&type=Date" alt="תרשים היסטוריית הכוכבים" width="640"></a>
+<a href="https://star-history.com/#abhijeetprusty/CleanYourTV&Date"><img src="https://api.star-history.com/svg?repos=abhijeetprusty/CleanYourTV&type=Date" alt="תרשים היסטוריית הכוכבים" width="640"></a>
 
 </details>
 
@@ -401,9 +401,9 @@ ADB ברשת ביציאה 5555 אינו מוצפן. בחלק מהטלוויזי�
 
 | נושא | איפה פונים |
 |---:|---:|
-| שאלות על הטלוויזיה | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
+| שאלות על הטלוויזיה | [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions) |
 | עיתונות ופניות | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| בעיות אבטחה | מדווחים בפרטי דרך [לשונית האבטחה](https://github.com/Gathin23/cleanyourtv/security), לפי [SECURITY.md](SECURITY.md). |
+| בעיות אבטחה | מדווחים בפרטי דרך [לשונית האבטחה](https://github.com/abhijeetprusty/CleanYourTV/security), לפי [SECURITY.md](SECURITY.md). |
 
 ## תנאי שימוש
 

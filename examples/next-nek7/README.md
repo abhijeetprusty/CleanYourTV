@@ -61,7 +61,7 @@ So turning that stub off costs nothing, and it is not a way back. With both stoc
 only recovery path, and it works:
 
 ```bash
-adb shell pm enable --user 0 com.gathin.tvhome
+adb shell pm enable --user 0 com.abhijeet.tvhome
 adb shell am start -a android.intent.action.MAIN -c android.intent.category.HOME
 ```
 
@@ -77,7 +77,7 @@ default, it costs nothing until it is needed, then it draws an app grid instead 
 
 ```bash
 adb install just-a-launcher.apk
-# leave com.gathin.tvhome as the default Home; the fallback only runs if that one is gone
+# leave com.abhijeet.tvhome as the default Home; the fallback only runs if that one is gone
 adb uninstall tw.hungmi.justalauncher   # to remove it again
 ```
 

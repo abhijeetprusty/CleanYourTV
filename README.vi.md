@@ -53,7 +53,7 @@ Bạn cần một máy tính nối cùng mạng với TV và một trợ lý l�
 | Bước | Làm gì |
 |---|---|
 | 1. Trên TV | Vào **Cài đặt → Hệ thống (hoặc Tuỳ chọn thiết bị) → Giới thiệu**, bấm OK bảy lần vào mục **Bản dựng / Build**, quay lại mở **Tuỳ chọn nhà phát triển** và bật **USB debugging**. Nếu có thêm công tắc gỡ lỗi mạng / ADB thì bật luôn. Tên menu khác nhau tuỳ máy. |
-| 2. Trên máy tính | Sao chép kho lưu trữ và mở thư mục đó trong trợ lý (`git clone https://github.com/Gathin23/cleanyourtv`), rồi dán nội dung [`PROMPT.md`](PROMPT.md) cho trợ lý và điền model TV của bạn. |
+| 2. Trên máy tính | Sao chép kho lưu trữ và mở thư mục đó trong trợ lý (`git clone https://github.com/abhijeetprusty/CleanYourTV`), rồi dán nội dung [`PROMPT.md`](PROMPT.md) cho trợ lý và điền model TV của bạn. |
 | 3. Trả lời trợ lý | Bấm **Allow** khi TV hỏi cho phép gỡ lỗi, rồi cho trợ lý biết bạn hay dùng ứng dụng nào, muốn để app nào trên thanh dock, có giữ trợ lý giọng nói, Chromecast và cập nhật hệ thống hay không. |
 | 4. Kiểm tra | Làm theo hướng dẫn để sao lưu, dọn dẹp và cài đặt, rồi thử mở ứng dụng, nút remote, chuyển nguồn HDMI và cách khôi phục. |
 
@@ -178,7 +178,7 @@ trước khi tắt; `tools/disable.sh` không tạo bản sao lưu đó.
 
 ### 3. Build và cài launcher
 
-Launcher viết bằng Java và AndroidX RecyclerView, tên gói `com.gathin.tvhome`. Cần JDK 17, Android SDK Platform 34 và
+Launcher viết bằng Java và AndroidX RecyclerView, tên gói `com.abhijeet.tvhome`. Cần JDK 17, Android SDK Platform 34 và
 Build Tools 34.0.0. Trên macOS:
 
 ```bash
@@ -261,9 +261,9 @@ Các lệnh ADB dưới đây dùng đường dẫn venv của macOS/Linux; trê
 `tools/venv/bin/python -I tools/tv.py` thành `tools\venv\Scripts\python.exe -I tools\tv.py`.
 
 - **Ngôn ngữ** đổi theo ngôn ngữ hệ thống của TV, có tiếng Việt. Từ Android 13 có thể đặt ngôn ngữ riêng cho launcher:
-  `tools/venv/bin/python -I tools/tv.py 'cmd locale set-app-locales com.gathin.tvhome --locales vi-VN'`.
+  `tools/venv/bin/python -I tools/tv.py 'cmd locale set-app-locales com.abhijeet.tvhome --locales vi-VN'`.
 - **Trình bảo vệ màn hình đồng hồ**: chọn Clock trong cài đặt trình bảo vệ màn hình của TV, hoặc chạy
-  `tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.ClockDream; settings put secure screensaver_enabled 1'`.
+  `tools/venv/bin/python -I tools/tv.py 'settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream; settings put secure screensaver_enabled 1'`.
 - **Nút Nguồn vào trên remote**: khi cài trên macOS/Linux thêm `INPUT_KEY_SERVICE=1` để bật dịch vụ trợ năng, giúp nút
   nguồn vào trên remote Google TV hoạt động; trên Windows dùng `-InputKeyService`.
 - **Nút Home / Cài đặt**: khi cài trên macOS/Linux thêm `HOME_KEY_SERVICE=1`, kết hợp các khoá phím trong `config.xml`
@@ -367,9 +367,9 @@ xem trực tiếp trong các thư mục tương ứng để đỡ phải sửa n
 
 ## Liên hệ và báo lỗi bảo mật
 
-Câu hỏi khi dùng TV có thể trao đổi trên [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions).
+Câu hỏi khi dùng TV có thể trao đổi trên [GitHub Discussions](https://github.com/abhijeetprusty/CleanYourTV/discussions).
 Liên hệ báo chí và hợp tác xem [phần liên hệ tiếng Anh](README.md#contact). Lỗ hổng bảo mật xin báo riêng qua
-[trang Security](https://github.com/Gathin23/cleanyourtv/security) của repo, xem [`SECURITY.md`](SECURITY.md).
+[trang Security](https://github.com/abhijeetprusty/CleanYourTV/security) của repo, xem [`SECURITY.md`](SECURITY.md).
 
 ## Giấy phép
 

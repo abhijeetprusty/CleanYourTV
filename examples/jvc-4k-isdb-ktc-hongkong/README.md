@@ -53,13 +53,13 @@ Not checked on purpose: the case `themes/README.md` describes for `stock_home_re
 where Home is pressed while Google TV's home is already in front (it did not come up in daily use).
 
 Screensaver: the owner chose the launcher's `ClockDream`
-(`settings put secure screensaver_components com.gathin.tvhome/.ClockDream`). It belongs to the launcher's
+(`settings put secure screensaver_components com.abhijeet.tvhome/.ClockDream`). It belongs to the launcher's
 package, so choose another screensaver before uninstalling the launcher.
 
 ## Undo
 
 Switch the Home button helper off in Settings > Accessibility, put a screensaver from another package back, and
-uninstall the launcher (`pm uninstall --user 0 com.gathin.tvhome`). Google TV was never disabled, so Home goes
+uninstall the launcher (`pm uninstall --user 0 com.abhijeet.tvhome`). Google TV was never disabled, so Home goes
 straight back to it. Then:
 
 ```bash

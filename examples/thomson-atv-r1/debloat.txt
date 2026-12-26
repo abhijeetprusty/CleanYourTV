@@ -12,7 +12,7 @@
 # com.android.tv.settings' FallbackHome. setupwraith is installed but does not claim HOME, so no
 # RecoveryActivity handover trap. This firmware answers cmd package set-home-activity with Success
 # while still resolving Home to the stock launcher; Home only moves after tvlauncher is disabled
-# (com.gathin.tvhome then answers HOME and survives a reboot - launcher/build-and-install.sh's order
+# (com.abhijeet.tvhome then answers HOME and survives a reboot - launcher/build-and-install.sh's order
 # covers this, since it disables the stock launcher only once the new one is installed and enabled).
 # Live TV: the inputs and tuners come from com.realtek.dtv, com.realtek.tv.atv, com.realtek.tv.atsc,
 # com.realtek.tv.isdb and com.realtek.tv.passthrough; the source menu is com.realtek.tv.settings.
@@ -45,7 +45,7 @@
 # --user 0 com.apps.ota (and .authota) undoes it there.
 #
 # Applied and checked on a real unit on 2026-11-20, in six small batches with a screenshot after
-# each, then rebooted: no package came back, Home boots to com.gathin.tvhome, YouTube plays, the
+# each, then rebooted: no package came back, Home boots to com.abhijeet.tvhome, YouTube plays, the
 # remote's D-pad works, and the library no longer offers EngMenu. Network ADB on port 5555 closes
 # by itself once debugging is switched off in Developer options and the stick reboots.
 

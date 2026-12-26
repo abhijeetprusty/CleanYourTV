@@ -42,7 +42,7 @@ These are same-day observations from 2026-11-02, not several-day testing.
 
 The whole list was applied with `tools/disable.ps1`, then `launcher/build-and-install.ps1` handed Home over and
 disabled the stock launcher. Every listed package and `com.google.android.tvlauncher` stayed disabled after a
-reboot, and Home stayed on `com.gathin.tvhome`. `com.cltv.fast` was enabled on this unit and was left that way.
+reboot, and Home stayed on `com.abhijeet.tvhome`. `com.cltv.fast` was enabled on this unit and was left that way.
 
 - Home candidates were the same two as above, and setupwraith owned the saved Wi-Fi network, so it stayed enabled.
 - About 12 seconds after `sys.boot_completed` the launcher was in front, not Live TV, with `power_on_home` off.

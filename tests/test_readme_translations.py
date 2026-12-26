@@ -32,7 +32,7 @@ def links(text):
     found = set()
     for inline, href in LINK.findall(text):
         target = (inline or href).split("#")[0].split("?")[0].strip()
-        for prefix in ("https://github.com/Gathin23/cleanyourtv/blob/main/", "blob/main/"):
+        for prefix in ("https://github.com/abhijeetprusty/CleanYourTV/blob/main/", "blob/main/"):
             if target.startswith(prefix):
                 target = target[len(prefix):]
         if target.startswith("./"):
@@ -79,7 +79,7 @@ class LinkReaderTest(unittest.TestCase):
         self.assertEqual({"README.vi.md"}, links("[vi](./README.vi.md#start)"))
 
     def test_an_absolute_repository_link_counts(self):
-        text = "[ja](https://github.com/Gathin23/cleanyourtv/blob/main/README.ja.md)"
+        text = "[ja](https://github.com/abhijeetprusty/CleanYourTV/blob/main/README.ja.md)"
         self.assertEqual({"README.ja.md"}, links(text))
 
     def test_external_links_are_not_files(self):

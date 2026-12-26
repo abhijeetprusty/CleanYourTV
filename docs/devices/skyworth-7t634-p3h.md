@@ -16,7 +16,7 @@ and firmware below. K3 Pro and other K3 boards or firmware are not covered.
 | Physical display / Android UI | 3840 x 2160 / 1920 x 1080, 240 dpi |
 | Launcher source tested | `v3.1.0`; Android version name `3.1`, version code `10` |
 | Owner's tested application ID | `com.coocaa.cleanhome` (historical local build, not a recommended ID) |
-| Owner's tested main activity | `com.coocaa.cleanhome/com.gathin.tvhome.MainActivity` |
+| Owner's tested main activity | `com.coocaa.cleanhome/com.abhijeet.tvhome.MainActivity` |
 | Main test date | 2026-10-29 |
 
 No root, flashing or changes to `/system`. The stock Coocaa launcher remained enabled and the
@@ -46,7 +46,7 @@ CEC or ARC. The theme check did not establish long-running photo rotation.
 
 The tested launcher was built from this repository's `v3.1.0` source with the existing
 `launcherApplicationId` Gradle property set to `com.coocaa.cleanhome`. Its Java activity name stayed
-`com.gathin.tvhome.MainActivity`. These identify the owner's tested build. For a new custom build,
+`com.abhijeet.tvhome.MainActivity`. These identify the owner's tested build. For a new custom build,
 keep the upstream application ID or choose your own neutral application ID rather than a vendor
 prefix such as `com.coocaa.*`.
 
